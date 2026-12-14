@@ -68,6 +68,28 @@
         "LICENSE": "6122027fedfbdde9f47a50b0e57a25fc24aea8b398e9b1014ea187f227a9ba41",
         "SKILL.md": "6eb5a76bb1e26ca42aeccdc6ffd9415fe2e7a3b4b5d0a60555de497492caf22c"
       }
+    },
+    {
+      "id": "demolab",
+      "path": "vendor/demolab",
+      "upstream": "https://github.com/google-gemini/demolab",
+      "upstream_commit": "482f4ef68d6faf4daca4443aca7a63d073f8f21d",
+      "snapshot_note": "14 December 2026. Design and research guides, recipes and QA retained. Parallax adapted for Replicate, approval, native dimensions and safe recovery. Studio router and adapter added. Dependencies relocked without Google SDK.",
+      "license": "Apache-2.0",
+      "files": {
+        "deep-research.md": "8a6281487e06c65348a51eb0862b1f1782c8355cf1ceece096350f66acd86b8e",
+        "gemini-frontend-design.md": "ddb259be8994bd83beaac0c70eaa0d199175c4b54e4200bed5b82c0ec1614e23",
+        "LICENSE": "c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c",
+        "parallax.md": "529e4763c12d4ace7ca7c2a11b26fb4b94389cc112240d2462464a2c339c87d1",
+        "references/prompt-recipes.md": "215d40060f6d434c3fdae485f59ec2dfda3b6fdd45a19503a09715b3f1014e05",
+        "scripts/layer_pipeline.mjs": "c1faea3dd8a196d99e0794f9ca4d54c9a8530231cd95649d1b9d66cc243c875e",
+        "scripts/package-lock.json": "1537ad43b85f4a5f6a2feb095e25108f6b7b91f625884ce3dc0d6bdf71dcf0c7",
+        "scripts/package.json": "3dec2ae657a220409affaf91f07f4a5731e57924cb17642f0b356edd1c9d9cbe",
+        "scripts/qa_capture.mjs": "0c970ecb012fe1fed848acd726d7f274237d2aee38e962ec6d643097535bda29",
+        "scripts/replicate.mjs": "314cf28af620583f69a49194d0d0bfac74890146c85cf3f09f944850360116b2",
+        "scripts/verify.mjs": "0f983a91580f1dd9f96f43663ffc0cf71b0f24cff21bc3df72e484a81196e81a",
+        "SKILL.md": "99df70984b56137be7605d2f6f31a23c7bde50b8bb9efa25c5c4f49e4bd2a0c8"
+      }
     }
   ]
 }

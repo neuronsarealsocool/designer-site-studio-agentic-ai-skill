@@ -9,9 +9,23 @@ updated: 2026-10-24T16:33
 A reusable skill for building high-end responsive websites with **Codex or
 Claude Code**, and growing a library of templates and design references over time. Scroll effects and video are optional.
 
+## Use DemoLab with Replicate
+
+Ask Codex or Claude Code to use Scroll Site Studio with DemoLab for frontend
+design, research or a layered parallax scene. For example,
+
+> Plan one coastal cabin hero with DemoLab. Use Replicate Nano Banana 3 for
+> a background, a transparent terrace and a foreground branch. Show the price
+> before generating and let me approve the images in chat before publishing.
+
+[DemoLab guide](scroll-site-studio/vendor/demolab/SKILL.md) includes offline planning,
+the Replicate playground and optional Node 22+ tools. Generation uses
+[google/nano-banana-3](https://replicate.com/google/nano-banana-3) on Replicate
+with a connected tool or REPLICATE_API_TOKEN. The website needs no API key.
+
 ## Install
 
-Download and extract the [v0.4.19 release](https://github.com/neuronsarealsocool/designer-site-studio-agentic-ai-skill/releases/tag/v0.4.19),
+Download and extract the [v0.5.0 release](https://github.com/neuronsarealsocool/designer-site-studio-agentic-ai-skill/releases/tag/v0.5.0),
 then open a terminal inside the extracted `scroll-site-studio` folder. With Python 3.10+:
 
 ```text

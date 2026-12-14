@@ -1,0 +1,15 @@
+{
+  "name": "nano-banana-parallax-scripts",
+  "version": "1.0.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "description": "Scroll Site Studio adaptation of DemoLab for Replicate. Native-resolution layers and contrast QA.",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "playwright": "1.65.2",
+    "sharp": "0.35.6"
+  }
+}

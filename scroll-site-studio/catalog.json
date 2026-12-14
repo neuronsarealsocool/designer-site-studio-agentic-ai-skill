@@ -20,6 +20,12 @@
   ],
   "references": [
     {
+      "id": "demolab",
+      "title": "Gemini DemoLab for Replicate",
+      "url": "https://github.com/google-gemini/demolab",
+      "notes": "Use vendor/demolab/SKILL.md for frontend design, research or multi-plane parallax. Replicate is the default for generated media."
+    },
+    {
       "id": "scroll-world-upstream",
       "title": "Scroll World source",
       "url": "https://github.com/oso95/scroll-world",

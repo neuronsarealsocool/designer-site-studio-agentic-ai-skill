@@ -1,4 +1,4 @@
-# Scroll Site Studio 0.4.16
+# Scroll Site Studio 0.5.0
 
 A portable high-end website skill and template library for Codex or Claude Code. Scroll effects are optional. Built from the
 Alder & Form workflow, with complete Scroll World, Scroll Craft and Replicate Media
@@ -24,6 +24,20 @@ also works.
 Codex: use `$scroll-site-studio` on the next turn. Claude Code: invoke
 `/scroll-site-studio` or ask it to read this folder's SKILL.md. Plain Claude chat
 without file/terminal/browser access cannot execute the workflow by itself.
+
+## Use DemoLab with Replicate
+
+Ask Codex or Claude Code to use Scroll Site Studio with DemoLab for frontend
+design, research or a layered parallax scene. For example,
+
+> Plan one coastal cabin hero with DemoLab. Use Replicate Nano Banana 3 for
+> a background, a transparent terrace and a foreground branch. Show the price
+> before generating and let me approve the images in chat before publishing.
+
+[DemoLab guide](vendor/demolab/SKILL.md) includes offline planning,
+the Replicate playground and optional Node 22+ tools. Generation uses
+[google/nano-banana-3](https://replicate.com/google/nano-banana-3) on Replicate
+with a connected tool or REPLICATE_API_TOKEN. The website needs no API key.
 
 ## Dependencies
 

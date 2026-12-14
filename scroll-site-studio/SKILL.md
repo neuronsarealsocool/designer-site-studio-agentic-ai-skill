@@ -1,8 +1,8 @@
 ---
 name: scroll-site-studio
-description: Create or refine high-end responsive websites in Codex or Claude using supplied templates, prompts, assets and design references. Supports static, editorial, interactive and scroll-driven sites, exact reuse or adaptation, Replicate media generation, in-chat media approval and a growing template library.
+description: Create or refine high-end responsive websites in Codex or Claude using supplied templates, prompts, assets and design references. Supports static, editorial, interactive and scroll-driven sites, exact reuse or adaptation, DemoLab frontend design and layered parallax, Replicate media generation, in-chat media approval and a growing template library.
 metadata:
-  version: 0.4.19
+  version: 0.5.0
 ---
 
 # Scroll Site Studio
@@ -25,6 +25,10 @@ and assets are portable; host-specific tools and paid accounts are not bundled.
   user wants exact reuse, adaptation or a mix. Use their supplied templates, prompts,
   assets and references, including uploads added later. Do not force originality
   rules or a fixed aesthetic over a request to reproduce a template faithfully.
+- **DemoLab, frontend art direction, research or multi-plane 2.5D parallax:**
+  read `vendor/demolab/SKILL.md` and the relevant guide. For layered stills
+  use the Replicate adapter there. Apply Studio provider, budget and chat review
+  rules to all vendor examples, including references to `generate_image`.
 - **Continuous camera journey:** read `references/walkthrough.md`, then the bundled
   `vendor/scroll-world/SKILL.md` and relevant prompt/pipeline references.
 - **Varied editorial or layered website:** read `vendor/scroll-craft/SKILL.md` and
@@ -82,7 +86,8 @@ publication. Read `references/media.md` for the review workflow.
 2. Run `python scripts/setup.py --plan` for missing dependency installation commands.
    `--install ffmpeg` installs FFmpeg and ffprobe through the host's package manager;
    run only within an authorized setup task. No binaries, accounts or keys are hidden
-   in this package. Node is needed for Scroll Craft, not the vanilla starter.
+   in this package. Node is needed for Scroll Craft and DemoLab image tools. Use
+   `--mode demolab` with doctor.py to check Node 22+ for those tools.
 3. Read `catalog.json`. Select a template by fit, not by whichever was last used.
    `reference_packs` can instead supply a source document, example code and assets
    hosted elsewhere. Read the pack's local working prompt and hosted media manifest; a pack need

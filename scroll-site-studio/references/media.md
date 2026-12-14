@@ -32,6 +32,10 @@ and other media. An upload for reference or an approved generation budget does n
 by itself authorize publishing that asset. Never infer approval from silence or elapsed
 time. Existing approved live assets may remain unchanged without another gate.
 
+For DemoLab see ../vendor/demolab/SKILL.md. Its optional Node adapter has
+an explicit paid mode. Only --submit uploads references and buys one image.
+The default is offline and --check fetches model metadata only.
+
 Metadata GET does not prove a balance. Before POST record an approved count, estimate
 and retry allowance. Save prediction IDs immediately; an uncertain timeout is not
 permission to submit again. Inspect existing state/listing before considering a retry;

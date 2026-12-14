@@ -9,6 +9,7 @@ retain their own licenses. No ownership of those projects is claimed.
 | Scroll World | https://github.com/oso95/scroll-world | MIT, copyright 2026 cyw; Codex/Replicate adaptation from the locally developed skill. Two personal example paths in pipeline.md made portable. |
 | Scroll Craft | https://github.com/nateherkai/scroll-craft | MIT, copyright 2026 Nate Herk; complete installed skill snapshot, root upstream LICENSE added. |
 | Replicate Media | Local workflow instructions developed for this project | MIT under this package; no provider SDK, credentials or media outputs. |
+| Gemini DemoLab | https://github.com/google-gemini/demolab | Google LLC, Apache-2.0. See vendor/demolab/LICENSE. Guides, prompt recipes and QA retained. Parallax instructions, dependencies and pipeline adapted for Replicate, native dimensions, plan-first generation and local review. |
 | Bounded flight engine | Derived from the Scroll World integration developed for Alder & Form | Original upstream MIT notice retained beside template runtime. Additional lifecycle recovery is local to this starter. |
 
 vendor-manifest.json records content hashes and known provenance. The Scroll Craft

@@ -1,5 +1,11 @@
 # Changes
 
+## 0.5.0 — 14 December 2026
+
+- Added DemoLab frontend design, research, parallax recipes, layer processing and contrast QA.
+- Adapted Nano Banana 3 for Replicate with offline planning, read-only schema checks, explicit single-image submission and recovery by prediction ID.
+- Preserved portrait and draft dimensions, optional motion and in-chat media review.
+
 ## 0.4.19 — 20 November 2026
 
 - Added Clothes Rack Showroom: a detailed build prompt, approved corrected two-wall preview, and portable Three.js implementation.
