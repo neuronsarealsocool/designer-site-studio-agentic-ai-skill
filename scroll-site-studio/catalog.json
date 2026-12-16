@@ -588,6 +588,42 @@
       "asset_base_url": "https://lapis-slate-xvar.here.now/library/clothes-rack-showroom/media/",
       "license_notice": "licenses/clothes-rack-showroom.txt",
       "media_status": "Approved showroom screenshot and portable source archive. Garments are procedural approximations; the bag is a frontend demonstration and checkout is not connected."
+    },
+    {
+      "id": "kasumi-mountain-retreat",
+      "title": "Kasumi Mountain Retreat",
+      "description": "Made with Nano Banana 3. Walk through cedars, slide open paper screens and watch mist drift over a mountain lake.",
+      "index": "references/packs/kasumi-mountain-retreat.md",
+      "use_modes": [
+        "verbatim",
+        "adapted",
+        "hybrid"
+      ],
+      "distribution": "authored working prompt, approved preview and portable implementation with component notices",
+      "sources": [
+        {
+          "type": "working-prompt",
+          "url": "https://lapis-slate-xvar.here.now/library/kasumi-mountain-retreat/prompt.md"
+        },
+        {
+          "type": "media-manifest",
+          "url": "https://lapis-slate-xvar.here.now/library/kasumi-mountain-retreat/assets.json"
+        },
+        {
+          "type": "live-example",
+          "url": "https://kasumi-mountain-retreat.neuronsarealsocool.chatgpt.site/"
+        }
+      ],
+      "media_publication_approval": "required in chat for new/selected media; explicit approval persists for unchanged assets",
+      "platform_default": "existing or user-selected stack; otherwise a suitable responsive frontend",
+      "wordpress": "optional",
+      "provider": "Replicate for new generated media",
+      "media_count": 29,
+      "asset_manifest": "assets/manifests/kasumi-mountain-retreat.json",
+      "asset_base_url": "https://lapis-slate-xvar.here.now/library/kasumi-mountain-retreat/media/",
+      "license_notice": "licenses/kasumi-mountain-retreat.txt",
+      "media_status": "Made with Nano Banana 3 via Replicate. Includes 14 desktop and 14 mobile images plus the runnable site. The itinerary is local and does not make a reservation.",
+      "model": "google/nano-banana-3"
     }
   ]
 }

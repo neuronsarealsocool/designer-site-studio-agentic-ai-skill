@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.1 — 16 December 2026
+
+- Added Kasumi Mountain Retreat, made with Nano Banana 3 via Replicate, with a five-scene build prompt, 14 image pairs and runnable source.
+- The library contains 18 packs and 198 linked files.
+
 ## 0.5.0 — 14 December 2026
 
 - Added DemoLab frontend design, research, parallax recipes, layer processing and contrast QA.

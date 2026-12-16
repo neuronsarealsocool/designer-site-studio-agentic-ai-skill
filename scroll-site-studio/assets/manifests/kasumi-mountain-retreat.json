@@ -1,0 +1,239 @@
+{
+  "title": "Kasumi Mountain Retreat",
+  "assets": [
+    {
+      "id": "desktop-1-arrival",
+      "role": "Forest path (desktop)",
+      "url": "https://lapis-slate-xvar.here.now/library/kasumi-mountain-retreat/media/b6cc6c8fe9d958.webp",
+      "bytes": 2837038,
+      "sha256": "b6cc6c8fe9d958a86b827b12119c1be7e2412ea93fd79dfe9a9e3fec2c1c18aa",
+      "type": "image/webp"
+    },
+    {
+      "id": "mobile-1-arrival",
+      "role": "Forest path (mobile)",
+      "url": "https://lapis-slate-xvar.here.now/library/kasumi-mountain-retreat/media/9d80ca158d6801.webp",
+      "bytes": 1598516,
+      "sha256": "9d80ca158d6801fbdc8d2db548d23177bcd9bd031572baee91ac0eda999b662f",
+      "type": "image/webp"
+    },
+    {
+      "id": "desktop-1-cedar",
+      "role": "Cedar branches (desktop)",
+      "url": "https://lapis-slate-xvar.here.now/library/kasumi-mountain-retreat/media/7d5f2e900b0577.webp",
+      "bytes": 263576,
+      "sha256": "7d5f2e900b0577e2d3d236b5240ef4c690e20340e586d317ff4e26b64b40748a",
+      "type": "image/webp"
+    },
+    {
+      "id": "mobile-1-cedar",
+      "role": "Cedar branches (mobile)",
+      "url": "https://lapis-slate-xvar.here.now/library/kasumi-mountain-retreat/media/08129ed902d879.webp",
+      "bytes": 162506,
+      "sha256": "08129ed902d8793f8da3c8841192a70ee1be44dc25d47613cb7cd474ad6b9fe1",
+      "type": "image/webp"
+    },
+    {
+      "id": "desktop-1-ferns",
+      "role": "Ferns (desktop)",
+      "url": "https://lapis-slate-xvar.here.now/library/kasumi-mountain-retreat/media/551bcc356a0d03.webp",
+      "bytes": 101948,
+      "sha256": "551bcc356a0d03705257516266b27573ba907e9153f64acd6f7f5b53f9843745",
+      "type": "image/webp"
+    },
+    {
+      "id": "mobile-1-ferns",
+      "role": "Ferns (mobile)",
+      "url": "https://lapis-slate-xvar.here.now/library/kasumi-mountain-retreat/media/d2ba60b932daea.webp",
+      "bytes": 44564,
+      "sha256": "d2ba60b932daeacb5b2eb03b7556b0f31395cb2af73402b0a608b849733d7cd4",
+      "type": "image/webp"
+    },
+    {
+      "id": "desktop-2-threshold",
+      "role": "Veranda (desktop)",
+      "url": "https://lapis-slate-xvar.here.now/library/kasumi-mountain-retreat/media/925d984b094d76.webp",
+      "bytes": 971114,
+      "sha256": "925d984b094d7695efa0d1f659526e2b75714c0210fbf1c2c0b24282413c4f1f",
+      "type": "image/webp"
+    },
+    {
+      "id": "mobile-2-threshold",
+      "role": "Veranda (mobile)",
+      "url": "https://lapis-slate-xvar.here.now/library/kasumi-mountain-retreat/media/e855fcf033cdef.webp",
+      "bytes": 514280,
+      "sha256": "e855fcf033cdefbc417e09964735114addb17363ad39d0ebc6d910e4b2667166",
+      "type": "image/webp"
+    },
+    {
+      "id": "desktop-2-lantern",
+      "role": "Paper lantern (desktop)",
+      "url": "https://lapis-slate-xvar.here.now/library/kasumi-mountain-retreat/media/554eada74a8404.webp",
+      "bytes": 37470,
+      "sha256": "554eada74a8404c2d55ce7e2ac2bf70d29a93e8f2def8311a4bef24eb4626b03",
+      "type": "image/webp"
+    },
+    {
+      "id": "mobile-2-lantern",
+      "role": "Paper lantern (mobile)",
+      "url": "https://lapis-slate-xvar.here.now/library/kasumi-mountain-retreat/media/7727b4aea9b8a7.webp",
+      "bytes": 64308,
+      "sha256": "7727b4aea9b8a76d0be7eb789f4c5937ba27e38eecdcebc20b31a1dd8cc0d87e",
+      "type": "image/webp"
+    },
+    {
+      "id": "desktop-2-post",
+      "role": "Veranda post (desktop)",
+      "url": "https://lapis-slate-xvar.here.now/library/kasumi-mountain-retreat/media/821d7298c69666.webp",
+      "bytes": 49176,
+      "sha256": "821d7298c696665a21cc88332c4ec8d3b08a0366b501e01b17fe7d0fd8da1c0b",
+      "type": "image/webp"
+    },
+    {
+      "id": "mobile-2-post",
+      "role": "Veranda post (mobile)",
+      "url": "https://lapis-slate-xvar.here.now/library/kasumi-mountain-retreat/media/16010681667217.webp",
+      "bytes": 58714,
+      "sha256": "160106816672176ee2bea8b5533d7aad240a9b50a6bd0a9d49144f5bb40b2c66",
+      "type": "image/webp"
+    },
+    {
+      "id": "desktop-3-suite",
+      "role": "Tatami suite (desktop)",
+      "url": "https://lapis-slate-xvar.here.now/library/kasumi-mountain-retreat/media/cf488358afd293.webp",
+      "bytes": 341344,
+      "sha256": "cf488358afd29357e9570c0761bf778f20edc61d30ee8d3aeed9db500c74e34a",
+      "type": "image/webp"
+    },
+    {
+      "id": "mobile-3-suite",
+      "role": "Tatami suite (mobile)",
+      "url": "https://lapis-slate-xvar.here.now/library/kasumi-mountain-retreat/media/ddab1664f88f9e.webp",
+      "bytes": 312026,
+      "sha256": "ddab1664f88f9e20cf02876381b5470b76dcff0b6a9b62e2199dfd9199b94bb6",
+      "type": "image/webp"
+    },
+    {
+      "id": "desktop-3-sill",
+      "role": "Window sill (desktop)",
+      "url": "https://lapis-slate-xvar.here.now/library/kasumi-mountain-retreat/media/e3d176c2c31927.webp",
+      "bytes": 38506,
+      "sha256": "e3d176c2c319279fa4dd6ce99836c5bdd19296e54cba0a554fafd5a3bbe10194",
+      "type": "image/webp"
+    },
+    {
+      "id": "mobile-3-sill",
+      "role": "Window sill (mobile)",
+      "url": "https://lapis-slate-xvar.here.now/library/kasumi-mountain-retreat/media/ed14fb25f1ad75.webp",
+      "bytes": 33532,
+      "sha256": "ed14fb25f1ad75385c88a013956d096d3d59c660754037beac824c40d7c8ba8b",
+      "type": "image/webp"
+    },
+    {
+      "id": "desktop-3-doors",
+      "role": "Shoji screens (desktop)",
+      "url": "https://lapis-slate-xvar.here.now/library/kasumi-mountain-retreat/media/4adcb9d3f3b1da.webp",
+      "bytes": 204190,
+      "sha256": "4adcb9d3f3b1daf790d2fcbc743673da8dae33635174f8536405f08b61d0e574",
+      "type": "image/webp"
+    },
+    {
+      "id": "mobile-3-doors",
+      "role": "Shoji screens (mobile)",
+      "url": "https://lapis-slate-xvar.here.now/library/kasumi-mountain-retreat/media/b52b6e9f0475c2.webp",
+      "bytes": 278230,
+      "sha256": "b52b6e9f0475c216f0f6a866b37400796b8b28fd9de40b1a0b1b5e16975365df",
+      "type": "image/webp"
+    },
+    {
+      "id": "desktop-4-onsen",
+      "role": "Private onsen (desktop)",
+      "url": "https://lapis-slate-xvar.here.now/library/kasumi-mountain-retreat/media/f5a4003e6dafdf.webp",
+      "bytes": 294720,
+      "sha256": "f5a4003e6dafdfc6d3627f307f9de36d5026df9128c73b9b1ace29e9c1c58217",
+      "type": "image/webp"
+    },
+    {
+      "id": "mobile-4-onsen",
+      "role": "Private onsen (mobile)",
+      "url": "https://lapis-slate-xvar.here.now/library/kasumi-mountain-retreat/media/f947b1cd50854e.webp",
+      "bytes": 232164,
+      "sha256": "f947b1cd50854eb424d429f951752bfffa7e03232dd6c6b4f20af37f8390818a",
+      "type": "image/webp"
+    },
+    {
+      "id": "desktop-4-steam",
+      "role": "Steam and lake mist (desktop)",
+      "url": "https://lapis-slate-xvar.here.now/library/kasumi-mountain-retreat/media/9de97fc09ab1f1.webp",
+      "bytes": 347190,
+      "sha256": "9de97fc09ab1f1f596cddb31f2a6a33c2f4c046a496d90120f6218c64c09e17d",
+      "type": "image/webp"
+    },
+    {
+      "id": "mobile-4-steam",
+      "role": "Steam and lake mist (mobile)",
+      "url": "https://lapis-slate-xvar.here.now/library/kasumi-mountain-retreat/media/8400a1a1d35046.webp",
+      "bytes": 419714,
+      "sha256": "8400a1a1d3504635523240b57114d9a2599900c924dd783d9bbba194b1d0e477",
+      "type": "image/webp"
+    },
+    {
+      "id": "desktop-5-dusk",
+      "role": "Inn at dusk (desktop)",
+      "url": "https://lapis-slate-xvar.here.now/library/kasumi-mountain-retreat/media/17e30c1aa1e1dc.webp",
+      "bytes": 590118,
+      "sha256": "17e30c1aa1e1dc83a35b649c61db0a13fd5f926e13a7d503f075253111bda972",
+      "type": "image/webp"
+    },
+    {
+      "id": "mobile-5-dusk",
+      "role": "Inn at dusk (mobile)",
+      "url": "https://lapis-slate-xvar.here.now/library/kasumi-mountain-retreat/media/40eea93d77b004.webp",
+      "bytes": 366898,
+      "sha256": "40eea93d77b004c65e70a2c31c79ab2ea85fb3c21d20ed4c8b32ab413318148a",
+      "type": "image/webp"
+    },
+    {
+      "id": "desktop-5-bank",
+      "role": "Lakeshore (desktop)",
+      "url": "https://lapis-slate-xvar.here.now/library/kasumi-mountain-retreat/media/43172e3113a55b.webp",
+      "bytes": 46114,
+      "sha256": "43172e3113a55b9d82134fd78d39953c80b8c4253adc7384043b018cff666ef6",
+      "type": "image/webp"
+    },
+    {
+      "id": "mobile-5-bank",
+      "role": "Lakeshore (mobile)",
+      "url": "https://lapis-slate-xvar.here.now/library/kasumi-mountain-retreat/media/9e974fc0ab05e8.webp",
+      "bytes": 85444,
+      "sha256": "9e974fc0ab05e8fc666a5673bb008fca595f91af22fe0530a40a4258a12e2cbf",
+      "type": "image/webp"
+    },
+    {
+      "id": "desktop-5-maple",
+      "role": "Veranda maple (desktop)",
+      "url": "https://lapis-slate-xvar.here.now/library/kasumi-mountain-retreat/media/378351bcd2a992.webp",
+      "bytes": 85806,
+      "sha256": "378351bcd2a9923914458fe989137296ea92af10fa49a46fc5c8644bac737219",
+      "type": "image/webp"
+    },
+    {
+      "id": "mobile-5-maple",
+      "role": "Veranda maple (mobile)",
+      "url": "https://lapis-slate-xvar.here.now/library/kasumi-mountain-retreat/media/77ba8eec7645e1.webp",
+      "bytes": 173374,
+      "sha256": "77ba8eec7645e15a6243c90a269275e021cb768f36d63d778ea7fd6dcac66032",
+      "type": "image/webp"
+    },
+    {
+      "id": "kasumi-source",
+      "role": "Complete runnable site with fonts and notices",
+      "url": "https://lapis-slate-xvar.here.now/library/kasumi-mountain-retreat/media/0e863a12847711.zip",
+      "bytes": 15007238,
+      "sha256": "0e863a1284771145674ab6827642000957dcd29b12b4b037dbb3b66d3f1f6317",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/kasumi-mountain-retreat/notices.txt",
+  "media_status": "Made with Nano Banana 3 via Replicate. Includes 14 desktop and 14 mobile images plus the runnable site. The itinerary is local and does not make a reservation."
+}
