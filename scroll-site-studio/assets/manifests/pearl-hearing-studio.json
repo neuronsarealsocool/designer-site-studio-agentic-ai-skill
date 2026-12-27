@@ -1,0 +1,39 @@
+{
+  "title": "Pearl Hearing Studio",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/pearl-hearing-studio/media/rebuilt-site-preview-03d255fe2660cf.jpg",
+      "bytes": 48050,
+      "sha256": "03d255fe2660cf7a7216abf60fb5e8803b357f8460b0ab3e4089de4c2b044270",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/pearl-hearing-studio/media/source-944231a23f6f69.zip",
+      "bytes": 334387,
+      "sha256": "944231a23f6f69255aadc29ba66314a0ad9f2bf9b0a66a1546274412ea7e99ed",
+      "type": "application/zip"
+    },
+    {
+      "id": "manrope",
+      "role": "Manrope WOFF2 font",
+      "url": "https://lapis-slate-xvar.here.now/library/pearl-hearing-studio/media/manrope-8c2def024c1bf3.woff2",
+      "bytes": 24532,
+      "sha256": "8c2def024c1bf31aacf3624ae3c4d701269b4ec3dc765c04830839f0d36b2d9e",
+      "type": "font/woff2"
+    },
+    {
+      "id": "azeret-mono",
+      "role": "Azeret Mono WOFF2 font",
+      "url": "https://lapis-slate-xvar.here.now/library/pearl-hearing-studio/media/azeret-mono-d090ca8b908009.woff2",
+      "bytes": 26164,
+      "sha256": "d090ca8b9080094d42b06c43f2987bfa8b36fd5565611fd59db84db53c5f74bb",
+      "type": "font/woff2"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/pearl-hearing-studio/notices.txt",
+  "media_status": "Independently rebuilt public 3D Site, real screenshot, exact runnable source ZIP, and licensed font assets. Interactive SVG fallback for unavailable WebGL; optional quiet test tone, no protected audio or video."
+}

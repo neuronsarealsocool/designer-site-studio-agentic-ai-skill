@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.4 - 28 December 2026
+
+- Added Pearl Hearing Studio: a five-chapter procedural 3D product story, independently rebuilt live Site, actual screenshot, exact runnable source and notices.
+- The library contains 20 packs and 211 linked files.
+
 ## 0.5.3 - 27 December 2026
 
 - Ocean Rider now links to its independently rebuilt public Site and includes an actual live-site thumbnail. Original source preview retained for provenance.
