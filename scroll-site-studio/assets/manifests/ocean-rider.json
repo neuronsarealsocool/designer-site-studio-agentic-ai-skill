@@ -64,8 +64,18 @@
       "bytes": 1552123,
       "sha256": "2806d2d5ab36efb38091ed1e006aaf70b2c846591e37a7f9b5c65ec0e2247a14",
       "type": "application/zip"
+    },
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/ocean-rider/media/rebuilt-site-preview-d3de0bc665674d.jpg",
+      "bytes": 75024,
+      "sha256": "d3de0bc665674ddeebd8879c39240d3bbeaaa21f07ea2f8a9fe48518cc45a475",
+      "type": "image/jpeg",
+      "width": 1280,
+      "height": 720
     }
   ],
   "license_url": "https://lapis-slate-xvar.here.now/library/ocean-rider/notices.txt",
-  "media_status": "Approved original source preview, images and meshes with component font notices and a portable live 3D demo. WebGL-capable device and CDN access required."
+  "media_status": "Approved original source preview, images and meshes with component font notices and a portable live 3D demo. WebGL-capable device and CDN access required. Independently rebuilt public Site screenshot, captured from the live browser; original source preview retained for provenance."
 }

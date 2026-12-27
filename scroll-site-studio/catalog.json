@@ -647,6 +647,10 @@
         },
         {
           "type": "live-example",
+          "url": "https://ocean-rider.neuronsarealsocool.chatgpt.site"
+        },
+        {
+          "type": "source-reference",
           "url": "https://motionsites.ai/preview/big-wave-rider"
         }
       ],
@@ -654,11 +658,11 @@
       "platform_default": "existing or user-selected stack; otherwise a suitable responsive frontend",
       "wordpress": "optional",
       "provider": "Replicate for new generated media",
-      "media_count": 8,
+      "media_count": 9,
       "asset_manifest": "assets/manifests/ocean-rider.json",
       "asset_base_url": "https://lapis-slate-xvar.here.now/library/ocean-rider/media/",
       "license_notice": "licenses/ocean-rider.txt",
-      "media_status": "Approved original source preview, images and meshes with component font notices and a portable live 3D demo. WebGL-capable device and CDN access required."
+      "media_status": "Approved original source preview, images and meshes with component font notices and a portable live 3D demo. WebGL-capable device and CDN access required. Independently rebuilt public Site screenshot, captured from the live browser; original source preview retained for provenance."
     }
   ]
 }

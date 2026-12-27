@@ -66,3 +66,9 @@ Reference implementation supplied with permission. Keep attribution and componen
 - ready-to-run source archive: https://lapis-slate-xvar.here.now/library/ocean-rider/media/source-2806d2d5ab36ef.zip
 
 Notices: https://lapis-slate-xvar.here.now/library/ocean-rider/notices.txt
+
+## Rebuilt live example
+
+- Public rebuilt Site: https://ocean-rider.neuronsarealsocool.chatgpt.site
+- Actual rebuilt Site thumbnail: https://lapis-slate-xvar.here.now/library/ocean-rider/media/rebuilt-site-preview-d3de0bc665674d.jpg
+- Original reference retained in the asset map and source notices.

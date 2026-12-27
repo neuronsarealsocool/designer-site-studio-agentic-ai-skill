@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.3 - 27 December 2026
+
+- Ocean Rider now links to its independently rebuilt public Site and includes an actual live-site thumbnail. Original source preview retained for provenance.
+- The library contains 19 packs and 207 linked files.
+
 ## 0.5.2 - 27 December 2026
 
 - Added Ocean Rider: an approved MotionSites reference, independently rewritten full prompt, live Three.js source ZIP and verified media manifest with notices.
