@@ -624,6 +624,41 @@
       "license_notice": "licenses/kasumi-mountain-retreat.txt",
       "media_status": "Made with Nano Banana 3 via Replicate. Includes 14 desktop and 14 mobile images plus the runnable site. The itinerary is local and does not make a reservation.",
       "model": "google/nano-banana-3"
+    },
+    {
+      "id": "ocean-rider",
+      "title": "Ocean Rider",
+      "description": "A real-time 3D ocean ride with live breaking waves, responsive steering and interactive crew and wave controls.",
+      "index": "references/packs/ocean-rider.md",
+      "use_modes": [
+        "verbatim",
+        "adapted",
+        "hybrid"
+      ],
+      "distribution": "independently rewritten working prompt and approved reference assets with source and component notices",
+      "sources": [
+        {
+          "type": "working-prompt",
+          "url": "https://lapis-slate-xvar.here.now/library/ocean-rider/prompt.md"
+        },
+        {
+          "type": "media-manifest",
+          "url": "https://lapis-slate-xvar.here.now/library/ocean-rider/assets.json"
+        },
+        {
+          "type": "live-example",
+          "url": "https://motionsites.ai/preview/big-wave-rider"
+        }
+      ],
+      "media_publication_approval": "required in chat for new/selected media; explicit approval persists for unchanged assets",
+      "platform_default": "existing or user-selected stack; otherwise a suitable responsive frontend",
+      "wordpress": "optional",
+      "provider": "Replicate for new generated media",
+      "media_count": 8,
+      "asset_manifest": "assets/manifests/ocean-rider.json",
+      "asset_base_url": "https://lapis-slate-xvar.here.now/library/ocean-rider/media/",
+      "license_notice": "licenses/ocean-rider.txt",
+      "media_status": "Approved original source preview, images and meshes with component font notices and a portable live 3D demo. WebGL-capable device and CDN access required."
     }
   ]
 }

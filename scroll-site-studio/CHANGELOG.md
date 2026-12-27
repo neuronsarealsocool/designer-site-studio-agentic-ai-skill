@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.2 - 27 December 2026
+
+- Added Ocean Rider: an approved MotionSites reference, independently rewritten full prompt, live Three.js source ZIP and verified media manifest with notices.
+- The library now contains 19 packs and 206 linked files.
+
 ## 0.5.1 — 16 December 2026
 
 - Added Kasumi Mountain Retreat, made with Nano Banana 3 via Replicate, with a five-scene build prompt, 14 image pairs and runnable source.

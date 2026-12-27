@@ -1,0 +1,71 @@
+{
+  "title": "Ocean Rider",
+  "assets": [
+    {
+      "id": "preview",
+      "role": "approved source preview",
+      "url": "https://lapis-slate-xvar.here.now/library/ocean-rider/media/preview-1e7d5e8bd7356b.webp",
+      "bytes": 80236,
+      "sha256": "1e7d5e8bd7356bdefade19bea1915c9c33bf32de331bfebdc8aca1e428f55878",
+      "type": "image/webp"
+    },
+    {
+      "id": "sky",
+      "role": "sky dome image",
+      "url": "https://lapis-slate-xvar.here.now/library/ocean-rider/media/sky-e674c1e160ea32.webp",
+      "bytes": 81010,
+      "sha256": "e674c1e160ea3231cf31b02a0ddc0437dcd837a26aab92dc11926a079ae447b5",
+      "type": "image/webp"
+    },
+    {
+      "id": "coast",
+      "role": "keyed coastline source image",
+      "url": "https://lapis-slate-xvar.here.now/library/ocean-rider/media/coast-9bba7a377d69c6.webp",
+      "bytes": 81780,
+      "sha256": "9bba7a377d69c6a00b9380024707f8ee4038d2166490c7b3618ead1cdce6505b",
+      "type": "image/webp"
+    },
+    {
+      "id": "rider",
+      "role": "rider mesh",
+      "url": "https://lapis-slate-xvar.here.now/library/ocean-rider/media/rider-7b6789aa9fdb7b.glb",
+      "bytes": 333752,
+      "sha256": "7b6789aa9fdb7bb5ef173f8eb38f26f50e163664d2a920dc14312f89422ffb72",
+      "type": "model/gltf-binary"
+    },
+    {
+      "id": "watercraft",
+      "role": "personal watercraft mesh",
+      "url": "https://lapis-slate-xvar.here.now/library/ocean-rider/media/watercraft-05f585e3ef60aa.glb",
+      "bytes": 360972,
+      "sha256": "05f585e3ef60aabeb008ea73e075665391c54f7718b2c4fcceaf9f01eb93ed96",
+      "type": "model/gltf-binary"
+    },
+    {
+      "id": "mona-sans",
+      "role": "Mona Sans font",
+      "url": "https://lapis-slate-xvar.here.now/library/ocean-rider/media/mona-sans-35659912e356cf.woff2",
+      "bytes": 21240,
+      "sha256": "35659912e356cf3ad639a488b738ea54cbcf04112c46d5522064f4fe11abe775",
+      "type": "font/woff2"
+    },
+    {
+      "id": "figtree",
+      "role": "Figtree font",
+      "url": "https://lapis-slate-xvar.here.now/library/ocean-rider/media/figtree-4ba7d3d0966958.woff2",
+      "bytes": 20156,
+      "sha256": "4ba7d3d096695818fe0686be4f1e82c6b05134e18a22260336130335027462dd",
+      "type": "font/woff2"
+    },
+    {
+      "id": "source",
+      "role": "ready-to-run source archive",
+      "url": "https://lapis-slate-xvar.here.now/library/ocean-rider/media/source-2806d2d5ab36ef.zip",
+      "bytes": 1552123,
+      "sha256": "2806d2d5ab36efb38091ed1e006aaf70b2c846591e37a7f9b5c65ec0e2247a14",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/ocean-rider/notices.txt",
+  "media_status": "Approved original source preview, images and meshes with component font notices and a portable live 3D demo. WebGL-capable device and CDN access required."
+}
