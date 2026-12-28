@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.11 - 29 December 2026
+
+- Added Softwave Sound Studio: independently rebuilt procedural fur-ring studio, actual live screenshot, runnable source and licensed Poppins fonts.
+- The library contains 27 packs and 291 linked files.
+
 ## 0.5.10 - 29 December 2026
 
 - Added Willowglass Memory Pond: independently rebuilt scroll-driven 3D photo well and interactive koi pond, actual live screenshot, runnable source, fifteen images and font notices.

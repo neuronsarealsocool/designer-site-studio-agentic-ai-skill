@@ -1,0 +1,47 @@
+{
+  "title": "Softwave Sound Studio",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/softwave-sound-studio/media/rebuilt-site-preview-6049e80f4d1600.jpg",
+      "bytes": 132422,
+      "sha256": "6049e80f4d16005b7d2388439b499be6143feb9809c1560d81c039b4bc853c88",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/softwave-sound-studio/media/source-edd71b644dd329.zip",
+      "bytes": 35888,
+      "sha256": "edd71b644dd3299507a94ab9aaaaf9205b80e5364a6d6700341043d8261c67f3",
+      "type": "application/zip"
+    },
+    {
+      "id": "poppins-600",
+      "role": "Poppins 600 licensed WOFF2 font",
+      "url": "https://lapis-slate-xvar.here.now/library/softwave-sound-studio/media/poppins-600-f4e80d9dfd374d.woff2",
+      "bytes": 8000,
+      "sha256": "f4e80d9dfd374d02989b87a27b5ed4cb78fbb177c27f1478e9a8b0afb7513149",
+      "type": "font/woff2"
+    },
+    {
+      "id": "poppins-700",
+      "role": "Poppins 700 licensed WOFF2 font",
+      "url": "https://lapis-slate-xvar.here.now/library/softwave-sound-studio/media/poppins-700-9338e65fc07735.woff2",
+      "bytes": 7816,
+      "sha256": "9338e65fc077355c7a87ae0d64cc101e23b9bf8ad78ae65f0f319c857311b526",
+      "type": "font/woff2"
+    },
+    {
+      "id": "poppins-800",
+      "role": "Poppins 800 licensed WOFF2 font",
+      "url": "https://lapis-slate-xvar.here.now/library/softwave-sound-studio/media/poppins-800-60bf0aba652643.woff2",
+      "bytes": 7824,
+      "sha256": "60bf0aba6526436f3930c58c12047687fbb6bff4dd180cce4613458ed3439ea2",
+      "type": "font/woff2"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/softwave-sound-studio/notices.txt",
+  "media_status": "Independent responsive WebGL2 procedural fur-ring studio and Canvas2D fallback, three licensed Poppins fonts, actual live screenshot and exact runnable source. No music, recordings, videos or transactions."
+}
