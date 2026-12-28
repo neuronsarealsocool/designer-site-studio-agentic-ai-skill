@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.8 - 28 December 2026
+
+- Added Potting Shed Workwear: independently built tactile garden-workwear shop, actual live screenshot, runnable source, ten optimized image sheets and notices.
+- The library contains 24 packs and 255 linked files.
+
 ## 0.5.7 - 28 December 2026
 
 - Added Marginalia Book Archive: independently built interactive 3D hardcover collection, actual live screenshot, runnable source, twelve covers and notices.

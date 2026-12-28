@@ -1,0 +1,111 @@
+{
+  "title": "Potting Shed Workwear",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/rebuilt-site-preview-31ab8225e2c75e.jpg",
+      "bytes": 73556,
+      "sha256": "31ab8225e2c75ee7ff6cf3151c68bfe69068572a6866532eec5909d731ade02f",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/source-c3116d871da8ae.zip",
+      "bytes": 11123288,
+      "sha256": "c3116d871da8aea81eb61ed774a66ca6f5b5d0b296d625fc42efb8dacc045e7a",
+      "type": "application/zip"
+    },
+    {
+      "id": "garments-front-a",
+      "role": "Garments front a optimized image sheet",
+      "url": "https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/garments-front-a-ebc23824d26a75.webp",
+      "bytes": 917488,
+      "sha256": "ebc23824d26a75d1c70e88bdce879ac70b9f1ee9bb9e0a72fd7e30abc37303ac",
+      "type": "image/webp"
+    },
+    {
+      "id": "garments-front-b",
+      "role": "Garments front b optimized image sheet",
+      "url": "https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/garments-front-b-7b09d2c4146277.webp",
+      "bytes": 1220818,
+      "sha256": "7b09d2c414627767c8060737b1f4dec04aed3cda3f15ada3f46d8145c489e6fe",
+      "type": "image/webp"
+    },
+    {
+      "id": "garments-back-a",
+      "role": "Garments back a optimized image sheet",
+      "url": "https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/garments-back-a-aaaf1cbb4c0946.webp",
+      "bytes": 1009122,
+      "sha256": "aaaf1cbb4c0946cdb87fbcca5e751b51bc8815e25e1c305268ef3fc5f7ce3f9a",
+      "type": "image/webp"
+    },
+    {
+      "id": "garments-back-b",
+      "role": "Garments back b optimized image sheet",
+      "url": "https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/garments-back-b-c6c8539929c70a.webp",
+      "bytes": 1138914,
+      "sha256": "c6c8539929c70ace328d3101b7c3374dbbe3093fc8fb65e67c87b5c7371338dd",
+      "type": "image/webp"
+    },
+    {
+      "id": "models-front-a",
+      "role": "Models front a optimized image sheet",
+      "url": "https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/models-front-a-54e965a8822b8f.webp",
+      "bytes": 325992,
+      "sha256": "54e965a8822b8fe03d147b69bd98af8bb30c61dbd1f9eb9b00d2348975e35328",
+      "type": "image/webp"
+    },
+    {
+      "id": "models-front-b",
+      "role": "Models front b optimized image sheet",
+      "url": "https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/models-front-b-e1ac0f30edf696.webp",
+      "bytes": 356382,
+      "sha256": "e1ac0f30edf696641d36a5b11851d9951412a73c307a7b75a2c988ac3e379bb2",
+      "type": "image/webp"
+    },
+    {
+      "id": "models-back-a",
+      "role": "Models back a optimized image sheet",
+      "url": "https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/models-back-a-d4545e242d7d13.webp",
+      "bytes": 359222,
+      "sha256": "d4545e242d7d130449af11e16c736ce83f4c820b1f5f4e5d755d247684576ff3",
+      "type": "image/webp"
+    },
+    {
+      "id": "models-back-b",
+      "role": "Models back b optimized image sheet",
+      "url": "https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/models-back-b-f3a0ebfab31b23.webp",
+      "bytes": 396330,
+      "sha256": "f3a0ebfab31b23bbeed663e6da2392cb91f69d6b3b4a90047082440997827de9",
+      "type": "image/webp"
+    },
+    {
+      "id": "tote-and-hangers",
+      "role": "Tote and hangers optimized image sheet",
+      "url": "https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/tote-and-hangers-a1ec05c27de3df.webp",
+      "bytes": 407388,
+      "sha256": "a1ec05c27de3df70ab85fbc0588c56981cccbedc50cbaab6b2b11be6822d6ab6",
+      "type": "image/webp"
+    },
+    {
+      "id": "folded-garments",
+      "role": "Folded garments optimized image sheet",
+      "url": "https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/folded-garments-5ba5485c2ddac1.webp",
+      "bytes": 501192,
+      "sha256": "5ba5485c2ddac1ade0beb1c4a4a80832714f56fee5c34f58199993e5ae24a15a",
+      "type": "image/webp"
+    },
+    {
+      "id": "archivo",
+      "role": "Archivo variable WOFF2 font",
+      "url": "https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/archivo-e3a28eade21a90.woff2",
+      "bytes": 90104,
+      "sha256": "e3a28eade21a900c7155a247757f4b2834c07bb7ef07ad7efa55cebaac1e8f5e",
+      "type": "font/woff2"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/potting-shed-workwear/notices.txt",
+  "media_status": "Independent public responsive garden-workwear shop with ten optimized image sheets and local garment/model crops, actual live screenshot, exact runnable source and a licensed font. Fictional local demo basket only; no video, music or transaction."
+}

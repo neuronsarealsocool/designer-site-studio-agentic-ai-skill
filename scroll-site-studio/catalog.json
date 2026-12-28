@@ -819,6 +819,45 @@
       "asset_base_url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/",
       "license_notice": "licenses/marginalia-book-archive.txt",
       "media_status": "Independent public WebGL/CSS 3D book collection, actual live screenshot, exact runnable source, twelve original cover derivatives and three licensed fonts. Fictional books, no music or audio."
+    },
+    {
+      "id": "potting-shed-workwear",
+      "title": "Potting Shed Workwear",
+      "description": "A tactile fictional garden-workwear shop with a swaying garment rail, six interactive outfits and an animated tote basket.",
+      "index": "references/packs/potting-shed-workwear.md",
+      "use_modes": [
+        "verbatim",
+        "adapted",
+        "hybrid"
+      ],
+      "distribution": "independently rewritten working prompt and independent live example with component notices",
+      "sources": [
+        {
+          "type": "working-prompt",
+          "url": "https://lapis-slate-xvar.here.now/library/potting-shed-workwear/prompt.md"
+        },
+        {
+          "type": "media-manifest",
+          "url": "https://lapis-slate-xvar.here.now/library/potting-shed-workwear/assets.json"
+        },
+        {
+          "type": "live-example",
+          "url": "https://potting-shed-workwear.neuronsarealsocool.chatgpt.site"
+        },
+        {
+          "type": "source-reference",
+          "url": "https://motionsites.ai/design/loamy-garden-workwear"
+        }
+      ],
+      "media_publication_approval": "required in chat for new/selected media; explicit approval persists for unchanged assets",
+      "platform_default": "existing or user-selected stack; otherwise a suitable responsive frontend",
+      "wordpress": "optional",
+      "provider": "Replicate for new generated media",
+      "media_count": 13,
+      "asset_manifest": "assets/manifests/potting-shed-workwear.json",
+      "asset_base_url": "https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/",
+      "license_notice": "licenses/potting-shed-workwear.txt",
+      "media_status": "Independent public responsive garden-workwear shop with ten optimized image sheets and local garment/model crops, actual live screenshot, exact runnable source and a licensed font. Fictional local demo basket only; no video, music or transaction."
     }
   ]
 }
