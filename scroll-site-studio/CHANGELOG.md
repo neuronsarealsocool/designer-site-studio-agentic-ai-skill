@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.12 - 29 December 2026
+
+- Added Thread & Bloom: independently rebuilt crochet bouquet showcase and scroll-led gallery, actual live screenshot, runnable source and licensed fonts.
+- The library contains 28 packs and 305 linked files.
+
 ## 0.5.11 - 29 December 2026
 
 - Added Softwave Sound Studio: independently rebuilt procedural fur-ring studio, actual live screenshot, runnable source and licensed Poppins fonts.

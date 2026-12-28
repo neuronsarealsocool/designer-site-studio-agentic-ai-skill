@@ -1,0 +1,119 @@
+{
+  "title": "Thread & Bloom",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/rebuilt-site-preview-bc73e279a9a7f7.jpg",
+      "bytes": 123713,
+      "sha256": "bc73e279a9a7f7518a389bc0ef226c559b7feb70328dd9fd0392f12853d785bb",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/source-85f76d6bdee27a.zip",
+      "bytes": 4037862,
+      "sha256": "85f76d6bdee27aaa6b0b7ab8b22eb9b860c7f114888a23a641e19c5a755ab49d",
+      "type": "application/zip"
+    },
+    {
+      "id": "rose",
+      "role": "Rose optimized floral/knit asset",
+      "url": "https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/rose-0df263acecccf9.webp",
+      "bytes": 438046,
+      "sha256": "0df263acecccf93f617c86dbacbc374ba11cb1eb696c3bd5478cb2f4486be6ee",
+      "type": "image/webp"
+    },
+    {
+      "id": "tulip",
+      "role": "Tulip optimized floral/knit asset",
+      "url": "https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/tulip-3e415fa2fcd072.webp",
+      "bytes": 301876,
+      "sha256": "3e415fa2fcd072780b99af9f634a2a89a4504efab0c8d36269bf3c160d94e22b",
+      "type": "image/webp"
+    },
+    {
+      "id": "daisy",
+      "role": "Daisy optimized floral/knit asset",
+      "url": "https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/daisy-2b471cab58b130.webp",
+      "bytes": 269184,
+      "sha256": "2b471cab58b130d1360bc5267e3383a9b98ae0785665d2c5991521cbd671a9fb",
+      "type": "image/webp"
+    },
+    {
+      "id": "lavender",
+      "role": "Lavender optimized floral/knit asset",
+      "url": "https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/lavender-29cc88a3e362e9.webp",
+      "bytes": 337938,
+      "sha256": "29cc88a3e362e90fa109c2eb3657d8f82b3fc7690452ca8072be324946490ce4",
+      "type": "image/webp"
+    },
+    {
+      "id": "sunflower",
+      "role": "Sunflower optimized floral/knit asset",
+      "url": "https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/sunflower-ff5e90992ee32b.webp",
+      "bytes": 296942,
+      "sha256": "ff5e90992ee32b54d78159cb8c1eeb0f6c56f82a01b6b34077464a23111982ee",
+      "type": "image/webp"
+    },
+    {
+      "id": "bluebell",
+      "role": "Bluebell optimized floral/knit asset",
+      "url": "https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/bluebell-c1ec4e399a01ea.webp",
+      "bytes": 283078,
+      "sha256": "c1ec4e399a01ea68e26cd58ab3d75c6542f349dcf6b2ee28e88ffeceb01a4300",
+      "type": "image/webp"
+    },
+    {
+      "id": "petals",
+      "role": "Petals optimized floral/knit asset",
+      "url": "https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/petals-1230df24d554e7.webp",
+      "bytes": 357486,
+      "sha256": "1230df24d554e73454ee072f700a3914a5a6744d80ab51b4ec12af000069f88b",
+      "type": "image/webp"
+    },
+    {
+      "id": "big",
+      "role": "Big optimized floral/knit asset",
+      "url": "https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/big-329b31b1d72a86.webp",
+      "bytes": 678578,
+      "sha256": "329b31b1d72a86c74e3fd3b3b55562b8286daaebfc650cea0b4af85651a90952",
+      "type": "image/webp"
+    },
+    {
+      "id": "knit",
+      "role": "Knit optimized floral/knit asset",
+      "url": "https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/knit-146e2d51600c6f.webp",
+      "bytes": 78508,
+      "sha256": "146e2d51600c6f597add2935b46895ad7c9c6ca2427a008cce4f88b1b574182e",
+      "type": "image/webp"
+    },
+    {
+      "id": "newsreader",
+      "role": "Newsreader licensed WOFF2 font",
+      "url": "https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/newsreader-6e4f2958c3a7c4.woff2",
+      "bytes": 132000,
+      "sha256": "6e4f2958c3a7c4a80acde4e5a679abe7e01bc1e30b92be3c7a8b696ef401d101",
+      "type": "font/woff2"
+    },
+    {
+      "id": "newsreader-italic",
+      "role": "Newsreader italic licensed WOFF2 font",
+      "url": "https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/newsreader-italic-5dfcd10d24af8c.woff2",
+      "bytes": 146872,
+      "sha256": "5dfcd10d24af8c82927ba57f7983dd997f7b200594c09c35a1b1ed9fc4597506",
+      "type": "font/woff2"
+    },
+    {
+      "id": "instrument-sans",
+      "role": "Instrument sans licensed WOFF2 font",
+      "url": "https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/instrument-sans-2ee17598a98d8a.woff2",
+      "bytes": 30092,
+      "sha256": "2ee17598a98d8a59e4df8152d015bec9ab8e4d5672cc0ab42bef806b568e3971",
+      "type": "font/woff2"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/thread-and-bloom/notices.txt",
+  "media_status": "Independent responsive crochet bouquet carousel, nine optimized source images, local proportional crop derivatives, three licensed fonts, actual live screenshot and exact runnable source. No music, recordings, videos or transactions."
+}

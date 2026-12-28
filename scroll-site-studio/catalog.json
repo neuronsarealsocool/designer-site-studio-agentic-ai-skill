@@ -975,6 +975,45 @@
       "asset_base_url": "https://lapis-slate-xvar.here.now/library/softwave-sound-studio/media/",
       "license_notice": "licenses/softwave-sound-studio.txt",
       "media_status": "Independent responsive WebGL2 procedural fur-ring studio and Canvas2D fallback, three licensed Poppins fonts, actual live screenshot and exact runnable source. No music, recordings, videos or transactions."
+    },
+    {
+      "id": "thread-and-bloom",
+      "title": "Thread & Bloom",
+      "description": "A handmade floral showcase with six crochet bouquet palettes, knitted ribbon transitions, drifting petals and a scroll-led gallery gathering.",
+      "index": "references/packs/thread-and-bloom.md",
+      "use_modes": [
+        "verbatim",
+        "adapted",
+        "hybrid"
+      ],
+      "distribution": "independently rewritten working prompt and independent live example with component notices",
+      "sources": [
+        {
+          "type": "working-prompt",
+          "url": "https://lapis-slate-xvar.here.now/library/thread-and-bloom/prompt.md"
+        },
+        {
+          "type": "media-manifest",
+          "url": "https://lapis-slate-xvar.here.now/library/thread-and-bloom/assets.json"
+        },
+        {
+          "type": "live-example",
+          "url": "https://thread-and-bloom.neuronsarealsocool.chatgpt.site"
+        },
+        {
+          "type": "source-reference",
+          "url": "https://motionsites.ai/design/bouquet-ribbon-slider"
+        }
+      ],
+      "media_publication_approval": "required in chat for new/selected media; explicit approval persists for unchanged assets",
+      "platform_default": "existing or user-selected stack; otherwise a suitable responsive frontend",
+      "wordpress": "optional",
+      "provider": "Replicate for new generated media",
+      "media_count": 14,
+      "asset_manifest": "assets/manifests/thread-and-bloom.json",
+      "asset_base_url": "https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/",
+      "license_notice": "licenses/thread-and-bloom.txt",
+      "media_status": "Independent responsive crochet bouquet carousel, nine optimized source images, local proportional crop derivatives, three licensed fonts, actual live screenshot and exact runnable source. No music, recordings, videos or transactions."
     }
   ]
 }
