@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.5 - 28 December 2026
+
+- Added Winterglass Atelier: independently built interactive winter storefront, actual live screenshot, exact runnable source, product images and notices.
+- The library contains 21 packs and 219 linked files.
+
 ## 0.5.4 - 28 December 2026
 
 - Added Pearl Hearing Studio: a five-chapter procedural 3D product story, independently rebuilt live Site, actual screenshot, exact runnable source and notices.

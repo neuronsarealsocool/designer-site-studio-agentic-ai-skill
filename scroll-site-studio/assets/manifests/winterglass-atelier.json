@@ -1,0 +1,71 @@
+{
+  "title": "Winterglass Atelier",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/winterglass-atelier/media/rebuilt-site-preview-1a53a375ab7d60.jpg",
+      "bytes": 62761,
+      "sha256": "1a53a375ab7d60fe29868b48b95623abcdb5176729608cae71dbd1b036ee37fd",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/winterglass-atelier/media/source-9cf9262abeec94.zip",
+      "bytes": 525039,
+      "sha256": "9cf9262abeec94b7991d455658725ab44fe515eefb534934695549f43aef7616",
+      "type": "application/zip"
+    },
+    {
+      "id": "tree",
+      "role": "Glass evergreen reference still",
+      "url": "https://lapis-slate-xvar.here.now/library/winterglass-atelier/media/tree-c13ab6848e4f7e.webp",
+      "bytes": 66420,
+      "sha256": "c13ab6848e4f7e2b88b79b5c1749eb10714eab2a82e14aa67e737c5b17c9a8cd",
+      "type": "image/webp"
+    },
+    {
+      "id": "snowflake",
+      "role": "Ruby snowflake product image",
+      "url": "https://lapis-slate-xvar.here.now/library/winterglass-atelier/media/snowflake-3d0bdea0e9c3cc.webp",
+      "bytes": 49774,
+      "sha256": "3d0bdea0e9c3ccd99e5811fc75a2ead01fac7e89c0dfaa89a46e605c14b56521",
+      "type": "image/webp"
+    },
+    {
+      "id": "cane",
+      "role": "Peppermint cane product image",
+      "url": "https://lapis-slate-xvar.here.now/library/winterglass-atelier/media/cane-5d0326ee36c166.webp",
+      "bytes": 23674,
+      "sha256": "5d0326ee36c1668ae3f02033161e77f297de0e28fab325f5f449f873cb2d4fb5",
+      "type": "image/webp"
+    },
+    {
+      "id": "mandarin",
+      "role": "Citrus globe product image",
+      "url": "https://lapis-slate-xvar.here.now/library/winterglass-atelier/media/mandarin-99b0b8110f344a.webp",
+      "bytes": 36828,
+      "sha256": "99b0b8110f344a78f78ff22e018070a66d36e46bd069eb7cafa8ce6d58b58b6e",
+      "type": "image/webp"
+    },
+    {
+      "id": "manrope",
+      "role": "Manrope WOFF2 font",
+      "url": "https://lapis-slate-xvar.here.now/library/winterglass-atelier/media/manrope-8f0d4877beac82.woff2",
+      "bytes": 23588,
+      "sha256": "8f0d4877beac82c6ff9ebc3ea7192e5e711aec7dd6dce36fb82f1461544c4a46",
+      "type": "font/woff2"
+    },
+    {
+      "id": "great-vibes",
+      "role": "Great Vibes WOFF2 font",
+      "url": "https://lapis-slate-xvar.here.now/library/winterglass-atelier/media/great-vibes-80702a61a2f766.woff2",
+      "bytes": 44152,
+      "sha256": "80702a61a2f7662ad2728f6583a27dc7211d559b6f5d9df6311e4b54ae737ea1",
+      "type": "font/woff2"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/winterglass-atelier/notices.txt",
+  "media_status": "Independent public 3D and scroll-led storefront, actual public Site screenshot, exact runnable source ZIP, four approved product images, two licensed fonts; original binary models unavailable and independently recreated. Demo order only; no music or video."
+}
