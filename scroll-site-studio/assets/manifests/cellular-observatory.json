@@ -1,0 +1,55 @@
+{
+  "title": "Cellular Observatory",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/cellular-observatory/media/rebuilt-site-preview-0c86876261d314.jpg",
+      "bytes": 63706,
+      "sha256": "0c86876261d3148923f2831f6486fcbd72915bf7d4a3badc07177d761af99fa7",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/cellular-observatory/media/source-c079b5c1c61967.zip",
+      "bytes": 553353,
+      "sha256": "c079b5c1c619670de1af8ab18bd602ebc61d5dee503d632565e95969b5b4884c",
+      "type": "application/zip"
+    },
+    {
+      "id": "test-icon-atlas",
+      "role": "Test icon atlas WebP",
+      "url": "https://lapis-slate-xvar.here.now/library/cellular-observatory/media/test-icon-atlas-7a61beece378e6.webp",
+      "bytes": 210788,
+      "sha256": "7a61beece378e608f0b8680d56752ab1bcef95c1014c1e25677130de29f35910",
+      "type": "image/webp"
+    },
+    {
+      "id": "instrument-serif",
+      "role": "Instrument Serif WOFF2 font",
+      "url": "https://lapis-slate-xvar.here.now/library/cellular-observatory/media/instrument-serif-5eb09b5ac0e28b.woff2",
+      "bytes": 21032,
+      "sha256": "5eb09b5ac0e28b67c2f041c8ba6d244604ca0c0980d65912ab2d47fed84ddc31",
+      "type": "font/woff2"
+    },
+    {
+      "id": "manrope-latin",
+      "role": "Manrope Latin WOFF2 font",
+      "url": "https://lapis-slate-xvar.here.now/library/cellular-observatory/media/manrope-latin-8c2def024c1bf3.woff2",
+      "bytes": 24532,
+      "sha256": "8c2def024c1bf31aacf3624ae3c4d701269b4ec3dc765c04830839f0d36b2d9e",
+      "type": "font/woff2"
+    },
+    {
+      "id": "manrope-cyrillic",
+      "role": "Manrope Cyrillic WOFF2 font",
+      "url": "https://lapis-slate-xvar.here.now/library/cellular-observatory/media/manrope-cyrillic-447c49583b1b73.woff2",
+      "bytes": 14352,
+      "sha256": "447c49583b1b735cc6f566151db1d24354cec41076c55dd98455cfbde9e806c1",
+      "type": "font/woff2"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/cellular-observatory/notices.txt",
+  "media_status": "Independently built public 3D cellular visualisation and searchable illustrative catalogue; actual live screenshot, runnable source ZIP, original icon atlas, three licensed fonts. Fictional example only, no medical services, music or video."
+}

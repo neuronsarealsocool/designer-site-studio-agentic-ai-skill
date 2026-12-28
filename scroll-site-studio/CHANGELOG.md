@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.6 - 28 December 2026
+
+- Added Cellular Observatory: independently built fictional cellular visualisation, actual live screenshot, exact runnable source, icon atlas and notices.
+- The library contains 22 packs and 225 linked files.
+
 ## 0.5.5 - 28 December 2026
 
 - Added Winterglass Atelier: independently built interactive winter storefront, actual live screenshot, exact runnable source, product images and notices.

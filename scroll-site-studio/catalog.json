@@ -741,6 +741,45 @@
       "asset_base_url": "https://lapis-slate-xvar.here.now/library/winterglass-atelier/media/",
       "license_notice": "licenses/winterglass-atelier.txt",
       "media_status": "Independent public 3D and scroll-led storefront, actual public Site screenshot, exact runnable source ZIP, four approved product images, two licensed fonts; original binary models unavailable and independently recreated. Demo order only; no music or video."
+    },
+    {
+      "id": "cellular-observatory",
+      "title": "Cellular Observatory",
+      "description": "An immersive fictional laboratory design study with animated 3D cells, a sample dashboard and interactive catalogue.",
+      "index": "references/packs/cellular-observatory.md",
+      "use_modes": [
+        "verbatim",
+        "adapted",
+        "hybrid"
+      ],
+      "distribution": "independently rewritten working prompt and independent live example with component notices",
+      "sources": [
+        {
+          "type": "working-prompt",
+          "url": "https://lapis-slate-xvar.here.now/library/cellular-observatory/prompt.md"
+        },
+        {
+          "type": "media-manifest",
+          "url": "https://lapis-slate-xvar.here.now/library/cellular-observatory/assets.json"
+        },
+        {
+          "type": "live-example",
+          "url": "https://cellular-observatory.neuronsarealsocool.chatgpt.site"
+        },
+        {
+          "type": "source-reference",
+          "url": "https://motionsites.ai/design/blood-lab"
+        }
+      ],
+      "media_publication_approval": "required in chat for new/selected media; explicit approval persists for unchanged assets",
+      "platform_default": "existing or user-selected stack; otherwise a suitable responsive frontend",
+      "wordpress": "optional",
+      "provider": "Replicate for new generated media",
+      "media_count": 6,
+      "asset_manifest": "assets/manifests/cellular-observatory.json",
+      "asset_base_url": "https://lapis-slate-xvar.here.now/library/cellular-observatory/media/",
+      "license_notice": "licenses/cellular-observatory.txt",
+      "media_status": "Independently built public 3D cellular visualisation and searchable illustrative catalogue; actual live screenshot, runnable source ZIP, original icon atlas, three licensed fonts. Fictional example only, no medical services, music or video."
     }
   ]
 }
