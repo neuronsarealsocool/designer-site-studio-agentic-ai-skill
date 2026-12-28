@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.7 - 28 December 2026
+
+- Added Marginalia Book Archive: independently built interactive 3D hardcover collection, actual live screenshot, runnable source, twelve covers and notices.
+- The library contains 23 packs and 242 linked files.
+
 ## 0.5.6 - 28 December 2026
 
 - Added Cellular Observatory: independently built fictional cellular visualisation, actual live screenshot, exact runnable source, icon atlas and notices.

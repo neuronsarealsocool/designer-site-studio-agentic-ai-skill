@@ -1,0 +1,143 @@
+{
+  "title": "Marginalia Book Archive",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/rebuilt-site-preview-9a3325f3d62704.jpg",
+      "bytes": 90774,
+      "sha256": "9a3325f3d62704802a11697a2979de156525943fc084f19f549ef882d4c2e64e",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/source-32d462ae3c4fe5.zip",
+      "bytes": 1846347,
+      "sha256": "32d462ae3c4fe5a355730aa2842275797cf522b07dcffbaa1180aa2510b52bd8",
+      "type": "application/zip"
+    },
+    {
+      "id": "cover-01",
+      "role": "Fictional book cover 01 WebP",
+      "url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-01-9a3da242c538e1.webp",
+      "bytes": 77082,
+      "sha256": "9a3da242c538e188a519d25abd93502b924eb5e887f98ce6de538065c8af40c0",
+      "type": "image/webp"
+    },
+    {
+      "id": "cover-02",
+      "role": "Fictional book cover 02 WebP",
+      "url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-02-93dcaa4fde21a4.webp",
+      "bytes": 83796,
+      "sha256": "93dcaa4fde21a4488102916a884bd0255fea0c977121f4980155c09fb4614273",
+      "type": "image/webp"
+    },
+    {
+      "id": "cover-03",
+      "role": "Fictional book cover 03 WebP",
+      "url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-03-b1adde45dea323.webp",
+      "bytes": 251472,
+      "sha256": "b1adde45dea3234f2de0d4c37952e0907d5c6a4e69f9def399bcf610e44ffc55",
+      "type": "image/webp"
+    },
+    {
+      "id": "cover-04",
+      "role": "Fictional book cover 04 WebP",
+      "url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-04-773181a6da292d.webp",
+      "bytes": 64704,
+      "sha256": "773181a6da292db0873f353b18bd05a8e399d7af48fa170ddcf0f1c70a221727",
+      "type": "image/webp"
+    },
+    {
+      "id": "cover-05",
+      "role": "Fictional book cover 05 WebP",
+      "url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-05-392a5f288b8e1b.webp",
+      "bytes": 192564,
+      "sha256": "392a5f288b8e1b7f02d8aea3e4dcdf083ad97e2afe18c3a40dacd82fb3321aa1",
+      "type": "image/webp"
+    },
+    {
+      "id": "cover-06",
+      "role": "Fictional book cover 06 WebP",
+      "url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-06-65dd723a2161b0.webp",
+      "bytes": 141222,
+      "sha256": "65dd723a2161b08f04f33b565242895581a785d6e0e637fb3b98dc4c6401c6af",
+      "type": "image/webp"
+    },
+    {
+      "id": "cover-07",
+      "role": "Fictional book cover 07 WebP",
+      "url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-07-013cfc283c6941.webp",
+      "bytes": 34488,
+      "sha256": "013cfc283c6941de27a9a1aa107a6eeab62a0e198ff673bd83a8965f0161a18d",
+      "type": "image/webp"
+    },
+    {
+      "id": "cover-08",
+      "role": "Fictional book cover 08 WebP",
+      "url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-08-af5c290122ea06.webp",
+      "bytes": 222522,
+      "sha256": "af5c290122ea06c22b7103313f02694c664b28d2610b8991341336f1f09aadbd",
+      "type": "image/webp"
+    },
+    {
+      "id": "cover-09",
+      "role": "Fictional book cover 09 WebP",
+      "url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-09-83c1b2f89d793f.webp",
+      "bytes": 195262,
+      "sha256": "83c1b2f89d793f91f861e3539787af4a983d69d38489312c42bb341174911e8a",
+      "type": "image/webp"
+    },
+    {
+      "id": "cover-10",
+      "role": "Fictional book cover 10 WebP",
+      "url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-10-bc84ddb00d31d9.webp",
+      "bytes": 72098,
+      "sha256": "bc84ddb00d31d9297df3dcaa6f5e4e1895c18aa8fd37efafc04a163dea360c95",
+      "type": "image/webp"
+    },
+    {
+      "id": "cover-11",
+      "role": "Fictional book cover 11 WebP",
+      "url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-11-c5b50c89ff220b.webp",
+      "bytes": 8106,
+      "sha256": "c5b50c89ff220b84053d66e7cbf58816ae3b1b1902e5ad835c803d1075b2fb1d",
+      "type": "image/webp"
+    },
+    {
+      "id": "cover-12",
+      "role": "Fictional book cover 12 WebP",
+      "url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-12-ecb38a57b4964a.webp",
+      "bytes": 85006,
+      "sha256": "ecb38a57b4964a6a147c9291b4839cfa338350cef023b4614fd075e219062784",
+      "type": "image/webp"
+    },
+    {
+      "id": "caveat",
+      "role": "Caveat WOFF2 font",
+      "url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/caveat-c5e74a40a3772b.woff2",
+      "bytes": 51068,
+      "sha256": "c5e74a40a3772bf2ac4b8a051b066a2ac12247e3d8eda18aa8ea320112fd59a1",
+      "type": "font/woff2"
+    },
+    {
+      "id": "inter-tight",
+      "role": "Inter Tight WOFF2 font",
+      "url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/inter-tight-83d548cd73ef2e.woff2",
+      "bytes": 44916,
+      "sha256": "83d548cd73ef2e039167db3adb5ea9d7a7870466ffc8a162c9820bc348938aaf",
+      "type": "font/woff2"
+    },
+    {
+      "id": "jetbrains-mono",
+      "role": "JetBrains Mono WOFF2 font",
+      "url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/jetbrains-mono-2c32b9b3ee358c.woff2",
+      "bytes": 31340,
+      "sha256": "2c32b9b3ee358c119e210f6f5195f9bd34894d78a785ff2e95d60e718e400af4",
+      "type": "font/woff2"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/notices.txt",
+  "media_status": "Independent public WebGL/CSS 3D book collection, actual live screenshot, exact runnable source, twelve original cover derivatives and three licensed fonts. Fictional books, no music or audio."
+}
