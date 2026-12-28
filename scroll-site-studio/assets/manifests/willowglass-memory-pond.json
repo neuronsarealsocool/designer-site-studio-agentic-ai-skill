@@ -1,0 +1,159 @@
+{
+  "title": "Willowglass Memory Pond",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/willowglass-memory-pond/media/rebuilt-site-preview-b3e24b264914a6.jpg",
+      "bytes": 121800,
+      "sha256": "b3e24b264914a6a28d3c9cdc36fb40146d689ee12008b3d2a4803ade7d01e636",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/willowglass-memory-pond/media/source-343fa62f465a58.zip",
+      "bytes": 6172537,
+      "sha256": "343fa62f465a58b261f09cc6b01869349f614fecd4c000b6c80f42d1ed1fb5a7",
+      "type": "application/zip"
+    },
+    {
+      "id": "photo-1",
+      "role": "Photo 1 optimized photo/scene asset",
+      "url": "https://lapis-slate-xvar.here.now/library/willowglass-memory-pond/media/photo-1-1467dfe3820bf7.webp",
+      "bytes": 143284,
+      "sha256": "1467dfe3820bf7db569e40440451ca33e50a00553052f21b7fbfa4a6057f151e",
+      "type": "image/webp"
+    },
+    {
+      "id": "photo-2",
+      "role": "Photo 2 optimized photo/scene asset",
+      "url": "https://lapis-slate-xvar.here.now/library/willowglass-memory-pond/media/photo-2-8fcca449065d87.webp",
+      "bytes": 330130,
+      "sha256": "8fcca449065d878e04d257bd35ed481cc8375073bd7b95476050f0fc81cf5226",
+      "type": "image/webp"
+    },
+    {
+      "id": "photo-3",
+      "role": "Photo 3 optimized photo/scene asset",
+      "url": "https://lapis-slate-xvar.here.now/library/willowglass-memory-pond/media/photo-3-769bd7542e86e9.webp",
+      "bytes": 200502,
+      "sha256": "769bd7542e86e9f4ac81aa78eb9cfd7b7408b43846c49551bc4dc8878261bdfd",
+      "type": "image/webp"
+    },
+    {
+      "id": "photo-4",
+      "role": "Photo 4 optimized photo/scene asset",
+      "url": "https://lapis-slate-xvar.here.now/library/willowglass-memory-pond/media/photo-4-22ef481cdaaa3a.webp",
+      "bytes": 526606,
+      "sha256": "22ef481cdaaa3a3c90a9c6aa258f9f69f64f381e52c774232afb808591b71b6a",
+      "type": "image/webp"
+    },
+    {
+      "id": "photo-5",
+      "role": "Photo 5 optimized photo/scene asset",
+      "url": "https://lapis-slate-xvar.here.now/library/willowglass-memory-pond/media/photo-5-f006da2278e431.webp",
+      "bytes": 344548,
+      "sha256": "f006da2278e4315fd49842660d332afb3ec98e81ef0f632c1cdf0aaffad0e975",
+      "type": "image/webp"
+    },
+    {
+      "id": "photo-6",
+      "role": "Photo 6 optimized photo/scene asset",
+      "url": "https://lapis-slate-xvar.here.now/library/willowglass-memory-pond/media/photo-6-c29fdaa7915551.webp",
+      "bytes": 227024,
+      "sha256": "c29fdaa7915551da78d71a3e1c59d3d88c7d1c1fb3391137ea327e42423ba103",
+      "type": "image/webp"
+    },
+    {
+      "id": "photo-7",
+      "role": "Photo 7 optimized photo/scene asset",
+      "url": "https://lapis-slate-xvar.here.now/library/willowglass-memory-pond/media/photo-7-4e00af24726451.webp",
+      "bytes": 342316,
+      "sha256": "4e00af24726451d26caa5aa1bd4af85dc8972323c0de93d0b964804ca677af2d",
+      "type": "image/webp"
+    },
+    {
+      "id": "photo-8",
+      "role": "Photo 8 optimized photo/scene asset",
+      "url": "https://lapis-slate-xvar.here.now/library/willowglass-memory-pond/media/photo-8-b9ab1b8c5f6f83.webp",
+      "bytes": 82384,
+      "sha256": "b9ab1b8c5f6f836ac6430cf4dfeb695ef218d76a11748b76db34902363aa5ee5",
+      "type": "image/webp"
+    },
+    {
+      "id": "photo-9",
+      "role": "Photo 9 optimized photo/scene asset",
+      "url": "https://lapis-slate-xvar.here.now/library/willowglass-memory-pond/media/photo-9-857c6b0b7531c3.webp",
+      "bytes": 307830,
+      "sha256": "857c6b0b7531c38b979460cce0d028dd6169092df50e6eef3bd719836cc0d4f1",
+      "type": "image/webp"
+    },
+    {
+      "id": "wall-sheet-a",
+      "role": "Wall sheet a optimized photo/scene asset",
+      "url": "https://lapis-slate-xvar.here.now/library/willowglass-memory-pond/media/wall-sheet-a-1c496853279ca3.webp",
+      "bytes": 342966,
+      "sha256": "1c496853279ca33a18fab3181c51b3e56342e1df6f9e34728ef87e18a99d6b06",
+      "type": "image/webp"
+    },
+    {
+      "id": "wall-sheet-b",
+      "role": "Wall sheet b optimized photo/scene asset",
+      "url": "https://lapis-slate-xvar.here.now/library/willowglass-memory-pond/media/wall-sheet-b-526f07c0b41e91.webp",
+      "bytes": 335118,
+      "sha256": "526f07c0b41e91614d0592fd5100d403232848f3dff359d4d9e56d09b8d1f117",
+      "type": "image/webp"
+    },
+    {
+      "id": "pond-bed",
+      "role": "Pond bed optimized photo/scene asset",
+      "url": "https://lapis-slate-xvar.here.now/library/willowglass-memory-pond/media/pond-bed-ec6d85525fcc28.webp",
+      "bytes": 412246,
+      "sha256": "ec6d85525fcc285d91d3f75d2da04153894450c0d81dc38a3a0add273c659240",
+      "type": "image/webp"
+    },
+    {
+      "id": "koi-sheet",
+      "role": "Koi sheet optimized photo/scene asset",
+      "url": "https://lapis-slate-xvar.here.now/library/willowglass-memory-pond/media/koi-sheet-acff515aaf43f1.webp",
+      "bytes": 245024,
+      "sha256": "acff515aaf43f190308fce7712acde3fdb7bd68e62e010fa34cf95a5410dd15f",
+      "type": "image/webp"
+    },
+    {
+      "id": "lily-sheet",
+      "role": "Lily sheet optimized photo/scene asset",
+      "url": "https://lapis-slate-xvar.here.now/library/willowglass-memory-pond/media/lily-sheet-705818788c9beb.webp",
+      "bytes": 288500,
+      "sha256": "705818788c9bebc7cb187c7445b94bf5e85a02f01166a73393f1e0e609742095",
+      "type": "image/webp"
+    },
+    {
+      "id": "jetty",
+      "role": "Jetty optimized photo/scene asset",
+      "url": "https://lapis-slate-xvar.here.now/library/willowglass-memory-pond/media/jetty-899e75a20ccf06.webp",
+      "bytes": 353700,
+      "sha256": "899e75a20ccf06430cf6d8201e8394854859ef2bcd0a93d661cd8248bc61862c",
+      "type": "image/webp"
+    },
+    {
+      "id": "geist",
+      "role": "Geist licensed WOFF2 font",
+      "url": "https://lapis-slate-xvar.here.now/library/willowglass-memory-pond/media/geist-9b6f5ff45b278c.woff2",
+      "bytes": 29288,
+      "sha256": "9b6f5ff45b278c744b5f379a2c4ecbaf858a842b8eaf82ac8d21b699ca16c608",
+      "type": "font/woff2"
+    },
+    {
+      "id": "geist-mono",
+      "role": "Geist mono licensed WOFF2 font",
+      "url": "https://lapis-slate-xvar.here.now/library/willowglass-memory-pond/media/geist-mono-5f3d6ad60f29d6.woff2",
+      "bytes": 23108,
+      "sha256": "5f3d6ad60f29d6cb708414ec6887163d63bf197377ef5417d2483ff31ace6c3b",
+      "type": "font/woff2"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/willowglass-memory-pond/notices.txt",
+  "media_status": "Independent responsive public WebGL spiral gallery and canvas pond with fifteen optimized source images, local proportional crops, two licensed fonts, actual live pond screenshot, and exact runnable source. Original local procedural non-musical ambience; no recordings, videos, or transactions."
+}

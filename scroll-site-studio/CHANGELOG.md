@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.10 - 29 December 2026
+
+- Added Willowglass Memory Pond: independently rebuilt scroll-driven 3D photo well and interactive koi pond, actual live screenshot, runnable source, fifteen images and font notices.
+- The library contains 26 packs and 286 linked files.
+
 ## 0.5.9 - 29 December 2026
 
 - Added Silvergrain Photo Lab: independently built interactive film lab, local developing mask, actual live mid-reveal screenshot, runnable source, six image assets and font notices.
