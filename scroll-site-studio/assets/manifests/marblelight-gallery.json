@@ -1,0 +1,87 @@
+{
+  "title": "Marblelight Gallery",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/marblelight-gallery/media/rebuilt-site-preview-1a2a9b252a7dcc.jpg",
+      "bytes": 204681,
+      "sha256": "1a2a9b252a7dcc076b420a7c0f27fa4f4c9d476f22e20f0838e38014bc1ffb83",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/marblelight-gallery/media/source-9bd31ed2a5fdf6.zip",
+      "bytes": 894002,
+      "sha256": "9bd31ed2a5fdf6c14df2b79466b33de8249112cf5ecb6430458e2be0832a47f4",
+      "type": "application/zip"
+    },
+    {
+      "id": "room",
+      "role": "Room optimized visual still",
+      "url": "https://lapis-slate-xvar.here.now/library/marblelight-gallery/media/room-6b9a20518882f9.webp",
+      "bytes": 451122,
+      "sha256": "6b9a20518882f9956bf9618fcfeec74ffb542632e7db6a4726d578dc50f96031",
+      "type": "image/webp"
+    },
+    {
+      "id": "portrait",
+      "role": "Portrait optimized visual still",
+      "url": "https://lapis-slate-xvar.here.now/library/marblelight-gallery/media/portrait-b52588b32ae02b.webp",
+      "bytes": 84712,
+      "sha256": "b52588b32ae02b4da5690085998b592c1ffee8996e4e2348ce512f94b106cc99",
+      "type": "image/webp"
+    },
+    {
+      "id": "lantern",
+      "role": "Lantern optimized visual still",
+      "url": "https://lapis-slate-xvar.here.now/library/marblelight-gallery/media/lantern-7fd6b8141c215e.webp",
+      "bytes": 137616,
+      "sha256": "7fd6b8141c215eb8f3db3c010ff602a447a70199edc27d75860631a9b0d485ce",
+      "type": "image/webp"
+    },
+    {
+      "id": "reader",
+      "role": "Reader optimized visual still",
+      "url": "https://lapis-slate-xvar.here.now/library/marblelight-gallery/media/reader-8195ea38e82e46.webp",
+      "bytes": 76326,
+      "sha256": "8195ea38e82e460dae1967e31686be5d6f75a9d022cce1df151b6658e99a4dbb",
+      "type": "image/webp"
+    },
+    {
+      "id": "shepherd",
+      "role": "Shepherd optimized visual still",
+      "url": "https://lapis-slate-xvar.here.now/library/marblelight-gallery/media/shepherd-839e7ccf6997ab.webp",
+      "bytes": 108560,
+      "sha256": "839e7ccf6997ab77259951176bd741b7ea6e4347bb4b6e43105e232e5e9ba82c",
+      "type": "image/webp"
+    },
+    {
+      "id": "poppins-400",
+      "role": "Poppins 400 licensed WOFF2 font",
+      "url": "https://lapis-slate-xvar.here.now/library/marblelight-gallery/media/poppins-400-3dc5d0c52428fe.woff2",
+      "bytes": 7900,
+      "sha256": "3dc5d0c52428fe1696264907a1054ebbaac07f8cbe45832c105f819c2ae397c0",
+      "type": "font/woff2"
+    },
+    {
+      "id": "poppins-500",
+      "role": "Poppins 500 licensed WOFF2 font",
+      "url": "https://lapis-slate-xvar.here.now/library/marblelight-gallery/media/poppins-500-289e0afc8be731.woff2",
+      "bytes": 7740,
+      "sha256": "289e0afc8be731a86822349e54557296f145926496bd2138db1bac0db77f77a2",
+      "type": "font/woff2"
+    },
+    {
+      "id": "poppins-600",
+      "role": "Poppins 600 licensed WOFF2 font",
+      "url": "https://lapis-slate-xvar.here.now/library/marblelight-gallery/media/poppins-600-872e862918591a.woff2",
+      "bytes": 7992,
+      "sha256": "872e862918591a9e824dc03ed92f05729435ffbb8ebbb10eff7eda26592b1798",
+      "type": "font/woff2"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/marblelight-gallery/notices.txt",
+  "media_status": "Independent responsive spatial sculpture salon, five optimized still images, three licensed Poppins fonts, photographed relief-layer rotation, actual live screenshot and runnable source. No original video or audio, scans or transactions."
+}

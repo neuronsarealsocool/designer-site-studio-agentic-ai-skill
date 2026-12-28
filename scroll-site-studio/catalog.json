@@ -1014,6 +1014,45 @@
       "asset_base_url": "https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/",
       "license_notice": "licenses/thread-and-bloom.txt",
       "media_status": "Independent responsive crochet bouquet carousel, nine optimized source images, local proportional crop derivatives, three licensed fonts, actual live screenshot and exact runnable source. No music, recordings, videos or transactions."
+    },
+    {
+      "id": "marblelight-gallery",
+      "title": "Marblelight Gallery",
+      "description": "A spatial museum salon with three rotatable marble photographic reliefs, frosted glass, detail notes, room expansion and a local study book.",
+      "index": "references/packs/marblelight-gallery.md",
+      "use_modes": [
+        "verbatim",
+        "adapted",
+        "hybrid"
+      ],
+      "distribution": "independently rewritten working prompt and independent live example with component notices",
+      "sources": [
+        {
+          "type": "working-prompt",
+          "url": "https://lapis-slate-xvar.here.now/library/marblelight-gallery/prompt.md"
+        },
+        {
+          "type": "media-manifest",
+          "url": "https://lapis-slate-xvar.here.now/library/marblelight-gallery/assets.json"
+        },
+        {
+          "type": "live-example",
+          "url": "https://marblelight-gallery.neuronsarealsocool.chatgpt.site"
+        },
+        {
+          "type": "source-reference",
+          "url": "https://motionsites.ai/design/sculpture-gallery"
+        }
+      ],
+      "media_publication_approval": "required in chat for new/selected media; explicit approval persists for unchanged assets",
+      "platform_default": "existing or user-selected stack; otherwise a suitable responsive frontend",
+      "wordpress": "optional",
+      "provider": "Replicate for new generated media",
+      "media_count": 10,
+      "asset_manifest": "assets/manifests/marblelight-gallery.json",
+      "asset_base_url": "https://lapis-slate-xvar.here.now/library/marblelight-gallery/media/",
+      "license_notice": "licenses/marblelight-gallery.txt",
+      "media_status": "Independent responsive spatial sculpture salon, five optimized still images, three licensed Poppins fonts, photographed relief-layer rotation, actual live screenshot and runnable source. No original video or audio, scans or transactions."
     }
   ]
 }

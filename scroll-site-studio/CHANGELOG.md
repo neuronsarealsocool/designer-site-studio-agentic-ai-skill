@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.13 - 29 December 2026
+
+- Added Marblelight Gallery: independently rebuilt spatial sculpture gallery, actual live screenshot, runnable source and licensed fonts.
+- The library contains 29 packs and 315 linked files.
+
 ## 0.5.12 - 29 December 2026
 
 - Added Thread & Bloom: independently rebuilt crochet bouquet showcase and scroll-led gallery, actual live screenshot, runnable source and licensed fonts.
