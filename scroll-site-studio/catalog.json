@@ -858,6 +858,45 @@
       "asset_base_url": "https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/",
       "license_notice": "licenses/potting-shed-workwear.txt",
       "media_status": "Independent public responsive garden-workwear shop with ten optimized image sheets and local garment/model crops, actual live screenshot, exact runnable source and a licensed font. Fictional local demo basket only; no video, music or transaction."
+    },
+    {
+      "id": "silvergrain-photo-lab",
+      "title": "Silvergrain Photo Lab",
+      "description": "An interactive fictional analogue film lab where visitors lift prints from a pocket, develop them under red light, and turn them over to reveal handwritten stories.",
+      "index": "references/packs/silvergrain-photo-lab.md",
+      "use_modes": [
+        "verbatim",
+        "adapted",
+        "hybrid"
+      ],
+      "distribution": "independently rewritten working prompt and independent live example with component notices",
+      "sources": [
+        {
+          "type": "working-prompt",
+          "url": "https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/prompt.md"
+        },
+        {
+          "type": "media-manifest",
+          "url": "https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/assets.json"
+        },
+        {
+          "type": "live-example",
+          "url": "https://silvergrain-photo-lab.neuronsarealsocool.chatgpt.site"
+        },
+        {
+          "type": "source-reference",
+          "url": "https://motionsites.ai/design/photo-pocket-pop"
+        }
+      ],
+      "media_publication_approval": "required in chat for new/selected media; explicit approval persists for unchanged assets",
+      "platform_default": "existing or user-selected stack; otherwise a suitable responsive frontend",
+      "wordpress": "optional",
+      "provider": "Replicate for new generated media",
+      "media_count": 12,
+      "asset_manifest": "assets/manifests/silvergrain-photo-lab.json",
+      "asset_base_url": "https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/",
+      "license_notice": "licenses/silvergrain-photo-lab.txt",
+      "media_status": "Independent responsive public photo-lab with six image assets, four licensed fonts, actual live screenshot of partially developed camera photograph, and exact runnable source. No audio, video or transactions."
     }
   ]
 }

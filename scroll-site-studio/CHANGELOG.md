@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.9 - 29 December 2026
+
+- Added Silvergrain Photo Lab: independently built interactive film lab, local developing mask, actual live mid-reveal screenshot, runnable source, six image assets and font notices.
+- The library contains 25 packs and 267 linked files.
+
 ## 0.5.8 - 28 December 2026
 
 - Added Potting Shed Workwear: independently built tactile garden-workwear shop, actual live screenshot, runnable source, ten optimized image sheets and notices.

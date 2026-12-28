@@ -1,0 +1,103 @@
+{
+  "title": "Silvergrain Photo Lab",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/rebuilt-site-preview-2ca82783e1c2dc.jpg",
+      "bytes": 74582,
+      "sha256": "2ca82783e1c2dc31b41a0b405a2740528e1385b78f86822a4f44a2c26c966ea6",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/source-7c2a1ae2f00a77.zip",
+      "bytes": 1224621,
+      "sha256": "7c2a1ae2f00a779b3b24a06dddae0d9139e77b7cb224def9d02f8e54bfc5646d",
+      "type": "application/zip"
+    },
+    {
+      "id": "darkroom",
+      "role": "Darkroom photo asset",
+      "url": "https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/darkroom-2643b1aef68e05.webp",
+      "bytes": 135762,
+      "sha256": "2643b1aef68e05082ba6adfd69c1d88ebe65e562799edf5336210af27d57be7a",
+      "type": "image/webp"
+    },
+    {
+      "id": "camera",
+      "role": "Camera photo asset",
+      "url": "https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/camera-b7f69200f5a421.webp",
+      "bytes": 202754,
+      "sha256": "b7f69200f5a421ba09d82e7ce379e194807e1d5c8dcf404cafa2bf459b83695f",
+      "type": "image/webp"
+    },
+    {
+      "id": "negatives",
+      "role": "Negatives photo asset",
+      "url": "https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/negatives-2a41d9be5d8328.webp",
+      "bytes": 160560,
+      "sha256": "2a41d9be5d832852257fc450cc9d480d697795da5e4703287fe3d2e5d5730f62",
+      "type": "image/webp"
+    },
+    {
+      "id": "portrait",
+      "role": "Portrait photo asset",
+      "url": "https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/portrait-8369e038993eef.webp",
+      "bytes": 304534,
+      "sha256": "8369e038993eef0cb7be6c4ba543538a0fc706f6f8e25715a9b04d57a87485ad",
+      "type": "image/webp"
+    },
+    {
+      "id": "friends",
+      "role": "Friends photo asset",
+      "url": "https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/friends-8c2ed6b82da55b.webp",
+      "bytes": 257896,
+      "sha256": "8c2ed6b82da55befe18ab3176b95ec3c27d9ccd6d31f8704803dfc2ec832d2c8",
+      "type": "image/webp"
+    },
+    {
+      "id": "mascot",
+      "role": "Mascot photo asset",
+      "url": "https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/mascot-120dedc69e1d2c.webp",
+      "bytes": 82788,
+      "sha256": "120dedc69e1d2c7e0aab50b8067c02d3ad3a901d3b1aab072a43d41be6042bea",
+      "type": "image/webp"
+    },
+    {
+      "id": "montserrat-bold",
+      "role": "Montserrat bold licensed WOFF2 font",
+      "url": "https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/montserrat-bold-f9d9e65b15372c.woff2",
+      "bytes": 18824,
+      "sha256": "f9d9e65b15372cebcafc3acd1e664a564c5c4b23278de4d5760de9a13c530371",
+      "type": "font/woff2"
+    },
+    {
+      "id": "hanken-regular",
+      "role": "Hanken regular licensed WOFF2 font",
+      "url": "https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/hanken-regular-787b3fdd0b7e6d.woff2",
+      "bytes": 13460,
+      "sha256": "787b3fdd0b7e6d59ae7ce14ce7a41d1a44616584b4c919b527da951972d5d87d",
+      "type": "font/woff2"
+    },
+    {
+      "id": "hanken-semibold",
+      "role": "Hanken semibold licensed WOFF2 font",
+      "url": "https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/hanken-semibold-58f23b7ae3e13b.woff2",
+      "bytes": 13780,
+      "sha256": "58f23b7ae3e13b21a4dca4c05360be87b3531d60fc1cbff89732cac8fb3019ae",
+      "type": "font/woff2"
+    },
+    {
+      "id": "handwritten",
+      "role": "Handwritten licensed WOFF2 font",
+      "url": "https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/handwritten-84e79a16406aaa.woff2",
+      "bytes": 16096,
+      "sha256": "84e79a16406aaa9d2bc81583fa7e9f692ed0ad1612967a7deb5ef47f8c1fc6c5",
+      "type": "font/woff2"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/notices.txt",
+  "media_status": "Independent responsive public photo-lab with six image assets, four licensed fonts, actual live screenshot of partially developed camera photograph, and exact runnable source. No audio, video or transactions."
+}
