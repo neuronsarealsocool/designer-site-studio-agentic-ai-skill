@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.23 - 30 December 2026
+
+- Added Copper & Noodle: independently rebuilt illustrated pasta storefront, scroll and direct controls, six original SVGs and local basket, actual screenshot and runnable source.
+- The library contains 39 packs and 385 linked files.
+
 ## 0.5.22 - 30 December 2026
 
 - Added Bloomfield Morphology: independently rebuilt botanical point-cloud study, scroll and direct controls, original SVG motif, actual screenshot and runnable source.

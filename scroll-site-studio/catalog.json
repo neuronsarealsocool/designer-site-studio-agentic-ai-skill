@@ -1404,6 +1404,45 @@
       "asset_base_url": "https://lapis-slate-xvar.here.now/library/bloomfield-morphology/media/",
       "license_notice": "licenses/bloomfield-morphology.txt",
       "media_status": "Independent responsive botanical field study, procedural 2,400-point projected 3D canvas, scroll interpolation, direct phase and slider controls, optional camera rotation, original SVG line diagram, actual live screenshot and runnable source. No source assets or scientific simulation."
+    },
+    {
+      "id": "copper-noodle",
+      "title": "Copper & Noodle",
+      "description": "An independent illustrated fictional pasta storefront with scroll-linked sauce chapters, three original cartons and a functional local demo basket.",
+      "index": "references/packs/copper-noodle.md",
+      "use_modes": [
+        "verbatim",
+        "adapted",
+        "hybrid"
+      ],
+      "distribution": "independently rewritten working prompt and independent live example with component notices",
+      "sources": [
+        {
+          "type": "working-prompt",
+          "url": "https://lapis-slate-xvar.here.now/library/copper-noodle/prompt.md"
+        },
+        {
+          "type": "media-manifest",
+          "url": "https://lapis-slate-xvar.here.now/library/copper-noodle/assets.json"
+        },
+        {
+          "type": "live-example",
+          "url": "https://copper-noodle.neuronsarealsocool.chatgpt.site"
+        },
+        {
+          "type": "source-reference",
+          "url": "https://motionsites.ai/design/peanut-pasta"
+        }
+      ],
+      "media_publication_approval": "required in chat for new/selected media; explicit approval persists for unchanged assets",
+      "platform_default": "existing or user-selected stack; otherwise a suitable responsive frontend",
+      "wordpress": "optional",
+      "provider": "Replicate for new generated media",
+      "media_count": 8,
+      "asset_manifest": "assets/manifests/copper-noodle.json",
+      "asset_base_url": "https://lapis-slate-xvar.here.now/library/copper-noodle/media/",
+      "license_notice": "licenses/copper-noodle.txt",
+      "media_status": "Independent responsive fictional pasta storefront, six original SVG illustrations, scroll-linked chapter crossfade, direct controls, local basket with quantity and removal, actual screenshot and runnable source. No source media, external checkout or real purchases."
     }
   ]
 }

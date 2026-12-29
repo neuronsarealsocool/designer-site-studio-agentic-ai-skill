@@ -1,0 +1,71 @@
+{
+  "title": "Copper & Noodle",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/copper-noodle/media/rebuilt-site-preview-27105be3bd4ae3.jpg",
+      "bytes": 89874,
+      "sha256": "27105be3bd4ae39f85f49b6e4d220b4b3f9f86ecbe505efbd13a5b1a89476d17",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/copper-noodle/media/source-2ab09b7dc2daea.zip",
+      "bytes": 15456,
+      "sha256": "2ab09b7dc2daea4c74f58c7bf687938e70456e0f5be2b2decf839cc5ec4cf92b",
+      "type": "application/zip"
+    },
+    {
+      "id": "jar",
+      "role": "Original roasted peanut jar illustration",
+      "url": "https://lapis-slate-xvar.here.now/library/copper-noodle/media/jar-7447372c34a191.svg",
+      "bytes": 4016,
+      "sha256": "7447372c34a1917041f558b16dfe580c4684497c5ee1ee08c26006614d617c74",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "ribbons",
+      "role": "Original folded pasta illustration",
+      "url": "https://lapis-slate-xvar.here.now/library/copper-noodle/media/ribbons-5b0636a4aa23aa.svg",
+      "bytes": 8128,
+      "sha256": "5b0636a4aa23aabbd89e2835a793752fa9a7074331301217049b31ea1c1bd373",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "bowl",
+      "role": "Original finished bowl illustration",
+      "url": "https://lapis-slate-xvar.here.now/library/copper-noodle/media/bowl-cbc0d8f9f0c558.svg",
+      "bytes": 7996,
+      "sha256": "cbc0d8f9f0c5587d95f7a45a5e98aa3cf28b49036482d73249ccb30a687921a1",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "twists",
+      "role": "Original twists carton illustration",
+      "url": "https://lapis-slate-xvar.here.now/library/copper-noodle/media/twists-c5679ea732af74.svg",
+      "bytes": 2617,
+      "sha256": "c5679ea732af74cc84a0011c729afe9572ad13c06fca5f57e6726b44a5113cc4",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "ribbons-pack",
+      "role": "Original ribbons carton illustration",
+      "url": "https://lapis-slate-xvar.here.now/library/copper-noodle/media/ribbons-pack-dba72419c2c4bf.svg",
+      "bytes": 2618,
+      "sha256": "dba72419c2c4bfa0b2de9bf52841eb018307eb4fada75f597ba84844dc64ee8a",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "tubes",
+      "role": "Original tubes carton illustration",
+      "url": "https://lapis-slate-xvar.here.now/library/copper-noodle/media/tubes-6d005ef64910e1.svg",
+      "bytes": 2987,
+      "sha256": "6d005ef64910e1bf70afa21e108be097099244aef1c80e357d1220502c4e8052",
+      "type": "image/svg+xml"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/copper-noodle/notices.txt",
+  "media_status": "Independent responsive fictional pasta storefront, six original SVG illustrations, scroll-linked chapter crossfade, direct controls, local basket with quantity and removal, actual screenshot and runnable source. No source media, external checkout or real purchases."
+}
