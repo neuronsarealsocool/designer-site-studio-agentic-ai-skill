@@ -1,4 +1,4 @@
-# Scroll Site Studio 0.5.21
+# Scroll Site Studio 0.5.22
 
 A portable high-end website skill and template library for Codex or Claude Code. Scroll effects are optional. Built from the
 Alder & Form workflow, with complete Scroll World, Scroll Craft and Replicate Media
@@ -130,7 +130,7 @@ recognizable imagery can identify a source; neutral naming is not full anonymity
 
 ## Expanded reference library
 
-Thirty-seven packs cover architecture, hospitality, commerce, aviation, racing, film, particle interfaces, archives, natural-history viewers and production workflows. The catalog links 374 media and support files, including the eight user-hosted resources for [Rainy harbour penthouse](references/packs/rainy-harbour-penthouse.md). The Alder & Form pack includes its approved live-site screenshot and a detailed media brief; the Point-cloud companion pack now includes its approved exact geometry and required notice. Detailed neutral source documents are maintained privately when public redistribution terms are unclear.
+Thirty-eight packs cover architecture, hospitality, commerce, aviation, racing, film, particle interfaces, archives, natural-history viewers and production workflows. The catalog links 377 media and support files, including the eight user-hosted resources for [Rainy harbour penthouse](references/packs/rainy-harbour-penthouse.md). The Alder & Form pack includes its approved live-site screenshot and a detailed media brief; the Point-cloud companion pack now includes its approved exact geometry and required notice. Detailed neutral source documents are maintained privately when public redistribution terms are unclear.
 
 
 ## Kasumi Mountain Retreat
@@ -141,7 +141,7 @@ Made with Nano Banana 3 via Replicate. Explore five scenes with separate desktop
 
 ## Clothes Rack Showroom
 
-[Clothes Rack Showroom](references/packs/clothes-rack-showroom.md) includes a full working prompt, an approved preview and a ready-to-run Three.js source archive. Two perpendicular clothing walls, pointer-controlled camera views, collection navigation, product details and a demo bag are included. The library now has 37 packs and 374 linked media/support files.
+[Clothes Rack Showroom](references/packs/clothes-rack-showroom.md) includes a full working prompt, an approved preview and a ready-to-run Three.js source archive. Two perpendicular clothing walls, pointer-controlled camera views, collection navigation, product details and a demo bag are included. The library now has 38 packs and 377 linked media/support files.
 
 
 ## Ocean Rider
@@ -237,3 +237,8 @@ Six original SVG pendant and detail illustrations, construction toggle, light co
 ## Lantern Ledger
 
 Three original SVG maps, moving lens, interactive evidence and locally saved solutions, actual screenshot and runnable source.
+
+
+## Bloomfield Morphology
+
+Procedural point-cloud morphing, one original SVG motif, manual and scroll controls, actual screenshot and runnable source.

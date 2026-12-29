@@ -1,0 +1,1 @@
+Bloomfield Morphology — original artwork, code and fictional illustrative exhibit independently authored for Designer Site Studio. Source reference: free Scrollhaus sampler Morphos, https://github.com/amj1994/scrollhaus-free/tree/main/sites/morphos. Original code and assets are retained privately and not redistributed. No external fonts, media, models or dependencies.

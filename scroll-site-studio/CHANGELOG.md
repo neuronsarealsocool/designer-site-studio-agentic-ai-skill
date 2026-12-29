@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.22 - 30 December 2026
+
+- Added Bloomfield Morphology: independently rebuilt botanical point-cloud study, scroll and direct controls, original SVG motif, actual screenshot and runnable source.
+- The library contains 38 packs and 377 linked files.
+
 ## 0.5.21 - 30 December 2026
 
 - Added Lantern Ledger: independently rebuilt mystery journal, three original SVG illustrations, evidence and solution mechanics, actual screenshot and runnable source.

@@ -1,0 +1,31 @@
+{
+  "title": "Bloomfield Morphology",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/bloomfield-morphology/media/rebuilt-site-preview-af6a491f3275f3.jpg",
+      "bytes": 74623,
+      "sha256": "af6a491f3275f3a15332307752c4531ecdf52f0273d4393ca28b80e3f915e5f5",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/bloomfield-morphology/media/source-92bb7716adfa56.zip",
+      "bytes": 8560,
+      "sha256": "92bb7716adfa560afe03bb9f8bea6473b1141facbec7fc72b6e98cea0a820189",
+      "type": "application/zip"
+    },
+    {
+      "id": "phase-motif",
+      "role": "Original three-form botanical line diagram",
+      "url": "https://lapis-slate-xvar.here.now/library/bloomfield-morphology/media/phase-motif-a7aff2dc1e908d.svg",
+      "bytes": 1081,
+      "sha256": "a7aff2dc1e908d33c8e352e52e73858bcbadaf274aa32a719fe6b6bbe7ca86eb",
+      "type": "image/svg+xml"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/bloomfield-morphology/notices.txt",
+  "media_status": "Independent responsive botanical field study, procedural 2,400-point projected 3D canvas, scroll interpolation, direct phase and slider controls, optional camera rotation, original SVG line diagram, actual live screenshot and runnable source. No source assets or scientific simulation."
+}
