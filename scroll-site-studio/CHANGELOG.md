@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.21 - 30 December 2026
+
+- Added Lantern Ledger: independently rebuilt mystery journal, three original SVG illustrations, evidence and solution mechanics, actual screenshot and runnable source.
+- The library contains 37 packs and 374 linked files.
+
 ## 0.5.20 - 30 December 2026
 
 - Added Emberform Lighting: independently rebuilt pendant-light study, six original SVG illustrations, construction toggle and interactive configurator, actual screenshot and runnable source.

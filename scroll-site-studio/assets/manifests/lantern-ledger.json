@@ -1,0 +1,47 @@
+{
+  "title": "Lantern Ledger",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/lantern-ledger/media/rebuilt-site-preview-2dbfe46db3ea4b.jpg",
+      "bytes": 138000,
+      "sha256": "2dbfe46db3ea4b2edcec256a2b5456b3ba4d7ae9ffc699d04623c171a736bee6",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/lantern-ledger/media/source-4dd6d53ae9febd.zip",
+      "bytes": 10718,
+      "sha256": "4dd6d53ae9febd4c7550d0a9930c7e88c3f1612d49d8dfbfb1e799727905c982",
+      "type": "application/zip"
+    },
+    {
+      "id": "canal",
+      "role": "Original canal district map",
+      "url": "https://lapis-slate-xvar.here.now/library/lantern-ledger/media/canal-9d3ea44ff44ea6.svg",
+      "bytes": 4471,
+      "sha256": "9d3ea44ff44ea63da06cbda9e68f15b05af6ea3ae85f275690d9868fef577ecc",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "glasshouse",
+      "role": "Original glasshouse map",
+      "url": "https://lapis-slate-xvar.here.now/library/lantern-ledger/media/glasshouse-c1fa42938beae2.svg",
+      "bytes": 8115,
+      "sha256": "c1fa42938beae29953685a9598cf0c9d0a2391dce6b401b6983fe9e28e3128e5",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "observatory",
+      "role": "Original observatory map",
+      "url": "https://lapis-slate-xvar.here.now/library/lantern-ledger/media/observatory-c725f7991aa51c.svg",
+      "bytes": 4119,
+      "sha256": "c725f7991aa51ce15f91cbedee465cdd43dea6e199e41e30fedee03d76310ed5",
+      "type": "image/svg+xml"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/lantern-ledger/notices.txt",
+  "media_status": "Independent responsive illustrated mystery game, three original SVG maps, evidence inspection by pointer or keyboard, solution checking, local persistence, actual screenshot and runnable source. No source media or real cases."
+}

@@ -1326,6 +1326,45 @@
       "asset_base_url": "https://lapis-slate-xvar.here.now/library/emberform-lighting/media/",
       "license_notice": "licenses/emberform-lighting.txt",
       "media_status": "Independent responsive pendant lighting design, six original SVG illustrations, assembly toggle, four material finishes, light-level simulation, local save, actual live screenshot and runnable source. No source media, real purchases or performance claims."
+    },
+    {
+      "id": "lantern-ledger",
+      "title": "Lantern Ledger",
+      "description": "An independent illustrated mystery journal with three fictional lost-object puzzles, interactive evidence maps, a movable lens and locally saved case solutions.",
+      "index": "references/packs/lantern-ledger.md",
+      "use_modes": [
+        "verbatim",
+        "adapted",
+        "hybrid"
+      ],
+      "distribution": "independently rewritten working prompt and independent live example with component notices",
+      "sources": [
+        {
+          "type": "working-prompt",
+          "url": "https://lapis-slate-xvar.here.now/library/lantern-ledger/prompt.md"
+        },
+        {
+          "type": "media-manifest",
+          "url": "https://lapis-slate-xvar.here.now/library/lantern-ledger/assets.json"
+        },
+        {
+          "type": "live-example",
+          "url": "https://lantern-ledger.neuronsarealsocool.chatgpt.site"
+        },
+        {
+          "type": "source-reference",
+          "url": "https://motionsites.ai/design/casebook"
+        }
+      ],
+      "media_publication_approval": "required in chat for new/selected media; explicit approval persists for unchanged assets",
+      "platform_default": "existing or user-selected stack; otherwise a suitable responsive frontend",
+      "wordpress": "optional",
+      "provider": "Replicate for new generated media",
+      "media_count": 5,
+      "asset_manifest": "assets/manifests/lantern-ledger.json",
+      "asset_base_url": "https://lapis-slate-xvar.here.now/library/lantern-ledger/media/",
+      "license_notice": "licenses/lantern-ledger.txt",
+      "media_status": "Independent responsive illustrated mystery game, three original SVG maps, evidence inspection by pointer or keyboard, solution checking, local persistence, actual screenshot and runnable source. No source media or real cases."
     }
   ]
 }
