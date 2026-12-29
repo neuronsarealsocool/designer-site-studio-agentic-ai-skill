@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.19 - 30 December 2026
+
+- Added Fieldmark Harvest: independently rebuilt vineyard operations dashboard, two original SVG illustrations, synchronized field selection and local work-order simulation, actual screenshot and runnable source.
+- The library contains 35 packs and 361 linked files.
+
 ## 0.5.18 - 29 December 2026
 
 - Added Prismline Optics: independently rebuilt optical design showcase, five original SVG studies, interactive chapters and tint selection, actual screenshot and runnable source.

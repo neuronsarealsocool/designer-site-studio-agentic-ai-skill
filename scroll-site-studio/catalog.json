@@ -1248,6 +1248,45 @@
       "asset_base_url": "https://lapis-slate-xvar.here.now/library/prismline-optics/media/",
       "license_notice": "licenses/prismline-optics.txt",
       "media_status": "Independent responsive optical product narrative, five original SVG illustrations, chapter controls, scroll-led image selection, selectable tints, local save, actual live screenshot and runnable source. No source media, audio, real purchases or performance claims."
+    },
+    {
+      "id": "fieldmark-harvest",
+      "title": "Fieldmark Harvest",
+      "description": "A fictional vineyard operations dashboard with an illustrated field map, synchronized work orders, harvest metrics and locally persisted simulated state.",
+      "index": "references/packs/fieldmark-harvest.md",
+      "use_modes": [
+        "verbatim",
+        "adapted",
+        "hybrid"
+      ],
+      "distribution": "independently rewritten working prompt and independent live example with component notices",
+      "sources": [
+        {
+          "type": "working-prompt",
+          "url": "https://lapis-slate-xvar.here.now/library/fieldmark-harvest/prompt.md"
+        },
+        {
+          "type": "media-manifest",
+          "url": "https://lapis-slate-xvar.here.now/library/fieldmark-harvest/assets.json"
+        },
+        {
+          "type": "live-example",
+          "url": "https://fieldmark-harvest.neuronsarealsocool.chatgpt.site"
+        },
+        {
+          "type": "source-reference",
+          "url": "https://motionsites.ai/design/vineyard-ops"
+        }
+      ],
+      "media_publication_approval": "required in chat for new/selected media; explicit approval persists for unchanged assets",
+      "platform_default": "existing or user-selected stack; otherwise a suitable responsive frontend",
+      "wordpress": "optional",
+      "provider": "Replicate for new generated media",
+      "media_count": 4,
+      "asset_manifest": "assets/manifests/fieldmark-harvest.json",
+      "asset_base_url": "https://lapis-slate-xvar.here.now/library/fieldmark-harvest/media/",
+      "license_notice": "licenses/fieldmark-harvest.txt",
+      "media_status": "Independent responsive vineyard dashboard, two original SVG illustrations, five selectable fields, synchronized simulated work orders, harvest overview, activity feed and local persistence/reset. Actual live screenshot and runnable source. No original source media or real operations."
     }
   ]
 }

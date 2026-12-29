@@ -1,0 +1,39 @@
+{
+  "title": "Fieldmark Harvest",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/fieldmark-harvest/media/rebuilt-site-preview-a93bf033e494a5.jpg",
+      "bytes": 129899,
+      "sha256": "a93bf033e494a565f6663bb3f64439dec913821d483d000b5d60bf6d2e0b0809",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/fieldmark-harvest/media/source-75c92f356e559e.zip",
+      "bytes": 14333,
+      "sha256": "75c92f356e559e53b512850df5214aef5e354791fff4b89606f9a1a6c3bef94a",
+      "type": "application/zip"
+    },
+    {
+      "id": "field-map",
+      "role": "Original autumn vineyard map illustration",
+      "url": "https://lapis-slate-xvar.here.now/library/fieldmark-harvest/media/field-map-78689f4f2761cd.svg",
+      "bytes": 93142,
+      "sha256": "78689f4f2761cd18b9ae34d5ddc59b5e2f860d56250cf826719f12c897dda8b4",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "grape-mark",
+      "role": "Original grape cluster illustration",
+      "url": "https://lapis-slate-xvar.here.now/library/fieldmark-harvest/media/grape-mark-fc11e8b82d4c6c.svg",
+      "bytes": 1727,
+      "sha256": "fc11e8b82d4c6c816f83f00798e49806c906df1ca62edc30f630585757723994",
+      "type": "image/svg+xml"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/fieldmark-harvest/notices.txt",
+  "media_status": "Independent responsive vineyard dashboard, two original SVG illustrations, five selectable fields, synchronized simulated work orders, harvest overview, activity feed and local persistence/reset. Actual live screenshot and runnable source. No original source media or real operations."
+}
