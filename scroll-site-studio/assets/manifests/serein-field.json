@@ -1,0 +1,71 @@
+{
+  "title": "Serein Field",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/serein-field/media/rebuilt-site-preview-2e5a7cbfe36e47.jpg",
+      "bytes": 96459,
+      "sha256": "2e5a7cbfe36e474127acf69975ffdedeb4dec3f0f5726cdd7af76a98adb9d363",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/serein-field/media/source-9fbf83c0de4435.zip",
+      "bytes": 16672,
+      "sha256": "9fbf83c0de44353a367756d73eb79effa1e9dd2e4d4abdc091468a328edba3a6",
+      "type": "application/zip"
+    },
+    {
+      "id": "fern-mist",
+      "role": "Original illustrated fern mist bottle",
+      "url": "https://lapis-slate-xvar.here.now/library/serein-field/media/fern-mist-78e9e0a46f772a.svg",
+      "bytes": 4020,
+      "sha256": "78e9e0a46f772a8a3f4f0d2ff9e08f6f7a15ac8795cc812201764dbea151a11e",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "white-petal",
+      "role": "Original illustrated white petal bottle",
+      "url": "https://lapis-slate-xvar.here.now/library/serein-field/media/white-petal-879e97b2bcdc5a.svg",
+      "bytes": 3604,
+      "sha256": "879e97b2bcdc5a01698b4b03102ae49f750c32e5ce71b54cc0f9f4c17fc62bd1",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "slate-rain",
+      "role": "Original illustrated slate rain bottle",
+      "url": "https://lapis-slate-xvar.here.now/library/serein-field/media/slate-rain-e8b2153af8600a.svg",
+      "bytes": 3038,
+      "sha256": "e8b2153af8600a8a0f193f7ac944071d283e304ac79787b055ae200830731cb4",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "amber-dune",
+      "role": "Original illustrated amber dune bottle",
+      "url": "https://lapis-slate-xvar.here.now/library/serein-field/media/amber-dune-f03f1c4d1a5dd0.svg",
+      "bytes": 3694,
+      "sha256": "f03f1c4d1a5dd04e5644c1ede7254215832f0ec17a05e560d4c94fe766886eb6",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "fig-rind",
+      "role": "Original illustrated fig rind bottle",
+      "url": "https://lapis-slate-xvar.here.now/library/serein-field/media/fig-rind-40c2bd66aecc9a.svg",
+      "bytes": 3370,
+      "sha256": "40c2bd66aecc9ae3349315917edbe384d2451b423d8cc74628851baa1371fbc6",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "orange-leaf",
+      "role": "Original illustrated orange leaf bottle",
+      "url": "https://lapis-slate-xvar.here.now/library/serein-field/media/orange-leaf-e215ac2beef2f1.svg",
+      "bytes": 4522,
+      "sha256": "e215ac2beef2f1a77c8aee6ea3b37828dfaa1f9c69a52f72627647e4e19d2b94",
+      "type": "image/svg+xml"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/serein-field/notices.txt",
+  "media_status": "Independent responsive fictional fragrance gallery, six original SVG bottle illustrations, family navigation, individual scent notes, size selection and local collection, actual screenshot and runnable source. No source media, external checkout or real purchases."
+}

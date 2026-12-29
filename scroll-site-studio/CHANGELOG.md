@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.24 - 30 December 2026
+
+- Added Serein Field: independently rebuilt illustrated fragrance gallery, family navigation, six original SVGs and local collection, actual screenshot and runnable source.
+- The library contains 40 packs and 393 linked files.
+
 ## 0.5.23 - 30 December 2026
 
 - Added Copper & Noodle: independently rebuilt illustrated pasta storefront, scroll and direct controls, six original SVGs and local basket, actual screenshot and runnable source.
