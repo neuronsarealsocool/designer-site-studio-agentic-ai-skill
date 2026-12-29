@@ -1,0 +1,63 @@
+{
+  "title": "Velum Roadworks",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/velum-roadworks/media/rebuilt-site-preview-c4079b39ef9194.jpg",
+      "bytes": 97659,
+      "sha256": "c4079b39ef9194e423fb3aeca17a78f254bbb62be072d44ad767227a073bbe2e",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/velum-roadworks/media/source-adda128985b7a1.zip",
+      "bytes": 13986,
+      "sha256": "adda128985b7a1d396bb7b0b29776957dc3ada4d1570cc145de867f2292bb829",
+      "type": "application/zip"
+    },
+    {
+      "id": "bike-graphite",
+      "role": "Original graphite bicycle illustration",
+      "url": "https://lapis-slate-xvar.here.now/library/velum-roadworks/media/bike-graphite-da67bcee9a350f.svg",
+      "bytes": 8778,
+      "sha256": "da67bcee9a350f67e8de228c7ef43ff4eb44d369dca2652cadb05a155928a4f4",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "bike-moss",
+      "role": "Original moss bicycle illustration",
+      "url": "https://lapis-slate-xvar.here.now/library/velum-roadworks/media/bike-moss-99413e3233d7ff.svg",
+      "bytes": 8778,
+      "sha256": "99413e3233d7ff5d9ecd8b11cae2bbce729aece73717b59f1647e2a9e304ee80",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "bike-sand",
+      "role": "Original sand bicycle illustration",
+      "url": "https://lapis-slate-xvar.here.now/library/velum-roadworks/media/bike-sand-4ca4223a0e40e5.svg",
+      "bytes": 8778,
+      "sha256": "4ca4223a0e40e5444e0c94052d69da4f20323c0543ddbc2cb92fd74851897f4c",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "wheel-study",
+      "role": "Original wheel and hub detail",
+      "url": "https://lapis-slate-xvar.here.now/library/velum-roadworks/media/wheel-study-b3928b1a0d4d17.svg",
+      "bytes": 4021,
+      "sha256": "b3928b1a0d4d1725f4dfa1cbff89fb6fa1c6a2a431a2ce353e9f373862635908",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "frame-study",
+      "role": "Original frame junction illustration",
+      "url": "https://lapis-slate-xvar.here.now/library/velum-roadworks/media/frame-study-5a1436747910b0.svg",
+      "bytes": 1432,
+      "sha256": "5a1436747910b060fd1bab3e4b9b08ab15f5f2098eb5385660d9b8d3ac6d031d",
+      "type": "image/svg+xml"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/velum-roadworks/notices.txt",
+  "media_status": "Independent responsive bicycle product narrative, five original SVG illustrations, chapter controls, scroll-led image transitions, selectable finishes, local save, actual live screenshot and runnable source. No source media, audio, real purchases or performance claims."
+}

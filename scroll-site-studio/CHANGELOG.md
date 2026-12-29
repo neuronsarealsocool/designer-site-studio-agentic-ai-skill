@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.17 - 29 December 2026
+
+- Added Velum Roadworks: independently rebuilt bicycle showcase, five original SVG visual studies, interactive chapters and finish selection, actual screenshot and runnable source.
+- The library contains 33 packs and 350 linked files.
+
 ## 0.5.16 - 29 December 2026
 
 - Added Formshift Studio: independently rebuilt creative portfolio, seven original SVG illustrations, opposing-scroll strips and stacked project cards, actual screenshot and runnable source.
