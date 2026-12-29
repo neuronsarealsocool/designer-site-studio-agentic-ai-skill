@@ -1,0 +1,63 @@
+{
+  "title": "Morrow Korea",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/morrow-korea/media/rebuilt-site-preview-afd4e8937042ba.jpg",
+      "bytes": 87851,
+      "sha256": "afd4e8937042ba506a1529e56ff168e56cc1367d7567b69efcf9d4deb516c32a",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/morrow-korea/media/source-31b40b89b2f015.zip",
+      "bytes": 20298,
+      "sha256": "31b40b89b2f0158c0e196d45cda03a66ddbb25d7d80e42ef2ae2710315f94cd2",
+      "type": "application/zip"
+    },
+    {
+      "id": "morning-ridges",
+      "role": "Original dawn landscape",
+      "url": "https://lapis-slate-xvar.here.now/library/morrow-korea/media/morning-ridges-6e2e7088204153.svg",
+      "bytes": 18469,
+      "sha256": "6e2e708820415325dffdc1941914e35664740b60bd7166ee184491feabd4c141",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "near-ridge",
+      "role": "Original foreground ridge",
+      "url": "https://lapis-slate-xvar.here.now/library/morrow-korea/media/near-ridge-06c941193bea6f.svg",
+      "bytes": 15325,
+      "sha256": "06c941193bea6fde8dbf669003a934ac207a1bb6ca89c44c9b6f7f3a7f1aa1e8",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "seoul-river",
+      "role": "Original Seoul river illustration",
+      "url": "https://lapis-slate-xvar.here.now/library/morrow-korea/media/seoul-river-07b06b9fee1914.svg",
+      "bytes": 4179,
+      "sha256": "07b06b9fee191485141bb19c56b3c70d3e923c5b3b3b283f7910c95f25372eac",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "old-town-roofs",
+      "role": "Original inland rooflines",
+      "url": "https://lapis-slate-xvar.here.now/library/morrow-korea/media/old-town-roofs-49a5a25cc6d466.svg",
+      "bytes": 3787,
+      "sha256": "49a5a25cc6d4668c4878169bb3f1aa60c85a0e7f177f98b4a4486fbefdb162db",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "busan-coast",
+      "role": "Original Busan coast illustration",
+      "url": "https://lapis-slate-xvar.here.now/library/morrow-korea/media/busan-coast-5c1765de9ade99.svg",
+      "bytes": 6683,
+      "sha256": "5c1765de9ade9980021a49765e099aaa81433261c1b9a204c5e8ad448c7a76e0",
+      "type": "image/svg+xml"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/morrow-korea/notices.txt",
+  "media_status": "Independent responsive illustrated journey, five original SVG landscapes, layered parallax, accessible chapter tabs, local itinerary save, actual live screenshot and runnable source. No source media, audio or real travel bookings."
+}

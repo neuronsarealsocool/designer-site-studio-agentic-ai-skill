@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.15 - 29 December 2026
+
+- Added Morrow Korea: independently rebuilt illustrated travel journal, five authored SVG landscapes, interactive route, actual screenshot and runnable source.
+- The library contains 31 packs and 334 linked files.
+
 ## 0.5.14 - 29 December 2026
 
 - Added Kinetic Brief Studio: independently rebuilt product-story concept carousel, ten authored SVG illustrations, actual screenshot and runnable source.
