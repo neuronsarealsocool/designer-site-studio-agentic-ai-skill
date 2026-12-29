@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.18 - 29 December 2026
+
+- Added Prismline Optics: independently rebuilt optical design showcase, five original SVG studies, interactive chapters and tint selection, actual screenshot and runnable source.
+- The library contains 34 packs and 357 linked files.
+
 ## 0.5.17 - 29 December 2026
 
 - Added Velum Roadworks: independently rebuilt bicycle showcase, five original SVG visual studies, interactive chapters and finish selection, actual screenshot and runnable source.

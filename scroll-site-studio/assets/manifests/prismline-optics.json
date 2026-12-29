@@ -1,0 +1,63 @@
+{
+  "title": "Prismline Optics",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/prismline-optics/media/rebuilt-site-preview-1963673b981025.jpg",
+      "bytes": 63411,
+      "sha256": "1963673b98102543e5ceeefd62309d2a89dd1d46a1f394d4863ede985b463e8d",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/prismline-optics/media/source-01b88d6d8c8320.zip",
+      "bytes": 10459,
+      "sha256": "01b88d6d8c8320c6aa0a033fb7537445f8d67965c260bc1ccacea6ce68ec8258",
+      "type": "application/zip"
+    },
+    {
+      "id": "smoke",
+      "role": "Original smoke lens illustration",
+      "url": "https://lapis-slate-xvar.here.now/library/prismline-optics/media/smoke-2a113f0092f9b7.svg",
+      "bytes": 2281,
+      "sha256": "2a113f0092f9b75183588b2e3408efdee8d9678076862e0ad0faefd7ac50fccf",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "amber",
+      "role": "Original amber lens illustration",
+      "url": "https://lapis-slate-xvar.here.now/library/prismline-optics/media/amber-08bcc3d82d819b.svg",
+      "bytes": 2281,
+      "sha256": "08bcc3d82d819baa57ba9f40b97c4ed7fbe78bc321557e8832b0026c68649218",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "glacier",
+      "role": "Original glacier lens illustration",
+      "url": "https://lapis-slate-xvar.here.now/library/prismline-optics/media/glacier-bfefde04122ff1.svg",
+      "bytes": 2283,
+      "sha256": "bfefde04122ff1cede7178214b12e17c7e73eca16b39a1b79f136684fef2ef3c",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "layers",
+      "role": "Original exploded optical layer diagram",
+      "url": "https://lapis-slate-xvar.here.now/library/prismline-optics/media/layers-13174fb815ea9b.svg",
+      "bytes": 1658,
+      "sha256": "13174fb815ea9b4204b65e96ae82f8c572f9d71d6bfdca82d332b5c2dbbc2b2f",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "side",
+      "role": "Original side profile illustration",
+      "url": "https://lapis-slate-xvar.here.now/library/prismline-optics/media/side-f12d3ad056c697.svg",
+      "bytes": 1053,
+      "sha256": "f12d3ad056c6974df6fc0413b5824a29c7ee662234250f15f13d7acac346e43b",
+      "type": "image/svg+xml"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/prismline-optics/notices.txt",
+  "media_status": "Independent responsive optical product narrative, five original SVG illustrations, chapter controls, scroll-led image selection, selectable tints, local save, actual live screenshot and runnable source. No source media, audio, real purchases or performance claims."
+}
