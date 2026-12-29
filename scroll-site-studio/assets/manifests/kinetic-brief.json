@@ -1,0 +1,103 @@
+{
+  "title": "Kinetic Brief Studio",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/kinetic-brief/media/rebuilt-site-preview-d28719c82d4dfc.jpg",
+      "bytes": 108527,
+      "sha256": "d28719c82d4dfc4b9722b827a8241df087bbbac9f7f8fa13524f7ea63141e15c",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/kinetic-brief/media/source-969a2be1768df8.zip",
+      "bytes": 16407,
+      "sha256": "969a2be1768df88f3bea1b36c42eb6b199bbdd2d5c8e2253626a970d2cbfcef4",
+      "type": "application/zip"
+    },
+    {
+      "id": "concept-01",
+      "role": "Original product illustration 01",
+      "url": "https://lapis-slate-xvar.here.now/library/kinetic-brief/media/concept-01-9fb640f383a2db.svg",
+      "bytes": 2040,
+      "sha256": "9fb640f383a2db87fa2b1c842e1b683f1b303b3b3a9837789d3a9067601d7853",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "concept-02",
+      "role": "Original product illustration 02",
+      "url": "https://lapis-slate-xvar.here.now/library/kinetic-brief/media/concept-02-f9fd853f244730.svg",
+      "bytes": 1955,
+      "sha256": "f9fd853f2447306a14f2fda8bab88f8858ef76c09568e461636c976d03b9f4e1",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "concept-03",
+      "role": "Original product illustration 03",
+      "url": "https://lapis-slate-xvar.here.now/library/kinetic-brief/media/concept-03-86444e361f1442.svg",
+      "bytes": 2051,
+      "sha256": "86444e361f14425f527a78bced29b2bacd4b714dae6434ff27ed6aaaede20b2e",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "concept-04",
+      "role": "Original product illustration 04",
+      "url": "https://lapis-slate-xvar.here.now/library/kinetic-brief/media/concept-04-5938b3250900dd.svg",
+      "bytes": 2021,
+      "sha256": "5938b3250900ddb5219fd3f6843aa5335ee423e68dcc72a2dc3265f00897c4f5",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "concept-05",
+      "role": "Original product illustration 05",
+      "url": "https://lapis-slate-xvar.here.now/library/kinetic-brief/media/concept-05-b5c5270a92b562.svg",
+      "bytes": 1912,
+      "sha256": "b5c5270a92b56243818c453a00699a176b21520ba1457ac3512e46352d3ab38b",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "concept-06",
+      "role": "Original product illustration 06",
+      "url": "https://lapis-slate-xvar.here.now/library/kinetic-brief/media/concept-06-b4e1215c281b4a.svg",
+      "bytes": 2025,
+      "sha256": "b4e1215c281b4af9a85ecc4cd6b4467db815eb1d4f86b056c511a1783fadeac7",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "concept-07",
+      "role": "Original product illustration 07",
+      "url": "https://lapis-slate-xvar.here.now/library/kinetic-brief/media/concept-07-07d102a1d8f3cb.svg",
+      "bytes": 1947,
+      "sha256": "07d102a1d8f3cb3aba169502ea4c7a0b4cbc13aa5246df1a304e08d20f92eae9",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "concept-08",
+      "role": "Original product illustration 08",
+      "url": "https://lapis-slate-xvar.here.now/library/kinetic-brief/media/concept-08-84393bb521e0eb.svg",
+      "bytes": 1966,
+      "sha256": "84393bb521e0eb4ddaf8f019201243b4ceb93ba8419390be1b5a192601d7192e",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "concept-09",
+      "role": "Original product illustration 09",
+      "url": "https://lapis-slate-xvar.here.now/library/kinetic-brief/media/concept-09-1d8b8532e1c19c.svg",
+      "bytes": 1987,
+      "sha256": "1d8b8532e1c19cd53bad864dba3fbda31fb1e80f60fe73d5cf353fb000c8e1df",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "concept-10",
+      "role": "Original product illustration 10",
+      "url": "https://lapis-slate-xvar.here.now/library/kinetic-brief/media/concept-10-6bea86e7360d01.svg",
+      "bytes": 1947,
+      "sha256": "6bea86e7360d01b69045d2c0cf673ba8ac48c24458ccd31d6c2525279e1995c2",
+      "type": "image/svg+xml"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/kinetic-brief/notices.txt",
+  "media_status": "Independent responsive product-concept reel, ten original SVG illustrations, drag/keyboard navigation, optional stepping, local creative brief, actual live screenshot and runnable source. No source imagery, video, audio or real transactions."
+}

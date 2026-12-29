@@ -1053,6 +1053,45 @@
       "asset_base_url": "https://lapis-slate-xvar.here.now/library/marblelight-gallery/media/",
       "license_notice": "licenses/marblelight-gallery.txt",
       "media_status": "Independent responsive spatial sculpture salon, five optimized still images, three licensed Poppins fonts, photographed relief-layer rotation, actual live screenshot and runnable source. No original video or audio, scans or transactions."
+    },
+    {
+      "id": "kinetic-brief",
+      "title": "Kinetic Brief Studio",
+      "description": "A tactile curved reel of ten original illustrated product concepts, drag and keyboard navigation, optional stepping, and locally saved creative briefs.",
+      "index": "references/packs/kinetic-brief.md",
+      "use_modes": [
+        "verbatim",
+        "adapted",
+        "hybrid"
+      ],
+      "distribution": "independently rewritten working prompt and independent live example with component notices",
+      "sources": [
+        {
+          "type": "working-prompt",
+          "url": "https://lapis-slate-xvar.here.now/library/kinetic-brief/prompt.md"
+        },
+        {
+          "type": "media-manifest",
+          "url": "https://lapis-slate-xvar.here.now/library/kinetic-brief/assets.json"
+        },
+        {
+          "type": "live-example",
+          "url": "https://kinetic-brief.neuronsarealsocool.chatgpt.site"
+        },
+        {
+          "type": "source-reference",
+          "url": "https://scrollhaus.ai/sites/loopline/"
+        }
+      ],
+      "media_publication_approval": "required in chat for new/selected media; explicit approval persists for unchanged assets",
+      "platform_default": "existing or user-selected stack; otherwise a suitable responsive frontend",
+      "wordpress": "optional",
+      "provider": "Replicate for new generated media",
+      "media_count": 12,
+      "asset_manifest": "assets/manifests/kinetic-brief.json",
+      "asset_base_url": "https://lapis-slate-xvar.here.now/library/kinetic-brief/media/",
+      "license_notice": "licenses/kinetic-brief.txt",
+      "media_status": "Independent responsive product-concept reel, ten original SVG illustrations, drag/keyboard navigation, optional stepping, local creative brief, actual live screenshot and runnable source. No source imagery, video, audio or real transactions."
     }
   ]
 }

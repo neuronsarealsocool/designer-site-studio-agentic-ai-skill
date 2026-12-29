@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.14 - 29 December 2026
+
+- Added Kinetic Brief Studio: independently rebuilt product-story concept carousel, ten authored SVG illustrations, actual screenshot and runnable source.
+- The library contains 30 packs and 327 linked files.
+
 ## 0.5.13 - 29 December 2026
 
 - Added Marblelight Gallery: independently rebuilt spatial sculpture gallery, actual live screenshot, runnable source and licensed fonts.
