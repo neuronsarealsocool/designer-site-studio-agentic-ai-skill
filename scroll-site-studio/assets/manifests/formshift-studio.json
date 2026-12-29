@@ -1,0 +1,79 @@
+{
+  "title": "Formshift Studio",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/formshift-studio/media/rebuilt-site-preview-aaf517ad8644f4.jpg",
+      "bytes": 87283,
+      "sha256": "aaf517ad8644f4af2c300cbd21bccd529797f614f794b6725fb42bd3f374a03f",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/formshift-studio/media/source-42c36778c76197.zip",
+      "bytes": 11622,
+      "sha256": "42c36778c76197d857292e81f910e428f453493f9f18c4c9d41499b18efec510",
+      "type": "application/zip"
+    },
+    {
+      "id": "folded-core",
+      "role": "Original sculptural hero",
+      "url": "https://lapis-slate-xvar.here.now/library/formshift-studio/media/folded-core-369b60292515cc.svg",
+      "bytes": 3343,
+      "sha256": "369b60292515cc738c6602156c3a01e318f9f59b5e2a627dc1b8c08775e48411",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "study-01",
+      "role": "Original graphic study 01",
+      "url": "https://lapis-slate-xvar.here.now/library/formshift-studio/media/study-01-50dcc1a49b0ab4.svg",
+      "bytes": 2332,
+      "sha256": "50dcc1a49b0ab4575940166990458156b681431712da8f6eb0197c0792c897a7",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "study-02",
+      "role": "Original graphic study 02",
+      "url": "https://lapis-slate-xvar.here.now/library/formshift-studio/media/study-02-8db858c4094fbb.svg",
+      "bytes": 1886,
+      "sha256": "8db858c4094fbb35a5c723c46ec3d1875630ca96a80be92c93edd663a8a9ab47",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "study-03",
+      "role": "Original graphic study 03",
+      "url": "https://lapis-slate-xvar.here.now/library/formshift-studio/media/study-03-2cfe8cfec349e4.svg",
+      "bytes": 2127,
+      "sha256": "2cfe8cfec349e443fed7cb8f17964ec728e8d0925bfba05830d48211053f0ac0",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "study-04",
+      "role": "Original graphic study 04",
+      "url": "https://lapis-slate-xvar.here.now/library/formshift-studio/media/study-04-8812b57ae3d924.svg",
+      "bytes": 1727,
+      "sha256": "8812b57ae3d9249e835ce919235bdf9b5a45d3daee28dc7b4d41aa5c0f7310cf",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "study-05",
+      "role": "Original graphic study 05",
+      "url": "https://lapis-slate-xvar.here.now/library/formshift-studio/media/study-05-a05f485d8dbac3.svg",
+      "bytes": 2799,
+      "sha256": "a05f485d8dbac3efacc5fd5ab222cd5d8c4ec1c14e7cc7aeac9fecb2070f3ccf",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "study-06",
+      "role": "Original graphic study 06",
+      "url": "https://lapis-slate-xvar.here.now/library/formshift-studio/media/study-06-28ce857ce9d38b.svg",
+      "bytes": 2794,
+      "sha256": "28ce857ce9d38b4e3af6fca7b6a4407f21f2f2bac706658941b319028cc55e40",
+      "type": "image/svg+xml"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/formshift-studio/notices.txt",
+  "media_status": "Independent responsive design portfolio, seven original authored SVG images, opposing scroll strips, accessible project notes, local brief save and copy, actual live screenshot and runnable source. No source media, audio or real client work."
+}

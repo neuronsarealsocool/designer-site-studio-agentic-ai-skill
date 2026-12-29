@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.16 - 29 December 2026
+
+- Added Formshift Studio: independently rebuilt creative portfolio, seven original SVG illustrations, opposing-scroll strips and stacked project cards, actual screenshot and runnable source.
+- The library contains 32 packs and 343 linked files.
+
 ## 0.5.15 - 29 December 2026
 
 - Added Morrow Korea: independently rebuilt illustrated travel journal, five authored SVG landscapes, interactive route, actual screenshot and runnable source.
