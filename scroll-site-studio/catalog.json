@@ -1287,6 +1287,45 @@
       "asset_base_url": "https://lapis-slate-xvar.here.now/library/fieldmark-harvest/media/",
       "license_notice": "licenses/fieldmark-harvest.txt",
       "media_status": "Independent responsive vineyard dashboard, two original SVG illustrations, five selectable fields, synchronized simulated work orders, harvest overview, activity feed and local persistence/reset. Actual live screenshot and runnable source. No original source media or real operations."
+    },
+    {
+      "id": "emberform-lighting",
+      "title": "Emberform Lighting",
+      "description": "An independent ceramic pendant-light concept with editorial collection, exploded component study, selectable finishes and a locally saved light-level configurator.",
+      "index": "references/packs/emberform-lighting.md",
+      "use_modes": [
+        "verbatim",
+        "adapted",
+        "hybrid"
+      ],
+      "distribution": "independently rewritten working prompt and independent live example with component notices",
+      "sources": [
+        {
+          "type": "working-prompt",
+          "url": "https://lapis-slate-xvar.here.now/library/emberform-lighting/prompt.md"
+        },
+        {
+          "type": "media-manifest",
+          "url": "https://lapis-slate-xvar.here.now/library/emberform-lighting/assets.json"
+        },
+        {
+          "type": "live-example",
+          "url": "https://emberform-lighting.neuronsarealsocool.chatgpt.site"
+        },
+        {
+          "type": "source-reference",
+          "url": "https://motionsites.ai/design/pendant-lamp"
+        }
+      ],
+      "media_publication_approval": "required in chat for new/selected media; explicit approval persists for unchanged assets",
+      "platform_default": "existing or user-selected stack; otherwise a suitable responsive frontend",
+      "wordpress": "optional",
+      "provider": "Replicate for new generated media",
+      "media_count": 8,
+      "asset_manifest": "assets/manifests/emberform-lighting.json",
+      "asset_base_url": "https://lapis-slate-xvar.here.now/library/emberform-lighting/media/",
+      "license_notice": "licenses/emberform-lighting.txt",
+      "media_status": "Independent responsive pendant lighting design, six original SVG illustrations, assembly toggle, four material finishes, light-level simulation, local save, actual live screenshot and runnable source. No source media, real purchases or performance claims."
     }
   ]
 }

@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.20 - 30 December 2026
+
+- Added Emberform Lighting: independently rebuilt pendant-light study, six original SVG illustrations, construction toggle and interactive configurator, actual screenshot and runnable source.
+- The library contains 36 packs and 369 linked files.
+
 ## 0.5.19 - 30 December 2026
 
 - Added Fieldmark Harvest: independently rebuilt vineyard operations dashboard, two original SVG illustrations, synchronized field selection and local work-order simulation, actual screenshot and runnable source.

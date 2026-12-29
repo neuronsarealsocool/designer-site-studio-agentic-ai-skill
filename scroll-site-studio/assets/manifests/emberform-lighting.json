@@ -1,0 +1,71 @@
+{
+  "title": "Emberform Lighting",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/emberform-lighting/media/rebuilt-site-preview-7b7f4e76311391.jpg",
+      "bytes": 66409,
+      "sha256": "7b7f4e76311391baa9bee009665141e3549e666d00466c2f472a53ae67e8f13d",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/emberform-lighting/media/source-64e266549721ee.zip",
+      "bytes": 10303,
+      "sha256": "64e266549721ee85175fb060f017cb87d4e37b0734a0da2da7d30d28424e8be3",
+      "type": "application/zip"
+    },
+    {
+      "id": "collection",
+      "role": "Original four-pendant collection illustration",
+      "url": "https://lapis-slate-xvar.here.now/library/emberform-lighting/media/collection-d4b44c890076fa.svg",
+      "bytes": 5356,
+      "sha256": "d4b44c890076fa45a7b450e81cf2198787f1bfe3bc76a09670f6d2713a280adf",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "clay",
+      "role": "Original clay pendant illustration",
+      "url": "https://lapis-slate-xvar.here.now/library/emberform-lighting/media/clay-a70edbc17b1c85.svg",
+      "bytes": 1405,
+      "sha256": "a70edbc17b1c8505f589e01a3348daa772262ecd843dcd65344509802d6f426b",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "chalk",
+      "role": "Original chalk pendant illustration",
+      "url": "https://lapis-slate-xvar.here.now/library/emberform-lighting/media/chalk-1e13edd21ed8ae.svg",
+      "bytes": 1409,
+      "sha256": "1e13edd21ed8ae81f4e5e4a9d3d80704d6f563762cc88f68c2dec69346b469dd",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "sage",
+      "role": "Original sage pendant illustration",
+      "url": "https://lapis-slate-xvar.here.now/library/emberform-lighting/media/sage-ecd8a934e1c3f8.svg",
+      "bytes": 1405,
+      "sha256": "ecd8a934e1c3f8d1a7fc611f997187b0d57e6ea1adb7ba52adb72221db1b4b54",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "carbon",
+      "role": "Original carbon pendant illustration",
+      "url": "https://lapis-slate-xvar.here.now/library/emberform-lighting/media/carbon-b0aff53fdc073e.svg",
+      "bytes": 1413,
+      "sha256": "b0aff53fdc073e879876b15231f8ef24bdb87c095e354fb9115bf69f5e1cde16",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "exploded",
+      "role": "Original exploded component illustration",
+      "url": "https://lapis-slate-xvar.here.now/library/emberform-lighting/media/exploded-703fb266cff3ff.svg",
+      "bytes": 1477,
+      "sha256": "703fb266cff3ff998eb1525fc2ad53364fa4fddc25641b8d18b6f79c4b17a5c9",
+      "type": "image/svg+xml"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/emberform-lighting/notices.txt",
+  "media_status": "Independent responsive pendant lighting design, six original SVG illustrations, assembly toggle, four material finishes, light-level simulation, local save, actual live screenshot and runnable source. No source media, real purchases or performance claims."
+}
