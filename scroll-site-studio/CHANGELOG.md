@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.27 - 31 December 2026
+
+- Added Juniper & Steel: independently rebuilt illustrated barbershop journey, three vector architectural scenes, reversible scroll navigation and local service preference, actual screenshot and runnable source.
+- The library contains 43 packs and 408 linked files.
+
 ## 0.5.26 - 31 December 2026
 
 - Added Cinder & Crumb: independently rebuilt illustrated dessert workshop, five original vector layers, four reversible scroll chapters and local recipe selection, actual screenshot and runnable source.

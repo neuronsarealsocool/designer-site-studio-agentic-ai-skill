@@ -1,0 +1,47 @@
+{
+  "title": "Juniper & Steel",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/juniper-and-steel/media/rebuilt-site-preview-d06b88213a7e38.jpg",
+      "bytes": 79892,
+      "sha256": "d06b88213a7e38beef7804d21fca60106f28f4bf616c81c41c908f6a892aee9c",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/juniper-and-steel/media/source-16952fb80f90fa.zip",
+      "bytes": 10308,
+      "sha256": "16952fb80f90fa9967a2ea7cb2b52b0f4c637a78a8cfe5b48915cdd50f2aa998",
+      "type": "application/zip"
+    },
+    {
+      "id": "street",
+      "role": "Original illustrated barbershop street scene",
+      "url": "https://lapis-slate-xvar.here.now/library/juniper-and-steel/media/street-d28432fdc968c2.svg",
+      "bytes": 3257,
+      "sha256": "d28432fdc968c28f6e83a04d28dba215cdb97e19216fc490539d29093162576b",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "interior",
+      "role": "Original illustrated barbershop interior scene",
+      "url": "https://lapis-slate-xvar.here.now/library/juniper-and-steel/media/interior-6569c5776c3205.svg",
+      "bytes": 3425,
+      "sha256": "6569c5776c3205a1cd5ed1f62f1affdbef01b5e9bea26ae566e4a36243b01efb",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "chair",
+      "role": "Original illustrated barbershop chair scene",
+      "url": "https://lapis-slate-xvar.here.now/library/juniper-and-steel/media/chair-e3399d32843e33.svg",
+      "bytes": 3720,
+      "sha256": "e3399d32843e33627561f12209cd7806ae2404e4c80199b1e84c32d1acd93107",
+      "type": "image/svg+xml"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/juniper-and-steel/notices.txt",
+  "media_status": "Independent responsive fictional barbershop, three original architectural SVG illustrations of street, interior and chair, reversible scroll-linked/direct chapter navigation, reduced motion and local example service preferences. Actual screenshot and runnable source; no source media, actual bookings or purchases."
+}
