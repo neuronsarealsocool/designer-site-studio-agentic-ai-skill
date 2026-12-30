@@ -1521,6 +1521,45 @@
       "asset_base_url": "https://lapis-slate-xvar.here.now/library/amberfield-living-archive/media/",
       "license_notice": "licenses/amberfield-living-archive.txt",
       "media_status": "Independent responsive fictional material exhibit, original SVG honey specimen, three selectable tints and silhouettes, paused motion and local selection, actual screenshot and runnable source. No source media, medical claims or real lab data."
+    },
+    {
+      "id": "cinder-and-crumb",
+      "title": "Cinder & Crumb",
+      "description": "An independent illustrated dessert workshop with four scroll-linked assembly chapters, five original SVG layers, two garnish choices and local recipe saving.",
+      "index": "references/packs/cinder-and-crumb.md",
+      "use_modes": [
+        "verbatim",
+        "adapted",
+        "hybrid"
+      ],
+      "distribution": "independently rewritten working prompt and independent live example with component notices",
+      "sources": [
+        {
+          "type": "working-prompt",
+          "url": "https://lapis-slate-xvar.here.now/library/cinder-and-crumb/prompt.md"
+        },
+        {
+          "type": "media-manifest",
+          "url": "https://lapis-slate-xvar.here.now/library/cinder-and-crumb/assets.json"
+        },
+        {
+          "type": "live-example",
+          "url": "https://cinder-and-crumb.neuronsarealsocool.chatgpt.site"
+        },
+        {
+          "type": "source-reference",
+          "url": "https://motionsites.ai/design/waffle-layer-scroll"
+        }
+      ],
+      "media_publication_approval": "required in chat for new/selected media; explicit approval persists for unchanged assets",
+      "platform_default": "existing or user-selected stack; otherwise a suitable responsive frontend",
+      "wordpress": "optional",
+      "provider": "Replicate for new generated media",
+      "media_count": 7,
+      "asset_manifest": "assets/manifests/cinder-and-crumb.json",
+      "asset_base_url": "https://lapis-slate-xvar.here.now/library/cinder-and-crumb/media/",
+      "license_notice": "licenses/cinder-and-crumb.txt",
+      "media_status": "Independent responsive fictional dessert workshop, five original illustrated SVG layers, reversible scroll-linked assembly, direct chapter controls, two garnish choices, reduced-motion support and local recipe saving. Actual screenshot and runnable source; no source media or real purchasing."
     }
   ]
 }

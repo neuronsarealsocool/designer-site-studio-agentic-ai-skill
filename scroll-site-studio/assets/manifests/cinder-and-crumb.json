@@ -1,0 +1,63 @@
+{
+  "title": "Cinder & Crumb",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/cinder-and-crumb/media/rebuilt-site-preview-46922212ee11e0.jpg",
+      "bytes": 73960,
+      "sha256": "46922212ee11e019d3e816c3bc385bbeb2e7403a4d5265f82b986831e150abfe",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/cinder-and-crumb/media/source-686109c81fc8e3.zip",
+      "bytes": 9587,
+      "sha256": "686109c81fc8e3a98526ddb8867d2fd9cf0c07edb7f2811fdb456e8f4643a638",
+      "type": "application/zip"
+    },
+    {
+      "id": "brownie",
+      "role": "Original illustrated brownie dessert layer",
+      "url": "https://lapis-slate-xvar.here.now/library/cinder-and-crumb/media/brownie-8b1e4e99b65458.svg",
+      "bytes": 1757,
+      "sha256": "8b1e4e99b65458fe9fe1270dc598bf9c8d74bf7a35e2ee786f0f8e61952813bf",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "cream",
+      "role": "Original illustrated cream dessert layer",
+      "url": "https://lapis-slate-xvar.here.now/library/cinder-and-crumb/media/cream-c103dada0885f0.svg",
+      "bytes": 1068,
+      "sha256": "c103dada0885f09635ea0a2fee2cee4df9d33c67000f4d2922c07226263c3925",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "glaze",
+      "role": "Original illustrated glaze dessert layer",
+      "url": "https://lapis-slate-xvar.here.now/library/cinder-and-crumb/media/glaze-75154858e937d4.svg",
+      "bytes": 773,
+      "sha256": "75154858e937d42a884210778dbcce1dfad683d0bc590cffdeec9ccc60809380",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "berry",
+      "role": "Original illustrated berry dessert layer",
+      "url": "https://lapis-slate-xvar.here.now/library/cinder-and-crumb/media/berry-2920c46fb592e9.svg",
+      "bytes": 1056,
+      "sha256": "2920c46fb592e9cf7201731bb35562df343c9d2441f779d7dbd4aeeb0391d020",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "hazelnut",
+      "role": "Original illustrated hazelnut dessert layer",
+      "url": "https://lapis-slate-xvar.here.now/library/cinder-and-crumb/media/hazelnut-6a7cb3f2f9ccba.svg",
+      "bytes": 887,
+      "sha256": "6a7cb3f2f9ccbafd072cf8788277b8a23d1e4505a9499beefa702b46f9e6fccb",
+      "type": "image/svg+xml"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/cinder-and-crumb/notices.txt",
+  "media_status": "Independent responsive fictional dessert workshop, five original illustrated SVG layers, reversible scroll-linked assembly, direct chapter controls, two garnish choices, reduced-motion support and local recipe saving. Actual screenshot and runnable source; no source media or real purchasing."
+}

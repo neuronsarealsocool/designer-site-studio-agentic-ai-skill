@@ -1,0 +1,1 @@
+Cinder & Crumb is an independently authored fictional dessert workshop. All artwork and implementation are original, using system type only. Source inspiration: MotionSites Fudge Brownie (https://motionsites.ai/design/waffle-layer-scroll), private source retained separately. No original reference HTML, source prompt or media redistributed.

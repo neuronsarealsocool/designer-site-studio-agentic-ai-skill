@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.26 - 31 December 2026
+
+- Added Cinder & Crumb: independently rebuilt illustrated dessert workshop, five original vector layers, four reversible scroll chapters and local recipe selection, actual screenshot and runnable source.
+- The library contains 42 packs and 403 linked files.
+
 ## 0.5.25 - 31 December 2026
 
 - Added Amberfield: independently rebuilt botanical-material exhibit with original vector illustrations, three specimen choices, motion pause, actual screenshot and runnable source.
