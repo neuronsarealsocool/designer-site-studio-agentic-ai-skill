@@ -1,0 +1,31 @@
+{
+  "title": "Amberfield",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/amberfield-living-archive/media/rebuilt-site-preview-77216a32ce7905.jpg",
+      "bytes": 95913,
+      "sha256": "77216a32ce7905963937370df192a8ee6a49d761efadd7da61babb209a1bbd77",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/amberfield-living-archive/media/source-8a579e8904cdb3.zip",
+      "bytes": 7775,
+      "sha256": "8a579e8904cdb3f040172aa53561a9c255fbeb8c1e86454e7a11a7b3fd8c36f0",
+      "type": "application/zip"
+    },
+    {
+      "id": "liquid-specimen",
+      "role": "Original vector honey specimen and pedestal",
+      "url": "https://lapis-slate-xvar.here.now/library/amberfield-living-archive/media/liquid-specimen-1d9ce7244b053a.svg",
+      "bytes": 3979,
+      "sha256": "1d9ce7244b053af62ca23290df9d99aa53bbe44adb9ed9a7a40852753ee76ef6",
+      "type": "image/svg+xml"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/amberfield-living-archive/notices.txt",
+  "media_status": "Independent responsive fictional material exhibit, original SVG honey specimen, three selectable tints and silhouettes, paused motion and local selection, actual screenshot and runnable source. No source media, medical claims or real lab data."
+}

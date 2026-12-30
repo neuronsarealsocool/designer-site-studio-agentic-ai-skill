@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.25 - 31 December 2026
+
+- Added Amberfield: independently rebuilt botanical-material exhibit with original vector illustrations, three specimen choices, motion pause, actual screenshot and runnable source.
+- The library contains 41 packs and 396 linked files.
+
 ## 0.5.24 - 30 December 2026
 
 - Added Serein Field: independently rebuilt illustrated fragrance gallery, family navigation, six original SVGs and local collection, actual screenshot and runnable source.

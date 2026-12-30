@@ -1482,6 +1482,45 @@
       "asset_base_url": "https://lapis-slate-xvar.here.now/library/serein-field/media/",
       "license_notice": "licenses/serein-field.txt",
       "media_status": "Independent responsive fictional fragrance gallery, six original SVG bottle illustrations, family navigation, individual scent notes, size selection and local collection, actual screenshot and runnable source. No source media, external checkout or real purchases."
+    },
+    {
+      "id": "amberfield-living-archive",
+      "title": "Amberfield",
+      "description": "An independent botanical-material exhibit with an original illustrated honey specimen, three selectable varieties, motion controls and locally saved selection.",
+      "index": "references/packs/amberfield-living-archive.md",
+      "use_modes": [
+        "verbatim",
+        "adapted",
+        "hybrid"
+      ],
+      "distribution": "independently rewritten working prompt and independent live example with component notices",
+      "sources": [
+        {
+          "type": "working-prompt",
+          "url": "https://lapis-slate-xvar.here.now/library/amberfield-living-archive/prompt.md"
+        },
+        {
+          "type": "media-manifest",
+          "url": "https://lapis-slate-xvar.here.now/library/amberfield-living-archive/assets.json"
+        },
+        {
+          "type": "live-example",
+          "url": "https://amberfield-living-archive.neuronsarealsocool.chatgpt.site"
+        },
+        {
+          "type": "source-reference",
+          "url": "https://motionsites.ai/design/honey-lab"
+        }
+      ],
+      "media_publication_approval": "required in chat for new/selected media; explicit approval persists for unchanged assets",
+      "platform_default": "existing or user-selected stack; otherwise a suitable responsive frontend",
+      "wordpress": "optional",
+      "provider": "Replicate for new generated media",
+      "media_count": 3,
+      "asset_manifest": "assets/manifests/amberfield-living-archive.json",
+      "asset_base_url": "https://lapis-slate-xvar.here.now/library/amberfield-living-archive/media/",
+      "license_notice": "licenses/amberfield-living-archive.txt",
+      "media_status": "Independent responsive fictional material exhibit, original SVG honey specimen, three selectable tints and silhouettes, paused motion and local selection, actual screenshot and runnable source. No source media, medical claims or real lab data."
     }
   ]
 }
