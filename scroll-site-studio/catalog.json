@@ -1599,6 +1599,45 @@
       "asset_base_url": "https://lapis-slate-xvar.here.now/library/juniper-and-steel/media/",
       "license_notice": "licenses/juniper-and-steel.txt",
       "media_status": "Independent responsive fictional barbershop, three original architectural SVG illustrations of street, interior and chair, reversible scroll-linked/direct chapter navigation, reduced motion and local example service preferences. Actual screenshot and runnable source; no source media, actual bookings or purchases."
+    },
+    {
+      "id": "moss-and-mill",
+      "title": "Moss & Mill",
+      "description": "An independent illustrated green-tea ritual with four scroll-linked chapters, interactive grinding, pouring and whisking, selectable ceramics and local ritual saving.",
+      "index": "references/packs/moss-and-mill.md",
+      "use_modes": [
+        "verbatim",
+        "adapted",
+        "hybrid"
+      ],
+      "distribution": "independently rewritten working prompt and independent live example with component notices",
+      "sources": [
+        {
+          "type": "working-prompt",
+          "url": "https://lapis-slate-xvar.here.now/library/moss-and-mill/prompt.md"
+        },
+        {
+          "type": "media-manifest",
+          "url": "https://lapis-slate-xvar.here.now/library/moss-and-mill/assets.json"
+        },
+        {
+          "type": "live-example",
+          "url": "https://moss-and-mill.neuronsarealsocool.chatgpt.site"
+        },
+        {
+          "type": "source-reference",
+          "url": "https://motionsites.ai/design/stone-mill-matcha"
+        }
+      ],
+      "media_publication_approval": "required in chat for new/selected media; explicit approval persists for unchanged assets",
+      "platform_default": "existing or user-selected stack; otherwise a suitable responsive frontend",
+      "wordpress": "optional",
+      "provider": "Replicate for new generated media",
+      "media_count": 6,
+      "asset_manifest": "assets/manifests/moss-and-mill.json",
+      "asset_base_url": "https://lapis-slate-xvar.here.now/library/moss-and-mill/media/",
+      "license_notice": "licenses/moss-and-mill.txt",
+      "media_status": "Independent responsive fictional green-tea studio, four original illustrative SVG scenes, scroll and direct chapter navigation, interactive grind/pour/whisk controls and ceramic tints, local saving and reset. Actual screenshot and runnable source; no source media, true measurements or purchases."
     }
   ]
 }

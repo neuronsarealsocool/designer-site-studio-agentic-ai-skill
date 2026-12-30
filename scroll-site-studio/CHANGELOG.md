@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.28 - 31 December 2026
+
+- Added Moss & Mill: independently rebuilt illustrated tea ritual, four original scenes, interactive controls and ceramic choice, local saving, actual screenshot and runnable source.
+- The library contains 44 packs and 414 linked files.
+
 ## 0.5.27 - 31 December 2026
 
 - Added Juniper & Steel: independently rebuilt illustrated barbershop journey, three vector architectural scenes, reversible scroll navigation and local service preference, actual screenshot and runnable source.

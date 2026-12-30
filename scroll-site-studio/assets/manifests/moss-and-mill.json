@@ -1,0 +1,55 @@
+{
+  "title": "Moss & Mill",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/moss-and-mill/media/rebuilt-site-preview-5c1a62f9e3abfb.jpg",
+      "bytes": 62101,
+      "sha256": "5c1a62f9e3abfbfcfec2dc6dcc9cd5839c9d081a4e01bb1dc651bb4797109fad",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/moss-and-mill/media/source-5214ac549afb2b.zip",
+      "bytes": 10644,
+      "sha256": "5214ac549afb2b71bdfc174879e50d391311b1191fb4f895c88cf02d9ea214fa",
+      "type": "application/zip"
+    },
+    {
+      "id": "mill",
+      "role": "Original illustrated mill tea ritual scene",
+      "url": "https://lapis-slate-xvar.here.now/library/moss-and-mill/media/mill-06fd4f3895738e.svg",
+      "bytes": 2559,
+      "sha256": "06fd4f3895738edbebaa1817af22f6eae3f841a2d4cd0b6584b9541c2964b60e",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "pour",
+      "role": "Original illustrated pour tea ritual scene",
+      "url": "https://lapis-slate-xvar.here.now/library/moss-and-mill/media/pour-15345692bd7169.svg",
+      "bytes": 2072,
+      "sha256": "15345692bd71692c95ddf8e15882fa6e0e18cd5c10ea48d4ff85bc565dfa3af8",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "whisk",
+      "role": "Original illustrated whisk tea ritual scene",
+      "url": "https://lapis-slate-xvar.here.now/library/moss-and-mill/media/whisk-c3f29dd231544e.svg",
+      "bytes": 1874,
+      "sha256": "c3f29dd231544e51426036c0e84e6361b67c2bc48cede03cc510de55769d92b8",
+      "type": "image/svg+xml"
+    },
+    {
+      "id": "vessel",
+      "role": "Original illustrated vessel tea ritual scene",
+      "url": "https://lapis-slate-xvar.here.now/library/moss-and-mill/media/vessel-56692b38713b7b.svg",
+      "bytes": 1460,
+      "sha256": "56692b38713b7b279104fbb599d6f6fea8cbb129a81f433d5fda0d7cbfe56cae",
+      "type": "image/svg+xml"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/moss-and-mill/notices.txt",
+  "media_status": "Independent responsive fictional green-tea studio, four original illustrative SVG scenes, scroll and direct chapter navigation, interactive grind/pour/whisk controls and ceramic tints, local saving and reset. Actual screenshot and runnable source; no source media, true measurements or purchases."
+}
