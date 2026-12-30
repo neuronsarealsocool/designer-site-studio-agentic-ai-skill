@@ -1638,6 +1638,45 @@
       "asset_base_url": "https://lapis-slate-xvar.here.now/library/moss-and-mill/media/",
       "license_notice": "licenses/moss-and-mill.txt",
       "media_status": "Independent responsive fictional green-tea studio, four original illustrative SVG scenes, scroll and direct chapter navigation, interactive grind/pour/whisk controls and ceramic tints, local saving and reset. Actual screenshot and runnable source; no source media, true measurements or purchases."
+    },
+    {
+      "id": "tide-and-still",
+      "title": "Tide & Still",
+      "description": "An independently built underwater visual study with 10,500 seeded canvas particles morphing between three ocean forms, a quiet timed breathing interval and local scene memory.",
+      "index": "references/packs/tide-and-still.md",
+      "use_modes": [
+        "verbatim",
+        "adapted",
+        "hybrid"
+      ],
+      "distribution": "independently rewritten working prompt and independent live example with component notices",
+      "sources": [
+        {
+          "type": "working-prompt",
+          "url": "https://lapis-slate-xvar.here.now/library/tide-and-still/prompt.md"
+        },
+        {
+          "type": "media-manifest",
+          "url": "https://lapis-slate-xvar.here.now/library/tide-and-still/assets.json"
+        },
+        {
+          "type": "live-example",
+          "url": "https://tide-and-still.neuronsarealsocool.chatgpt.site"
+        },
+        {
+          "type": "source-reference",
+          "url": "https://motionsites.ai/design/breathwork-particle-landing"
+        }
+      ],
+      "media_publication_approval": "required in chat for new/selected media; explicit approval persists for unchanged assets",
+      "platform_default": "existing or user-selected stack; otherwise a suitable responsive frontend",
+      "wordpress": "optional",
+      "provider": "Replicate for new generated media",
+      "media_count": 2,
+      "asset_manifest": "assets/manifests/tide-and-still.json",
+      "asset_base_url": "https://lapis-slate-xvar.here.now/library/tide-and-still/media/",
+      "license_notice": "licenses/tide-and-still.txt",
+      "media_status": "Responsive independent canvas demo with three original procedural ocean forms, scroll and direct chapter navigation, keyboard and reduced-motion controls, silent timer and local scene memory. Actual public screenshot and runnable source; no original source media or audio."
     }
   ]
 }

@@ -1,0 +1,23 @@
+{
+  "title": "Tide & Still",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/tide-and-still/media/rebuilt-site-preview-dbe6d69d550e87.jpg",
+      "bytes": 83627,
+      "sha256": "dbe6d69d550e8712bdae9a94983b8ec3feebe7a01362d766818c40c68def229a",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/tide-and-still/media/source-db4cadd9fc2a39.zip",
+      "bytes": 7783,
+      "sha256": "db4cadd9fc2a395c102dc6559efadcbb7c75f2a6422de3149cf8b9e594060c2d",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/tide-and-still/notices.txt",
+  "media_status": "Responsive independent canvas demo with three original procedural ocean forms, scroll and direct chapter navigation, keyboard and reduced-motion controls, silent timer and local scene memory. Actual public screenshot and runnable source; no original source media or audio."
+}

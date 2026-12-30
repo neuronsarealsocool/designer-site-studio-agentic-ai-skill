@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.29 - 31 December 2026
+
+- Added Tide & Still: independently rebuilt ocean particle study, three procedural forms, direct and scroll navigation, silent timer and local scene memory, actual screenshot and runnable source.
+- The library contains 45 packs and 416 linked files.
+
 ## 0.5.28 - 31 December 2026
 
 - Added Moss & Mill: independently rebuilt illustrated tea ritual, four original scenes, interactive controls and ceramic choice, local saving, actual screenshot and runnable source.
