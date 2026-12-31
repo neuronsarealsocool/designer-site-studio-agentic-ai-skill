@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.38 - 31 December 2026
+
+- Added Harborline Cargo: independently rebuilt fictional freight journey with selectable transport modes and local downloadable brief, actual screenshot and runnable source.
+- The library contains 54 packs and 434 linked files.
+
 ## 0.5.37 - 31 December 2026
 
 - Added Flowmark Ledger: independently rebuilt fictional cashflow dashboard with synchronized synthetic charts, activity filters and local illustrative spending goals, actual screenshot and runnable source.

@@ -1,0 +1,23 @@
+{
+  "title": "Harborline Cargo",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/harborline-cargo/media/rebuilt-site-preview-e456e53ca0aac3.jpg",
+      "bytes": 114727,
+      "sha256": "e456e53ca0aac3af5502903d917d7e0840e3056a721859a9112878d44040a240",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/harborline-cargo/media/source-1e044aa3c462ac.zip",
+      "bytes": 6549,
+      "sha256": "1e044aa3c462ac03c8908c86eac965f58186599983727b0a04d6c76b69020b87",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/harborline-cargo/notices.txt",
+  "media_status": "Responsive fictional transport atlas: original SVG route chart, ocean/air/rail modes, illustrative progress and local shipment brief. Actual public screenshot and runnable source; no provider media or audio."
+}
