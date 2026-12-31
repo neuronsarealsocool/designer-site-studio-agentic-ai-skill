@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.31 - 31 December 2026
+
+- Added Daybreak Roastery: independently rebuilt fictional coffee editorial with adjustable dawn, local demo bag, brew calculator and silent timer, delivery preference, actual screenshot and runnable source.
+- The library contains 47 packs and 420 linked files.
+
 ## 0.5.30 - 31 December 2026
 
 - Added Clearbrook Service Co.: independently rebuilt fictional plumbing service website, interactive water study, service finder, accessible map and local request storage, actual screenshot and runnable source.

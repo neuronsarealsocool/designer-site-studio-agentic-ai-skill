@@ -1,0 +1,23 @@
+{
+  "title": "Daybreak Roastery",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/daybreak-roastery/media/rebuilt-site-preview-5e538653d1dfd8.jpg",
+      "bytes": 97319,
+      "sha256": "5e538653d1dfd86e368689205d3d6f889690837853a01286260b50b5cf79ca9d",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/daybreak-roastery/media/source-8672c56d71d160.zip",
+      "bytes": 8562,
+      "sha256": "8672c56d71d16090d6b8efb32ef8304e4313cdf8a2f3b180a1f2a3a8fe0231e0",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/daybreak-roastery/notices.txt",
+  "media_status": "Responsive original coffee editorial: interactive dawn illustration, local demo bag, brew ratio calculator and silent timer, local cadence preference. Actual public screenshot and runnable source; no original source media or audio."
+}
