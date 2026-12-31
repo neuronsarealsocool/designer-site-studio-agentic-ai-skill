@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.46 - 1 January 2027
+
+- Added Signal Loom Studio: independently rebuilt procedural interference field, actual screenshot and runnable source.
+- The library contains 62 packs and 450 linked files.
+
 ## 0.5.45 - 1 January 2027
 
 - Added Sundown Coach Routes: independently rebuilt scenic coach route and seat-selection study, actual screenshot and runnable source.

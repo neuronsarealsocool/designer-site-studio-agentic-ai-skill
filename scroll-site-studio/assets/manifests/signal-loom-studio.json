@@ -1,0 +1,23 @@
+{
+  "title": "Signal Loom Studio",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/signal-loom-studio/media/rebuilt-site-preview-ce8f25614f21ff.jpg",
+      "bytes": 162168,
+      "sha256": "ce8f25614f21ff953ab21cb9e60519725b4f5e34f18e236a6e924dc2fdb2a1f4",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/signal-loom-studio/media/source-647c07e2382ee1.zip",
+      "bytes": 4680,
+      "sha256": "647c07e2382ee167261a21392b53322210ed18f5b852b013ff00611619235553",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/signal-loom-studio/notices.txt",
+  "media_status": "Original responsive procedural canvas motion studies, three patterns, intensity and local settings. Actual public screenshot and runnable source; no source media or audio."
+}
