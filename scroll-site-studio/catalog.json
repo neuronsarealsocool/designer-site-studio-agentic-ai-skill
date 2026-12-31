@@ -2145,6 +2145,45 @@
       "asset_base_url": "https://lapis-slate-xvar.here.now/library/kinetic-kiln/media/",
       "license_notice": "licenses/kinetic-kiln.txt",
       "media_status": "Responsive original ceramic sculpture: shaded Canvas2D beads, geometric arrangements, gravity collision modes, scatter, pause and local preferences. Actual public screenshot and runnable source; no source media or audio."
+    },
+    {
+      "id": "pebble-desk-pal",
+      "title": "Pebble Desk Pal",
+      "description": "An expressive original desktop companion with pointer-following gaze, playful mood buttons and locally saved colourways.",
+      "index": "references/packs/pebble-desk-pal.md",
+      "use_modes": [
+        "verbatim",
+        "adapted",
+        "hybrid"
+      ],
+      "distribution": "independently rewritten working prompt and independent live example with component notices",
+      "sources": [
+        {
+          "type": "working-prompt",
+          "url": "https://lapis-slate-xvar.here.now/library/pebble-desk-pal/prompt.md"
+        },
+        {
+          "type": "media-manifest",
+          "url": "https://lapis-slate-xvar.here.now/library/pebble-desk-pal/assets.json"
+        },
+        {
+          "type": "live-example",
+          "url": "https://pebble-desk-pal.neuronsarealsocool.chatgpt.site"
+        },
+        {
+          "type": "source-reference",
+          "url": "https://scrollhaus.ai/sites/pixo/"
+        }
+      ],
+      "media_publication_approval": "required in chat for new/selected media; explicit approval persists for unchanged assets",
+      "platform_default": "existing or user-selected stack; otherwise a suitable responsive frontend",
+      "wordpress": "optional",
+      "provider": "Replicate for new generated media",
+      "media_count": 2,
+      "asset_manifest": "assets/manifests/pebble-desk-pal.json",
+      "asset_base_url": "https://lapis-slate-xvar.here.now/library/pebble-desk-pal/media/",
+      "license_notice": "licenses/pebble-desk-pal.txt",
+      "media_status": "Original responsive SVG desk companion with pointer gaze, wave, sleep, twirl, reset and local colour settings. Actual public screenshot and runnable source; no source media or audio."
     }
   ]
 }

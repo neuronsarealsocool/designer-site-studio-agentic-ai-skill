@@ -25,7 +25,7 @@ with a connected tool or REPLICATE_API_TOKEN. The website needs no API key.
 
 ## Install
 
-Download and extract the [v0.5.41 release](https://github.com/neuronsarealsocool/designer-site-studio-agentic-ai-skill/releases/tag/v0.5.41),
+Download and extract the [v0.5.42 release](https://github.com/neuronsarealsocool/designer-site-studio-agentic-ai-skill/releases/tag/v0.5.42),
 then open a terminal inside the extracted `scroll-site-studio` folder. With Python 3.10+:
 
 ```text
@@ -141,7 +141,7 @@ or grant new rights over third-party assets. [Prompt-pack backups](https://githu
 
 ## Recovered prompt packs
 
-Version 0.4.1 includes seven independently worded working specifications recovered from the chat audit: lake cabin retreat, private aviation journey, racing driver profile, cinematic wipe studio, point-cloud companion, curved film archive and bird species atlas. The library includes fifty-seven packs and 440 linked media/support files. [Rainy harbour penthouse](scroll-site-studio/references/packs/rainy-harbour-penthouse.md) includes eight user-hosted resources and an Inter font license. Detailed neutral source documents are retained in the public prompt-pack repository. The Alder & Form pack includes its approved screenshot and a media brief, and the Point-cloud companion pack includes its approved exact geometry and required notice.
+Version 0.4.1 includes seven independently worded working specifications recovered from the chat audit: lake cabin retreat, private aviation journey, racing driver profile, cinematic wipe studio, point-cloud companion, curved film archive and bird species atlas. The library includes fifty-eight packs and 442 linked media/support files. [Rainy harbour penthouse](scroll-site-studio/references/packs/rainy-harbour-penthouse.md) includes eight user-hosted resources and an Inter font license. Detailed neutral source documents are retained in the public prompt-pack repository. The Alder & Form pack includes its approved screenshot and a media brief, and the Point-cloud companion pack includes its approved exact geometry and required notice.
 
 
 ## Kasumi Mountain Retreat
@@ -152,7 +152,7 @@ Made with Nano Banana 3 via Replicate. Explore five scenes with separate desktop
 
 ## Clothes Rack Showroom
 
-[Clothes Rack Showroom](scroll-site-studio/references/packs/clothes-rack-showroom.md) adds the full build prompt, approved two-wall showroom preview and a portable source archive, including required Three.js and Outfit notices. The collection now contains 57 packs and 440 linked media/support files.
+[Clothes Rack Showroom](scroll-site-studio/references/packs/clothes-rack-showroom.md) adds the full build prompt, approved two-wall showroom preview and a portable source archive, including required Three.js and Outfit notices. The collection now contains 58 packs and 442 linked media/support files.
 
 
 ## Ocean Rider
@@ -348,3 +348,8 @@ Original vector bicycle illustration, model and component options, fold toggle a
 ## Kinetic Kiln
 
 Original procedural ceramic field, selectable geometry, gravity and motion controls, locally saved settings, actual screenshot and runnable source.
+
+
+## Pebble Desk Pal
+
+Original interactive SVG desk companion with responsive gaze, mood controls and locally saved finishes, actual screenshot and runnable source.

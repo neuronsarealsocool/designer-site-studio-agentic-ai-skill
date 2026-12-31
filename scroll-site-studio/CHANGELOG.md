@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.42 - 1 January 2027
+
+- Added Pebble Desk Pal: independently rebuilt interactive desk robot with gaze, mood and colour controls, actual screenshot and runnable source.
+- The library contains 58 packs and 442 linked files.
+
 ## 0.5.41 - 1 January 2027
 
 - Added Kinetic Kiln: independently rebuilt procedural ceramic sculpture with responsive gravity and arrangement controls, actual screenshot and runnable source.

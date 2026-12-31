@@ -1,0 +1,23 @@
+{
+  "title": "Pebble Desk Pal",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/pebble-desk-pal/media/rebuilt-site-preview-70af6524ff43b7.jpg",
+      "bytes": 83949,
+      "sha256": "70af6524ff43b7f524728b21e626b2f26eb0dfb576a9076773427821924f4988",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/pebble-desk-pal/media/source-d8d4b98d18cc55.zip",
+      "bytes": 4688,
+      "sha256": "d8d4b98d18cc55b17459b41dd1931bed99e70e5b8dc9115e83ad2c83c092906e",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/pebble-desk-pal/notices.txt",
+  "media_status": "Original responsive SVG desk companion with pointer gaze, wave, sleep, twirl, reset and local colour settings. Actual public screenshot and runnable source; no source media or audio."
+}
