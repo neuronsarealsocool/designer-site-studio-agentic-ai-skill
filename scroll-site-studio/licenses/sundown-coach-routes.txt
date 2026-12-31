@@ -1,0 +1,1 @@
+Sundown Coach Routes is an original fictional journey interface, with independently authored artwork, code and sample data. Source design reference: https://motionsites.ai/design/savanna-coach-booking. Original template material retained privately. No source imagery, models, code, fonts, video or audio redistributed. No actual booking or payment.

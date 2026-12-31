@@ -1,0 +1,23 @@
+{
+  "title": "Sundown Coach Routes",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/sundown-coach-routes/media/rebuilt-site-preview-3e58548378fb4d.jpg",
+      "bytes": 123834,
+      "sha256": "3e58548378fb4d6237f1dc2ec90a0765378189e636e1cdc712a5e331c19bc8ab",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/sundown-coach-routes/media/source-9cfe4eca7525bf.zip",
+      "bytes": 6889,
+      "sha256": "9cfe4eca7525bf834bc2ffbd17d4bca4a4db1a3ef281a279c601e1bde48f6549",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/sundown-coach-routes/notices.txt",
+  "media_status": "Original responsive SVG scenic coach journey with three fictional routes, four chapter scenes and local seat memory. Actual public screenshot and runnable source; no source media or audio."
+}
