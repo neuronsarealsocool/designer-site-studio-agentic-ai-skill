@@ -1,0 +1,23 @@
+{
+  "title": "Clearbrook Service Co.",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/clearbrook-service-co/media/rebuilt-site-preview-3b7abbb93b12b9.jpg",
+      "bytes": 139447,
+      "sha256": "3b7abbb93b12b9510e29fc514ca6df672ee0f72d842a8cff74b4a2605e4d65b1",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/clearbrook-service-co/media/source-3e94485e50c141.zip",
+      "bytes": 8554,
+      "sha256": "3e94485e50c14139883dc1381f61a21f4c6f3670d56a77b4447ef7d550821f3c",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/clearbrook-service-co/notices.txt",
+  "media_status": "Responsive original service-business demo: pointer-reactive canvas water with copper pipe illustration, accessible service and map selection, local request storage and motion controls. Actual public screenshot and runnable source; no original source media or audio."
+}

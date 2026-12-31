@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.30 - 31 December 2026
+
+- Added Clearbrook Service Co.: independently rebuilt fictional plumbing service website, interactive water study, service finder, accessible map and local request storage, actual screenshot and runnable source.
+- The library contains 46 packs and 418 linked files.
+
 ## 0.5.29 - 31 December 2026
 
 - Added Tide & Still: independently rebuilt ocean particle study, three procedural forms, direct and scroll navigation, silent timer and local scene memory, actual screenshot and runnable source.
