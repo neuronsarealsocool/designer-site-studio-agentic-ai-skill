@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.48 - 1 January 2027
+
+- Added Aerie Trust Studio: independently rebuilt fictional resilience studio, actual screenshot and runnable source.
+- The library contains 64 packs and 454 linked files.
+
 ## 0.5.47 - 1 January 2027
 
 - Added Northbank Founder Journal: independently rebuilt fictional founder journal, actual screenshot and runnable source.

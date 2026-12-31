@@ -1,0 +1,23 @@
+{
+  "title": "Aerie Trust Studio",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/aerie-trust-studio/media/rebuilt-site-preview-3d11c1882e19a5.jpg",
+      "bytes": 110835,
+      "sha256": "3d11c1882e19a51c2b2919a4fb1049227f563374c8828fc80cfb9e592b23125d",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/aerie-trust-studio/media/source-89507e656c085f.zip",
+      "bytes": 5518,
+      "sha256": "89507e656c085f0d20d229de279974db6b649d5f3aeda5735f59af5eaa449e45",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/aerie-trust-studio/notices.txt",
+  "media_status": "Original responsive SVG avian sculpture, three illustrative signal-flow scenarios and local checklist. Actual public screenshot and runnable source; no source media or audio."
+}

@@ -1,0 +1,1 @@
+Original independent fictional design demo. Design direction reference: https://scrollhaus.ai/sites/kestrel/index.html ; original live preview https://scrollhaus.ai/?live=kestrel . Original HTML privately retained; not redistributed. All art, code and copy independently authored; no external media or audio.

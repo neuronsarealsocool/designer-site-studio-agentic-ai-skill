@@ -2379,6 +2379,45 @@
       "asset_base_url": "https://lapis-slate-xvar.here.now/library/northbank-founder-journal/media/",
       "license_notice": "licenses/northbank-founder-journal.txt",
       "media_status": "Original responsive SVG fictional founder portrait, interactive timeline, venture filters and local collection. Actual public screenshot and runnable source; no source media or audio."
+    },
+    {
+      "id": "aerie-trust-studio",
+      "title": "Aerie Trust Studio",
+      "description": "An original fictional resilience studio with a geometric avian sculpture, three illustrative signal-flow scenarios and a locally saved checklist.",
+      "index": "references/packs/aerie-trust-studio.md",
+      "use_modes": [
+        "verbatim",
+        "adapted",
+        "hybrid"
+      ],
+      "distribution": "independently rewritten working prompt and independent live example with component notices",
+      "sources": [
+        {
+          "type": "working-prompt",
+          "url": "https://lapis-slate-xvar.here.now/library/aerie-trust-studio/prompt.md"
+        },
+        {
+          "type": "media-manifest",
+          "url": "https://lapis-slate-xvar.here.now/library/aerie-trust-studio/assets.json"
+        },
+        {
+          "type": "live-example",
+          "url": "https://aerie-trust-studio.neuronsarealsocool.chatgpt.site"
+        },
+        {
+          "type": "source-reference",
+          "url": "https://scrollhaus.ai/sites/kestrel/index.html"
+        }
+      ],
+      "media_publication_approval": "required in chat for new/selected media; explicit approval persists for unchanged assets",
+      "platform_default": "existing or user-selected stack; otherwise a suitable responsive frontend",
+      "wordpress": "optional",
+      "provider": "Replicate for new generated media",
+      "media_count": 2,
+      "asset_manifest": "assets/manifests/aerie-trust-studio.json",
+      "asset_base_url": "https://lapis-slate-xvar.here.now/library/aerie-trust-studio/media/",
+      "license_notice": "licenses/aerie-trust-studio.txt",
+      "media_status": "Original responsive SVG avian sculpture, three illustrative signal-flow scenarios and local checklist. Actual public screenshot and runnable source; no source media or audio."
     }
   ]
 }
