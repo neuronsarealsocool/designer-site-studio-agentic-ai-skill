@@ -2106,6 +2106,45 @@
       "asset_base_url": "https://lapis-slate-xvar.here.now/library/foldline-cycles/media/",
       "license_notice": "licenses/foldline-cycles.txt",
       "media_status": "Responsive fictional bicycle showroom: original SVG bicycle, selectable models, components, fold demonstration and local shopping bag. Actual public screenshot and runnable source; no source media or audio."
+    },
+    {
+      "id": "kinetic-kiln",
+      "title": "Kinetic Kiln",
+      "description": "An original interactive ceramic bead sculpture with spring-arranged geometric compositions, simulated gravity, scatter, pause and browser-local preferences.",
+      "index": "references/packs/kinetic-kiln.md",
+      "use_modes": [
+        "verbatim",
+        "adapted",
+        "hybrid"
+      ],
+      "distribution": "independently rewritten working prompt and independent live example with component notices",
+      "sources": [
+        {
+          "type": "working-prompt",
+          "url": "https://lapis-slate-xvar.here.now/library/kinetic-kiln/prompt.md"
+        },
+        {
+          "type": "media-manifest",
+          "url": "https://lapis-slate-xvar.here.now/library/kinetic-kiln/assets.json"
+        },
+        {
+          "type": "live-example",
+          "url": "https://kinetic-kiln.neuronsarealsocool.chatgpt.site"
+        },
+        {
+          "type": "source-reference",
+          "url": "https://www.getlayers.ai/layer/gravity-webgl"
+        }
+      ],
+      "media_publication_approval": "required in chat for new/selected media; explicit approval persists for unchanged assets",
+      "platform_default": "existing or user-selected stack; otherwise a suitable responsive frontend",
+      "wordpress": "optional",
+      "provider": "Replicate for new generated media",
+      "media_count": 2,
+      "asset_manifest": "assets/manifests/kinetic-kiln.json",
+      "asset_base_url": "https://lapis-slate-xvar.here.now/library/kinetic-kiln/media/",
+      "license_notice": "licenses/kinetic-kiln.txt",
+      "media_status": "Responsive original ceramic sculpture: shaded Canvas2D beads, geometric arrangements, gravity collision modes, scatter, pause and local preferences. Actual public screenshot and runnable source; no source media or audio."
     }
   ]
 }

@@ -1,0 +1,1 @@
+Kinetic Kiln is an independently designed fictional interactive sculpture exhibit. Original procedural artwork and code. General inspiration: GetLayers Gravity; no original source code, media, fonts or branding reused. All motion is generated locally.

@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.41 - 1 January 2027
+
+- Added Kinetic Kiln: independently rebuilt procedural ceramic sculpture with responsive gravity and arrangement controls, actual screenshot and runnable source.
+- The library contains 57 packs and 440 linked files.
+
 ## 0.5.40 - 1 January 2027
 
 - Added Foldline Cycles: independently rebuilt fictional bicycle showroom with illustrated product configuration and fold toggle, actual screenshot and runnable source.

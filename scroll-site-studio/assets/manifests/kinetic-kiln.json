@@ -1,0 +1,23 @@
+{
+  "title": "Kinetic Kiln",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/kinetic-kiln/media/rebuilt-site-preview-4a793754a77170.jpg",
+      "bytes": 118741,
+      "sha256": "4a793754a771706bdd0f76a40fda2a051aef354365a5fb34c9a088fbc40f9ea5",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/kinetic-kiln/media/source-cce2c61f6f5f19.zip",
+      "bytes": 6333,
+      "sha256": "cce2c61f6f5f19dc865cec3e7d1c41142300aefc63650bea1def06c39c5820ed",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/kinetic-kiln/notices.txt",
+  "media_status": "Responsive original ceramic sculpture: shaded Canvas2D beads, geometric arrangements, gravity collision modes, scatter, pause and local preferences. Actual public screenshot and runnable source; no source media or audio."
+}
