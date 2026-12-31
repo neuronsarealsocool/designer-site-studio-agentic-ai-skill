@@ -1,0 +1,1 @@
+Strata Object Lab is an independently implemented fictional design study with original inline vector artwork and code. Source reference: https://scrollhaus.ai/sites/plenum/index.html (PLENUM; Scrollhaus Template Licence https://scrollhaus.ai/license/). No original source code, model, image, font, video or audio is redistributed.

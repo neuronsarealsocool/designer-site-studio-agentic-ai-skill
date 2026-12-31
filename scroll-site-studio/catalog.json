@@ -2223,6 +2223,45 @@
       "asset_base_url": "https://lapis-slate-xvar.here.now/library/fieldnote-atlas/media/",
       "license_notice": "licenses/fieldnote-atlas.txt",
       "media_status": "Original responsive SVG regional atlas with fictional climate stories, selectable map regions and local reading list. Actual public screenshot and runnable source; no source media or audio."
+    },
+    {
+      "id": "strata-object-lab",
+      "title": "Strata Object Lab",
+      "description": "An original interactive sectional sculpture exhibit with ceramic shell, copper framework, amber core and locally saved depth and rotation controls.",
+      "index": "references/packs/strata-object-lab.md",
+      "use_modes": [
+        "verbatim",
+        "adapted",
+        "hybrid"
+      ],
+      "distribution": "independently rewritten working prompt and independent live example with component notices",
+      "sources": [
+        {
+          "type": "working-prompt",
+          "url": "https://lapis-slate-xvar.here.now/library/strata-object-lab/prompt.md"
+        },
+        {
+          "type": "media-manifest",
+          "url": "https://lapis-slate-xvar.here.now/library/strata-object-lab/assets.json"
+        },
+        {
+          "type": "live-example",
+          "url": "https://strata-object-lab.neuronsarealsocool.chatgpt.site"
+        },
+        {
+          "type": "source-reference",
+          "url": "https://scrollhaus.ai/sites/plenum/index.html"
+        }
+      ],
+      "media_publication_approval": "required in chat for new/selected media; explicit approval persists for unchanged assets",
+      "platform_default": "existing or user-selected stack; otherwise a suitable responsive frontend",
+      "wordpress": "optional",
+      "provider": "Replicate for new generated media",
+      "media_count": 2,
+      "asset_manifest": "assets/manifests/strata-object-lab.json",
+      "asset_base_url": "https://lapis-slate-xvar.here.now/library/strata-object-lab/media/",
+      "license_notice": "licenses/strata-object-lab.txt",
+      "media_status": "Original responsive SVG sectional vessel with three material modes, adjustable rotation and depth, and local memory. Actual public screenshot and runnable source; no source media or audio."
     }
   ]
 }

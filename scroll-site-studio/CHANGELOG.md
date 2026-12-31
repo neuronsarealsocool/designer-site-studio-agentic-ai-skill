@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.44 - 1 January 2027
+
+- Added Strata Object Lab: independently rebuilt sectional sculpture exhibit with adjustable cut depth and rotation, actual screenshot and runnable source.
+- The library contains 60 packs and 446 linked files.
+
 ## 0.5.43 - 1 January 2027
 
 - Added Fieldnote Atlas: independently rebuilt climate-story atlas with selectable map regions and saved stories, actual screenshot and runnable source.

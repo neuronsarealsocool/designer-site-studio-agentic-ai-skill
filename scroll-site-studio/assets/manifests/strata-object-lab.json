@@ -1,0 +1,23 @@
+{
+  "title": "Strata Object Lab",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/strata-object-lab/media/rebuilt-site-preview-0decf83f9be043.jpg",
+      "bytes": 100893,
+      "sha256": "0decf83f9be04310e0f4f2c886056e14fdf0534d70f493f8fcb0cb0286eff66e",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/strata-object-lab/media/source-5057da4511225f.zip",
+      "bytes": 5368,
+      "sha256": "5057da4511225f320ebce089c559c5aab852c4620ebe6a62c7f0058d726b2b78",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/strata-object-lab/notices.txt",
+  "media_status": "Original responsive SVG sectional vessel with three material modes, adjustable rotation and depth, and local memory. Actual public screenshot and runnable source; no source media or audio."
+}
