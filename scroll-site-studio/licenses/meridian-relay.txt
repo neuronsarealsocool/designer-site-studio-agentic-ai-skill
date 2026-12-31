@@ -1,0 +1,1 @@
+Meridian Relay — original independent implementation and procedural globe artwork. Reference: GetLayers Ascend https://www.getlayers.ai/layer/ascend (ordinary free prompt accessed 2026-12-31). No original prompt, code, models, textures, audio or third-party assets are redistributed. Globe is schematic and all network metrics are fictional examples, not a real service.

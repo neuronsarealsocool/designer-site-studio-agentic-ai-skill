@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.39 - 31 December 2026
+
+- Added Meridian Relay: independently rebuilt fictional network observatory with procedural spherical atlas and selectable local traffic scenarios, actual screenshot and runnable source.
+- The library contains 55 packs and 436 linked files.
+
 ## 0.5.38 - 31 December 2026
 
 - Added Harborline Cargo: independently rebuilt fictional freight journey with selectable transport modes and local downloadable brief, actual screenshot and runnable source.

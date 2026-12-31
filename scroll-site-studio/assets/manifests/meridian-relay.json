@@ -1,0 +1,23 @@
+{
+  "title": "Meridian Relay",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/meridian-relay/media/rebuilt-site-preview-ac8e499ba1886f.jpg",
+      "bytes": 111826,
+      "sha256": "ac8e499ba1886f07c3880f601c1d8215a00a51016cb6d5e852c5c452abe59c3c",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/meridian-relay/media/source-95de8e15dba628.zip",
+      "bytes": 5951,
+      "sha256": "95de8e15dba628811c63ad3588d986566765d692d079de2d864c98b0fbc70e1d",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/meridian-relay/notices.txt",
+  "media_status": "Responsive fictional network observatory: original procedural spherical visualization, selectable regional nodes, rotation controls and local traffic scenarios. Actual public screenshot and runnable source; no source media or audio."
+}

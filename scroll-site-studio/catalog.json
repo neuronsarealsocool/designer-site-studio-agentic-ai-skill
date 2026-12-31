@@ -2028,6 +2028,45 @@
       "asset_base_url": "https://lapis-slate-xvar.here.now/library/harborline-cargo/media/",
       "license_notice": "licenses/harborline-cargo.txt",
       "media_status": "Responsive fictional transport atlas: original SVG route chart, ocean/air/rail modes, illustrative progress and local shipment brief. Actual public screenshot and runnable source; no provider media or audio."
+    },
+    {
+      "id": "meridian-relay",
+      "title": "Meridian Relay",
+      "description": "An original procedural global network observatory with a rotating spherical atlas, selectable sample regional nodes, and browser-local illustrative traffic scenarios.",
+      "index": "references/packs/meridian-relay.md",
+      "use_modes": [
+        "verbatim",
+        "adapted",
+        "hybrid"
+      ],
+      "distribution": "independently rewritten working prompt and independent live example with component notices",
+      "sources": [
+        {
+          "type": "working-prompt",
+          "url": "https://lapis-slate-xvar.here.now/library/meridian-relay/prompt.md"
+        },
+        {
+          "type": "media-manifest",
+          "url": "https://lapis-slate-xvar.here.now/library/meridian-relay/assets.json"
+        },
+        {
+          "type": "live-example",
+          "url": "https://meridian-relay.neuronsarealsocool.chatgpt.site"
+        },
+        {
+          "type": "source-reference",
+          "url": "https://www.getlayers.ai/layer/ascend"
+        }
+      ],
+      "media_publication_approval": "required in chat for new/selected media; explicit approval persists for unchanged assets",
+      "platform_default": "existing or user-selected stack; otherwise a suitable responsive frontend",
+      "wordpress": "optional",
+      "provider": "Replicate for new generated media",
+      "media_count": 2,
+      "asset_manifest": "assets/manifests/meridian-relay.json",
+      "asset_base_url": "https://lapis-slate-xvar.here.now/library/meridian-relay/media/",
+      "license_notice": "licenses/meridian-relay.txt",
+      "media_status": "Responsive fictional network observatory: original procedural spherical visualization, selectable regional nodes, rotation controls and local traffic scenarios. Actual public screenshot and runnable source; no source media or audio."
     }
   ]
 }
