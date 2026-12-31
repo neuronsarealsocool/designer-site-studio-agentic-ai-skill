@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.34 - 31 December 2026
+
+- Added Spritz Signal: independently rebuilt original beverage product display with projected 3D can and wrap label, pointer-reactive ornaments, flavour themes and locally saved demo basket, actual screenshot and runnable source.
+- The library contains 50 packs and 426 linked files.
+
 ## 0.5.33 - 31 December 2026
 
 - Added Winter Letterhouse: independently rebuilt original illustrated coastal winter fable, selectable letter, controllable beacon and local story memory, actual screenshot and runnable source.

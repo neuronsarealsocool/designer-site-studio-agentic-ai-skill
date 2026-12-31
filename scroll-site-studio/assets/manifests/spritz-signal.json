@@ -1,0 +1,23 @@
+{
+  "title": "Spritz Signal",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/spritz-signal/media/rebuilt-site-preview-d1c2ec779dcd6e.jpg",
+      "bytes": 151114,
+      "sha256": "d1c2ec779dcd6ec424f784a1cf9c5ee0cfb25a1e3c67d1beb22c1c8b30eb7adf",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/spritz-signal/media/source-6b4dfb6157eb27.zip",
+      "bytes": 9197,
+      "sha256": "6b4dfb6157eb2751ef01e37ee67121733f3996779e95d84cbdd6412cb2dfa857",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/spritz-signal/notices.txt",
+  "media_status": "Responsive original beverage showcase: projected 3D geometry, pointer motion, three interactive flavours, local quantity and basket. Actual public screenshot and runnable source; no original source media or audio."
+}

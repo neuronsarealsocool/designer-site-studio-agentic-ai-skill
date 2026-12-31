@@ -1833,6 +1833,45 @@
       "asset_base_url": "https://lapis-slate-xvar.here.now/library/winter-letterhouse/media/",
       "license_notice": "licenses/winter-letterhouse.txt",
       "media_status": "Responsive original coastal winter tale: four chapters, message seal, lighthouse beacon and local story state. Actual public screenshot and runnable source; no original source media or audio."
+    },
+    {
+      "id": "spritz-signal",
+      "title": "Spritz Signal",
+      "description": "An original interactive botanical beverage showcase with a procedurally projected cylindrical can, cursor-responsive ornaments, three flavour worlds and a locally saved demo basket.",
+      "index": "references/packs/spritz-signal.md",
+      "use_modes": [
+        "verbatim",
+        "adapted",
+        "hybrid"
+      ],
+      "distribution": "independently rewritten working prompt and independent live example with component notices",
+      "sources": [
+        {
+          "type": "working-prompt",
+          "url": "https://lapis-slate-xvar.here.now/library/spritz-signal/prompt.md"
+        },
+        {
+          "type": "media-manifest",
+          "url": "https://lapis-slate-xvar.here.now/library/spritz-signal/assets.json"
+        },
+        {
+          "type": "live-example",
+          "url": "https://spritz-signal.neuronsarealsocool.chatgpt.site"
+        },
+        {
+          "type": "source-reference",
+          "url": "https://www.getlayers.ai/layer/soda"
+        }
+      ],
+      "media_publication_approval": "required in chat for new/selected media; explicit approval persists for unchanged assets",
+      "platform_default": "existing or user-selected stack; otherwise a suitable responsive frontend",
+      "wordpress": "optional",
+      "provider": "Replicate for new generated media",
+      "media_count": 2,
+      "asset_manifest": "assets/manifests/spritz-signal.json",
+      "asset_base_url": "https://lapis-slate-xvar.here.now/library/spritz-signal/media/",
+      "license_notice": "licenses/spritz-signal.txt",
+      "media_status": "Responsive original beverage showcase: projected 3D geometry, pointer motion, three interactive flavours, local quantity and basket. Actual public screenshot and runnable source; no original source media or audio."
     }
   ]
 }
