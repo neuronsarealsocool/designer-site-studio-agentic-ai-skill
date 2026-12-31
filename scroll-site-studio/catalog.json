@@ -1755,6 +1755,45 @@
       "asset_base_url": "https://lapis-slate-xvar.here.now/library/daybreak-roastery/media/",
       "license_notice": "licenses/daybreak-roastery.txt",
       "media_status": "Responsive original coffee editorial: interactive dawn illustration, local demo bag, brew ratio calculator and silent timer, local cadence preference. Actual public screenshot and runnable source; no original source media or audio."
+    },
+    {
+      "id": "northmere-field-lodges",
+      "title": "Northmere Field Lodges",
+      "description": "An independent illustrated fictional Nordic-inspired lodging journey with three selectable shelters, daytime and nightfall moods, quiet rituals and a local stay planner.",
+      "index": "references/packs/northmere-field-lodges.md",
+      "use_modes": [
+        "verbatim",
+        "adapted",
+        "hybrid"
+      ],
+      "distribution": "independently rewritten working prompt and independent live example with component notices",
+      "sources": [
+        {
+          "type": "working-prompt",
+          "url": "https://lapis-slate-xvar.here.now/library/northmere-field-lodges/prompt.md"
+        },
+        {
+          "type": "media-manifest",
+          "url": "https://lapis-slate-xvar.here.now/library/northmere-field-lodges/assets.json"
+        },
+        {
+          "type": "live-example",
+          "url": "https://northmere-field-lodges.neuronsarealsocool.chatgpt.site"
+        },
+        {
+          "type": "source-reference",
+          "url": "https://scrollhaus.ai/?site=solhavn"
+        }
+      ],
+      "media_publication_approval": "required in chat for new/selected media; explicit approval persists for unchanged assets",
+      "platform_default": "existing or user-selected stack; otherwise a suitable responsive frontend",
+      "wordpress": "optional",
+      "provider": "Replicate for new generated media",
+      "media_count": 2,
+      "asset_manifest": "assets/manifests/northmere-field-lodges.json",
+      "asset_base_url": "https://lapis-slate-xvar.here.now/library/northmere-field-lodges/media/",
+      "license_notice": "licenses/northmere-field-lodges.txt",
+      "media_status": "Responsive original illustrated travel concept: three selectable shelters, night and day mood, ritual selection and local stay planner. Actual public screenshot and runnable source; no original source media or audio."
     }
   ]
 }

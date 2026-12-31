@@ -1,0 +1,23 @@
+{
+  "title": "Northmere Field Lodges",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/northmere-field-lodges/media/rebuilt-site-preview-40b6ebb5d20611.jpg",
+      "bytes": 99071,
+      "sha256": "40b6ebb5d20611b44d5301aa51b3dd82eec82df0da0fcfda0a58993a07bc4bb5",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/northmere-field-lodges/media/source-b1303cc7f59962.zip",
+      "bytes": 7163,
+      "sha256": "b1303cc7f5996242ef7920dd1198e69b2878ff43cc98493a5717079272800487",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/northmere-field-lodges/notices.txt",
+  "media_status": "Responsive original illustrated travel concept: three selectable shelters, night and day mood, ritual selection and local stay planner. Actual public screenshot and runnable source; no original source media or audio."
+}
