@@ -1,0 +1,23 @@
+{
+  "title": "Rallyfield Tennis Club",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/rallyfield-tennis-club/media/rebuilt-site-preview-1b0c5c05219f76.jpg",
+      "bytes": 110877,
+      "sha256": "1b0c5c05219f76c3dc7ced9e42994804856ee8d59f7c9afb9ee5e9fb68959e6e",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/rallyfield-tennis-club/media/source-b9c127f74f2b68.zip",
+      "bytes": 6127,
+      "sha256": "b9c127f74f2b68a07ac2b3b442edaa63c5b6126d7989d11aad8c968cbbb9f1d0",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/rallyfield-tennis-club/notices.txt",
+  "media_status": "Responsive tennis academy: original court illustration, reversible scroll motion, three surface choices and local practice plan. Actual public screenshot and runnable source; no original source media or audio."
+}
