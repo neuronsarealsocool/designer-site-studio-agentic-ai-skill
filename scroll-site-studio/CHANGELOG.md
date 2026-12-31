@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.43 - 1 January 2027
+
+- Added Fieldnote Atlas: independently rebuilt climate-story atlas with selectable map regions and saved stories, actual screenshot and runnable source.
+- The library contains 59 packs and 444 linked files.
+
 ## 0.5.42 - 1 January 2027
 
 - Added Pebble Desk Pal: independently rebuilt interactive desk robot with gaze, mood and colour controls, actual screenshot and runnable source.

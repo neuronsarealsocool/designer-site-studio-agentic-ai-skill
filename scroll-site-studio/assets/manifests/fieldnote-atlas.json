@@ -1,0 +1,23 @@
+{
+  "title": "Fieldnote Atlas",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/fieldnote-atlas/media/rebuilt-site-preview-3b8722fe438d80.jpg",
+      "bytes": 110881,
+      "sha256": "3b8722fe438d80a2b7a18ea72c05824511077820afe6dd86f61ebac40dc0393b",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/fieldnote-atlas/media/source-9cca6b6d005d7a.zip",
+      "bytes": 5737,
+      "sha256": "9cca6b6d005d7a2398f738f51fa8b250aefeb1df0205cc7a41d86a21054c7961",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/fieldnote-atlas/notices.txt",
+  "media_status": "Original responsive SVG regional atlas with fictional climate stories, selectable map regions and local reading list. Actual public screenshot and runnable source; no source media or audio."
+}
