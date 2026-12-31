@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.40 - 1 January 2027
+
+- Added Foldline Cycles: independently rebuilt fictional bicycle showroom with illustrated product configuration and fold toggle, actual screenshot and runnable source.
+- The library contains 56 packs and 438 linked files.
+
 ## 0.5.39 - 31 December 2026
 
 - Added Meridian Relay: independently rebuilt fictional network observatory with procedural spherical atlas and selectable local traffic scenarios, actual screenshot and runnable source.

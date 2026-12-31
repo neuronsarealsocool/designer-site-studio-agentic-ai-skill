@@ -2067,6 +2067,45 @@
       "asset_base_url": "https://lapis-slate-xvar.here.now/library/meridian-relay/media/",
       "license_notice": "licenses/meridian-relay.txt",
       "media_status": "Responsive fictional network observatory: original procedural spherical visualization, selectable regional nodes, rotation controls and local traffic scenarios. Actual public screenshot and runnable source; no source media or audio."
+    },
+    {
+      "id": "foldline-cycles",
+      "title": "Foldline Cycles",
+      "description": "An original illustrated folding bicycle showroom with three selectable models, live component customization, folding demonstration and a browser-local demo bag.",
+      "index": "references/packs/foldline-cycles.md",
+      "use_modes": [
+        "verbatim",
+        "adapted",
+        "hybrid"
+      ],
+      "distribution": "independently rewritten working prompt and independent live example with component notices",
+      "sources": [
+        {
+          "type": "working-prompt",
+          "url": "https://lapis-slate-xvar.here.now/library/foldline-cycles/prompt.md"
+        },
+        {
+          "type": "media-manifest",
+          "url": "https://lapis-slate-xvar.here.now/library/foldline-cycles/assets.json"
+        },
+        {
+          "type": "live-example",
+          "url": "https://foldline-cycles.neuronsarealsocool.chatgpt.site"
+        },
+        {
+          "type": "source-reference",
+          "url": "https://motionsites.ai/design/bike-lineup-configurator"
+        }
+      ],
+      "media_publication_approval": "required in chat for new/selected media; explicit approval persists for unchanged assets",
+      "platform_default": "existing or user-selected stack; otherwise a suitable responsive frontend",
+      "wordpress": "optional",
+      "provider": "Replicate for new generated media",
+      "media_count": 2,
+      "asset_manifest": "assets/manifests/foldline-cycles.json",
+      "asset_base_url": "https://lapis-slate-xvar.here.now/library/foldline-cycles/media/",
+      "license_notice": "licenses/foldline-cycles.txt",
+      "media_status": "Responsive fictional bicycle showroom: original SVG bicycle, selectable models, components, fold demonstration and local shopping bag. Actual public screenshot and runnable source; no source media or audio."
     }
   ]
 }

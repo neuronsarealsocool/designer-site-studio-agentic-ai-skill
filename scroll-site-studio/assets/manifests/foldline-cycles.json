@@ -1,0 +1,23 @@
+{
+  "title": "Foldline Cycles",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/foldline-cycles/media/rebuilt-site-preview-803ef8ae591b8d.jpg",
+      "bytes": 134988,
+      "sha256": "803ef8ae591b8d54f306286e7fe1921797d4764b701b45da3040ee1767c8beaf",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/foldline-cycles/media/source-24ebc6e78ac59f.zip",
+      "bytes": 6347,
+      "sha256": "24ebc6e78ac59fa65135f74b9fe093cef353a72614f0c1ccad5ad8040ca56632",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/foldline-cycles/notices.txt",
+  "media_status": "Responsive fictional bicycle showroom: original SVG bicycle, selectable models, components, fold demonstration and local shopping bag. Actual public screenshot and runnable source; no source media or audio."
+}
