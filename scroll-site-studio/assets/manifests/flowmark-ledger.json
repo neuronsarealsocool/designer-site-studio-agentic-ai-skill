@@ -1,0 +1,23 @@
+{
+  "title": "Flowmark Ledger",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/flowmark-ledger/media/rebuilt-site-preview-81b9e9c6bcd31c.jpg",
+      "bytes": 97664,
+      "sha256": "81b9e9c6bcd31c6c1727f10f105ef83789ca52775ce5f006853355296d303532",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/flowmark-ledger/media/source-5cbaec278dd6e2.zip",
+      "bytes": 5722,
+      "sha256": "5cbaec278dd6e203efb0cc3bbda2b7f9794c6c612e8126db20a4f1ea2fa2a827",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/flowmark-ledger/notices.txt",
+  "media_status": "Responsive fictional cashflow dashboard: synchronized periods, original synthetic charts, activity filters and local illustrative spending goals. Actual public screenshot and runnable source; no original source media or audio."
+}

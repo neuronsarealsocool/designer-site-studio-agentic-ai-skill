@@ -1950,6 +1950,45 @@
       "asset_base_url": "https://lapis-slate-xvar.here.now/library/anvil-continuum/media/",
       "license_notice": "licenses/anvil-continuum.txt",
       "media_status": "Responsive sculpture exhibition: procedural 3D projection, orbit and scroll controls, three metallic materials, and local finish memory. Actual public screenshot and runnable source; no original source media or audio."
+    },
+    {
+      "id": "flowmark-ledger",
+      "title": "Flowmark Ledger",
+      "description": "An original fictional cashflow workspace with synchronized sample charts, period and activity filters, and locally saved illustrative spending goals.",
+      "index": "references/packs/flowmark-ledger.md",
+      "use_modes": [
+        "verbatim",
+        "adapted",
+        "hybrid"
+      ],
+      "distribution": "independently rewritten working prompt and independent live example with component notices",
+      "sources": [
+        {
+          "type": "working-prompt",
+          "url": "https://lapis-slate-xvar.here.now/library/flowmark-ledger/prompt.md"
+        },
+        {
+          "type": "media-manifest",
+          "url": "https://lapis-slate-xvar.here.now/library/flowmark-ledger/assets.json"
+        },
+        {
+          "type": "live-example",
+          "url": "https://flowmark-ledger.neuronsarealsocool.chatgpt.site"
+        },
+        {
+          "type": "source-reference",
+          "url": "https://scrollhaus.ai/sites/zapline/"
+        }
+      ],
+      "media_publication_approval": "required in chat for new/selected media; explicit approval persists for unchanged assets",
+      "platform_default": "existing or user-selected stack; otherwise a suitable responsive frontend",
+      "wordpress": "optional",
+      "provider": "Replicate for new generated media",
+      "media_count": 2,
+      "asset_manifest": "assets/manifests/flowmark-ledger.json",
+      "asset_base_url": "https://lapis-slate-xvar.here.now/library/flowmark-ledger/media/",
+      "license_notice": "licenses/flowmark-ledger.txt",
+      "media_status": "Responsive fictional cashflow dashboard: synchronized periods, original synthetic charts, activity filters and local illustrative spending goals. Actual public screenshot and runnable source; no original source media or audio."
     }
   ]
 }

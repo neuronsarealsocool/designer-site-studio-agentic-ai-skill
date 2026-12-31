@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.37 - 31 December 2026
+
+- Added Flowmark Ledger: independently rebuilt fictional cashflow dashboard with synchronized synthetic charts, activity filters and local illustrative spending goals, actual screenshot and runnable source.
+- The library contains 53 packs and 432 linked files.
+
 ## 0.5.36 - 31 December 2026
 
 - Added Anvil Continuum: independently rebuilt sculpture exhibition with procedural metal geometry, orbit controls, three finishes and local material memory, actual screenshot and runnable source.

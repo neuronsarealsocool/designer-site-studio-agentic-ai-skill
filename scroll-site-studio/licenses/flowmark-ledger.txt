@@ -1,0 +1,1 @@
+Flowmark Ledger is an independently authored fictional demonstration of cashflow tracking. All charts, data, visuals, copy and code are original synthetic examples for interface exploration, not investment advice or financial services. No source template, image, code, font, audio or video is redistributed. Reference: https://scrollhaus.ai/sites/zapline/
