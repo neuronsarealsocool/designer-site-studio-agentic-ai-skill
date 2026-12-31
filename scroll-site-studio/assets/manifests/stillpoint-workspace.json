@@ -1,0 +1,23 @@
+{
+  "title": "Stillpoint Workspace",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/stillpoint-workspace/media/rebuilt-site-preview-8d2271484489a8.jpg",
+      "bytes": 106206,
+      "sha256": "8d2271484489a82bc0a029478d09fde13bf9ef2f393a054071d365e531fa6b87",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/stillpoint-workspace/media/source-0a44518b266ff9.zip",
+      "bytes": 5348,
+      "sha256": "0a44518b266ff93852fd21d800f38427e818dff33b0def0e5a59626b18d8ca30",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/stillpoint-workspace/notices.txt",
+  "media_status": "Original responsive procedural ink ribbons, three palettes, accessible timer and local task planner. Actual public screenshot and runnable source; no source media or audio."
+}

@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.50 - 1 January 2027
+
+- Added Stillpoint Workspace: independently rebuilt silent productivity workspace, actual screenshot and runnable source.
+- The library contains 66 packs and 458 linked files.
+
 ## 0.5.49 - 1 January 2027
 
 - Added Opal Motion Desk: independently rebuilt fictional motion design portfolio, actual screenshot and runnable source.
