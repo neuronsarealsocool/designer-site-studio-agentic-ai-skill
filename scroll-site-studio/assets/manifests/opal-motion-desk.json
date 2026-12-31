@@ -1,0 +1,23 @@
+{
+  "title": "Opal Motion Desk",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/opal-motion-desk/media/rebuilt-site-preview-fd8c7e5bf34d9a.jpg",
+      "bytes": 120633,
+      "sha256": "fd8c7e5bf34d9ad929a12ebb2aca5870cdffa50307d529fbe2db85a4c263f296",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/opal-motion-desk/media/source-22ad18bb490c2c.zip",
+      "bytes": 5521,
+      "sha256": "22ad18bb490c2c864e0a246a351381f9503edef68154be6f48936de4fc2d8063",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/opal-motion-desk/notices.txt",
+  "media_status": "Original responsive SVG holographic workbench, two workspace moods, selectable project artwork and local saved studies. Actual public screenshot and runnable source; no source media or audio."
+}

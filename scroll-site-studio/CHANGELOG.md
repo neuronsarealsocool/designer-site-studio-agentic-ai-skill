@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.49 - 1 January 2027
+
+- Added Opal Motion Desk: independently rebuilt fictional motion design portfolio, actual screenshot and runnable source.
+- The library contains 65 packs and 456 linked files.
+
 ## 0.5.48 - 1 January 2027
 
 - Added Aerie Trust Studio: independently rebuilt fictional resilience studio, actual screenshot and runnable source.
