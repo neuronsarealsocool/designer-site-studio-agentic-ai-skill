@@ -1,0 +1,23 @@
+{
+  "title": "Anvil Continuum",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/anvil-continuum/media/rebuilt-site-preview-688617c634275b.jpg",
+      "bytes": 94822,
+      "sha256": "688617c634275b429ce3fb17c0b334c3fc15c1f729af4128aaca6cf0d156539b",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/anvil-continuum/media/source-551553207e01b5.zip",
+      "bytes": 5751,
+      "sha256": "551553207e01b517dfa081f1d9a94bdfe83c020c3fe97cd3d63fe1a572d03c2c",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/anvil-continuum/notices.txt",
+  "media_status": "Responsive sculpture exhibition: procedural 3D projection, orbit and scroll controls, three metallic materials, and local finish memory. Actual public screenshot and runnable source; no original source media or audio."
+}

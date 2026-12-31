@@ -1,0 +1,1 @@
+Anvil Continuum is an independently authored fictional sculpture exhibition. The geometric mesh, shading code, visual design, written copy and public working prompt are original. No GetLayers model, source code, texture, audio, footage or original prompt is redistributed. Reference: https://www.getlayers.ai/layer/laocoon
