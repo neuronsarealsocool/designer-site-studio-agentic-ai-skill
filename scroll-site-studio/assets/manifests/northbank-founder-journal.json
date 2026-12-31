@@ -1,0 +1,23 @@
+{
+  "title": "Northbank Founder Journal",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/northbank-founder-journal/media/rebuilt-site-preview-177b1c08a22fa7.jpg",
+      "bytes": 88715,
+      "sha256": "177b1c08a22fa79876c67d83b02b151dee88c72c7be721cbc6b6364a6c5461b5",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/northbank-founder-journal/media/source-a2a91982277baf.zip",
+      "bytes": 5440,
+      "sha256": "a2a91982277bafadacd9374c713fa43b4ab9a53c01fd239be37b2494047359d1",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/northbank-founder-journal/notices.txt",
+  "media_status": "Original responsive SVG fictional founder portrait, interactive timeline, venture filters and local collection. Actual public screenshot and runnable source; no source media or audio."
+}

@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.47 - 1 January 2027
+
+- Added Northbank Founder Journal: independently rebuilt fictional founder journal, actual screenshot and runnable source.
+- The library contains 63 packs and 452 linked files.
+
 ## 0.5.46 - 1 January 2027
 
 - Added Signal Loom Studio: independently rebuilt procedural interference field, actual screenshot and runnable source.
