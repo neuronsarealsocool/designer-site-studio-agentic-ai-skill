@@ -1,0 +1,23 @@
+{
+  "title": "Winter Letterhouse",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/winter-letterhouse/media/rebuilt-site-preview-27e5259d893d30.jpg",
+      "bytes": 109856,
+      "sha256": "27e5259d893d30af559385279efb05991b5264c63adce42b06ad1ba5d926bd0c",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/winter-letterhouse/media/source-d9339d1b025592.zip",
+      "bytes": 10588,
+      "sha256": "d9339d1b02559204a41ce81d8316da4a0962ab8cfbb3bab1b1612bb7dfea1230",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/winter-letterhouse/notices.txt",
+  "media_status": "Responsive original coastal winter tale: four chapters, message seal, lighthouse beacon and local story state. Actual public screenshot and runnable source; no original source media or audio."
+}
