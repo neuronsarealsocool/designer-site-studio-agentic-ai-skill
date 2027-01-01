@@ -1,0 +1,23 @@
+{
+  "title": "Wordbloom Atelier",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/wordbloom-atelier/media/rebuilt-site-preview-649d562604e501.jpg",
+      "bytes": 98755,
+      "sha256": "649d562604e5012508af269dced272f5683bd28a15af4ae42442d0cd598027dc",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/wordbloom-atelier/media/source-5b9a2915e354bb.zip",
+      "bytes": 4184,
+      "sha256": "5b9a2915e354bb41c09ec2186cdc8e82f9cf7c28f005e430258ad528b037dd8b",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/wordbloom-atelier/notices.txt",
+  "media_status": "Original phrase-driven SVG flowers, three palettes, petal control and local persistence. Actual public screenshot and runnable source; no source media or audio."
+}

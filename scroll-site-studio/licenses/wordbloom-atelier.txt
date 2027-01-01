@@ -1,0 +1,1 @@
+Original Wordbloom Atelier implementation and procedural vector art. Inspired by the general floral editorial hero concept of GetLayers Loopstack (https://www.getlayers.ai/layer/loopstack). Source prompt and media are not included; no third-party assets or music.

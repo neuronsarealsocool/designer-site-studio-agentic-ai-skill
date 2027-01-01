@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.51 - 1 January 2027
+
+- Added Wordbloom Atelier: independently rebuilt interactive typographic botanical garden, actual screenshot and runnable source.
+- The library contains 67 packs and 460 linked files.
+
 ## 0.5.50 - 1 January 2027
 
 - Added Stillpoint Workspace: independently rebuilt silent productivity workspace, actual screenshot and runnable source.
