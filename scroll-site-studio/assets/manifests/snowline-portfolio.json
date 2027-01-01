@@ -1,0 +1,23 @@
+{
+  "title": "Snowline Portfolio",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/snowline-portfolio/media/rebuilt-site-preview-223114d0243e6e.jpg",
+      "bytes": 105771,
+      "sha256": "223114d0243e6e325b5dbec610d0723661e1c426eb92502f952e80d0448a0947",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/snowline-portfolio/media/source-04f0c5bcf55ef9.zip",
+      "bytes": 7792,
+      "sha256": "04f0c5bcf55ef9490ef6a6f56bc5258dc5c4703f0e7ab33b0f0decb6ddcf56ba",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/snowline-portfolio/notices.txt",
+  "media_status": "Original SVG snowboard, reversible scrolling course, four studies and browser-local favorites and brief. Actual public screenshot and runnable source; no source media or audio."
+}

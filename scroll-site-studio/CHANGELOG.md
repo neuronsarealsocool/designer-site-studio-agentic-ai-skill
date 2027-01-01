@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.55 - 2 January 2027
+
+- Added Snowline Portfolio: independently rebuilt alpine design portfolio, actual screenshot and runnable source.
+- The library contains 71 packs and 468 linked files.
+
 ## 0.5.54 - 1 January 2027
 
 - Added Moonlit Menagerie: independently rebuilt illustrated toy boutique, actual screenshot and runnable source.
