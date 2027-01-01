@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.62 - 2 January 2027
+
+- Added Copperbeam Computer Club: independently rebuilt retro computing workshop, actual screenshot and runnable source.
+- The library contains 78 packs and 482 linked files.
+
 ## 0.5.61 - 2 January 2027
 
 - Added Pocket Grove Club: independently rebuilt mascot-led goal board, actual screenshot and runnable source.

@@ -1,0 +1,23 @@
+{
+  "title": "Copperbeam Computer Club",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/copperbeam-computer-club/media/rebuilt-site-preview-7a642649ec028d.jpg",
+      "bytes": 133425,
+      "sha256": "7a642649ec028d3b517f11e8f9df838b3adcf13509f2fa85d6dd54a93efff88b",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/copperbeam-computer-club/media/source-4cea7339f89b97.zip",
+      "bytes": 5444,
+      "sha256": "4cea7339f89b97c855cb42ab34b5b764e062e2f71e2cd63422963bbea639d8f7",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/copperbeam-computer-club/notices.txt",
+  "media_status": "Original CSS-illustrated CRT and three procedural canvas experiments with signal intensity, pause/resume and locally saved setups. Actual public screenshot and runnable source; no source media or audio."
+}
