@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.60 - 2 January 2027
+
+- Added Sundial Portrait Atelier: independently rebuilt portrait lighting atelier, actual screenshot and runnable source.
+- The library contains 76 packs and 478 linked files.
+
 ## 0.5.59 - 2 January 2027
 
 - Added Rippleprint Studio: independently rebuilt kinetic print studio, actual screenshot and runnable source.

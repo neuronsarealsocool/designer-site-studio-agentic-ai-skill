@@ -1,0 +1,23 @@
+{
+  "title": "Sundial Portrait Atelier",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/sundial-portrait-atelier/media/rebuilt-site-preview-a93cb882bb7c21.jpg",
+      "bytes": 111283,
+      "sha256": "a93cb882bb7c218569ddfd3f340e67222c076e5f45d170fdbb44480fef4684ed",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/sundial-portrait-atelier/media/source-5f3f22bbac2660.zip",
+      "bytes": 5330,
+      "sha256": "5f3f22bbac2660394f39867cac04e16f8f6f53de33974089cd7f7a4ab7468684",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/sundial-portrait-atelier/notices.txt",
+  "media_status": "Original SVG portrait with three light palettes, intensity and local saved study. Actual public screenshot and runnable source; no source media or audio."
+}
