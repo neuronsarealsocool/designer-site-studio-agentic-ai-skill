@@ -1,0 +1,23 @@
+{
+  "title": "Verdant Metrics Studio",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/verdant-metrics-studio/media/rebuilt-site-preview-dcb1ab58018fac.jpg",
+      "bytes": 98098,
+      "sha256": "dcb1ab58018facefe77ee501794407e41dd2d3816798a72250c24d9b228d9b09",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/verdant-metrics-studio/media/source-3a9293d3689ff5.zip",
+      "bytes": 5543,
+      "sha256": "3a9293d3689ff5cbfcd618af9e8159f41fb8d36b91e49e02eaedad4ad210829d",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/verdant-metrics-studio/notices.txt",
+  "media_status": "Original procedural SVG garden, three sample ranges, linked goal controls and browser-local saved brief. Actual public screenshot and runnable source; no source media or audio."
+}

@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.57 - 2 January 2027
+
+- Added Verdant Metrics Studio: independently rebuilt botanical data studio, actual screenshot and runnable source.
+- The library contains 73 packs and 472 linked files.
+
 ## 0.5.56 - 2 January 2027
 
 - Added Resin & Relic: independently rebuilt resin specimen exhibition, actual screenshot and runnable source.
