@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.61 - 2 January 2027
+
+- Added Pocket Grove Club: independently rebuilt mascot-led goal board, actual screenshot and runnable source.
+- The library contains 77 packs and 480 linked files.
+
 ## 0.5.60 - 2 January 2027
 
 - Added Sundial Portrait Atelier: independently rebuilt portrait lighting atelier, actual screenshot and runnable source.

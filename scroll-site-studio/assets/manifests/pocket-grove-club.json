@@ -1,0 +1,23 @@
+{
+  "title": "Pocket Grove Club",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/pocket-grove-club/media/rebuilt-site-preview-a0b885124e6f2b.jpg",
+      "bytes": 121585,
+      "sha256": "a0b885124e6f2b106cde6f404154732ec9a7121f32b20e402cea1f4553ce24a8",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/pocket-grove-club/media/source-7d34833ba19f9c.zip",
+      "bytes": 6346,
+      "sha256": "7d34833ba19f9ce9fc8228125ee8f261059d0f1351368e5d0632560e6541f9d0",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/pocket-grove-club/notices.txt",
+  "media_status": "Original SVG woodland mascot and fictional token goal board with three rewards, increments, limits and local saving. Actual public screenshot and runnable source; no source media or audio."
+}
