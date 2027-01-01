@@ -1,0 +1,23 @@
+{
+  "title": "Moonlit Menagerie",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/moonlit-menagerie/media/rebuilt-site-preview-38259a352d7234.jpg",
+      "bytes": 109361,
+      "sha256": "38259a352d7234d968f4b9ec21a56d9cbabc66e7af3ef4ff89c3dc657aca3f6e",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/moonlit-menagerie/media/source-900b41a022ab2b.zip",
+      "bytes": 6709,
+      "sha256": "900b41a022ab2b25b661185b8c3d57622f17eec879055f38dedf8585906eb78f",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/moonlit-menagerie/notices.txt",
+  "media_status": "Five original SVG characters, selectable spotlighted niches, story panels and browser-local demonstration bag. Actual public screenshot and runnable source; no source media or audio."
+}

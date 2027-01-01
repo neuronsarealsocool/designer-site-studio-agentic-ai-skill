@@ -2613,6 +2613,45 @@
       "asset_base_url": "https://lapis-slate-xvar.here.now/library/lingo-fern-academy/media/",
       "license_notice": "licenses/lingo-fern-academy.txt",
       "media_status": "Original SVG bird guide, three languages with three phrase cards, meaning reveal and locally saved progress. Actual public screenshot and runnable source; no source media or audio."
+    },
+    {
+      "id": "moonlit-menagerie",
+      "title": "Moonlit Menagerie",
+      "description": "A nocturnal illustrated toy gallery with five original animal characters, spotlighted niches, story panels and locally saved demonstration bag.",
+      "index": "references/packs/moonlit-menagerie.md",
+      "use_modes": [
+        "verbatim",
+        "adapted",
+        "hybrid"
+      ],
+      "distribution": "independently rewritten working prompt and independent live example with component notices",
+      "sources": [
+        {
+          "type": "working-prompt",
+          "url": "https://lapis-slate-xvar.here.now/library/moonlit-menagerie/prompt.md"
+        },
+        {
+          "type": "media-manifest",
+          "url": "https://lapis-slate-xvar.here.now/library/moonlit-menagerie/assets.json"
+        },
+        {
+          "type": "live-example",
+          "url": "https://moonlit-menagerie.neuronsarealsocool.chatgpt.site"
+        },
+        {
+          "type": "source-reference",
+          "url": "https://motionsites.ai/design/plush-shelf"
+        }
+      ],
+      "media_publication_approval": "required in chat for new/selected media; explicit approval persists for unchanged assets",
+      "platform_default": "existing or user-selected stack; otherwise a suitable responsive frontend",
+      "wordpress": "optional",
+      "provider": "Replicate for new generated media",
+      "media_count": 2,
+      "asset_manifest": "assets/manifests/moonlit-menagerie.json",
+      "asset_base_url": "https://lapis-slate-xvar.here.now/library/moonlit-menagerie/media/",
+      "license_notice": "licenses/moonlit-menagerie.txt",
+      "media_status": "Five original SVG characters, selectable spotlighted niches, story panels and browser-local demonstration bag. Actual public screenshot and runnable source; no source media or audio."
     }
   ]
 }
