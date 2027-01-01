@@ -1,0 +1,23 @@
+{
+  "title": "Lingo Fern Academy",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/lingo-fern-academy/media/rebuilt-site-preview-4ffd1bd3c84122.jpg",
+      "bytes": 106802,
+      "sha256": "4ffd1bd3c84122e23e1ab5d351a7c2631bd266dbbd46a5abf8b68c3c3a52e65e",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/lingo-fern-academy/media/source-1acd82fe9a1c48.zip",
+      "bytes": 5489,
+      "sha256": "1acd82fe9a1c4860733c112a3ef56f53d257f0fdef802e2bad16226f4892262d",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/lingo-fern-academy/notices.txt",
+  "media_status": "Original SVG bird guide, three languages with three phrase cards, meaning reveal and locally saved progress. Actual public screenshot and runnable source; no source media or audio."
+}

@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.53 - 1 January 2027
+
+- Added Lingo Fern Academy: independently rebuilt language practice landing page, actual screenshot and runnable source.
+- The library contains 69 packs and 464 linked files.
+
 ## 0.5.52 - 1 January 2027
 
 - Added Halflight Editions: independently rebuilt monochrome generative print exhibition, actual screenshot and runnable source.
