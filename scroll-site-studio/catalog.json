@@ -2535,6 +2535,45 @@
       "asset_base_url": "https://lapis-slate-xvar.here.now/library/wordbloom-atelier/media/",
       "license_notice": "licenses/wordbloom-atelier.txt",
       "media_status": "Original phrase-driven SVG flowers, three palettes, petal control and local persistence. Actual public screenshot and runnable source; no source media or audio."
+    },
+    {
+      "id": "halflight-editions",
+      "title": "Halflight Editions",
+      "description": "An independent monochrome generative print exhibition with three original procedural vector studies, adjustable density and a locally saved viewing collection.",
+      "index": "references/packs/halflight-editions.md",
+      "use_modes": [
+        "verbatim",
+        "adapted",
+        "hybrid"
+      ],
+      "distribution": "independently rewritten working prompt and independent live example with component notices",
+      "sources": [
+        {
+          "type": "working-prompt",
+          "url": "https://lapis-slate-xvar.here.now/library/halflight-editions/prompt.md"
+        },
+        {
+          "type": "media-manifest",
+          "url": "https://lapis-slate-xvar.here.now/library/halflight-editions/assets.json"
+        },
+        {
+          "type": "live-example",
+          "url": "https://halflight-editions.neuronsarealsocool.chatgpt.site"
+        },
+        {
+          "type": "source-reference",
+          "url": "https://www.getlayers.ai/layer/artist"
+        }
+      ],
+      "media_publication_approval": "required in chat for new/selected media; explicit approval persists for unchanged assets",
+      "platform_default": "existing or user-selected stack; otherwise a suitable responsive frontend",
+      "wordpress": "optional",
+      "provider": "Replicate for new generated media",
+      "media_count": 2,
+      "asset_manifest": "assets/manifests/halflight-editions.json",
+      "asset_base_url": "https://lapis-slate-xvar.here.now/library/halflight-editions/media/",
+      "license_notice": "licenses/halflight-editions.txt",
+      "media_status": "Original monochrome procedural SVG prints, three studies, density control and locally saved viewing collection. Actual public screenshot and runnable source; no source media or audio."
     }
   ]
 }

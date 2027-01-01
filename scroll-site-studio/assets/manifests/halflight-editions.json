@@ -1,0 +1,23 @@
+{
+  "title": "Halflight Editions",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/halflight-editions/media/rebuilt-site-preview-b015bf43a5478f.jpg",
+      "bytes": 162069,
+      "sha256": "b015bf43a5478f653e2eac98fe45c147ff5ef63317e1d19c06c81d910e1f355a",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/halflight-editions/media/source-c01c150c9ca262.zip",
+      "bytes": 4841,
+      "sha256": "c01c150c9ca262cda67b2b90e8ab6439bba6525528be98f05c2c823b2cd9bfab",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/halflight-editions/notices.txt",
+  "media_status": "Original monochrome procedural SVG prints, three studies, density control and locally saved viewing collection. Actual public screenshot and runnable source; no source media or audio."
+}

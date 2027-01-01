@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.52 - 1 January 2027
+
+- Added Halflight Editions: independently rebuilt monochrome generative print exhibition, actual screenshot and runnable source.
+- The library contains 68 packs and 462 linked files.
+
 ## 0.5.51 - 1 January 2027
 
 - Added Wordbloom Atelier: independently rebuilt interactive typographic botanical garden, actual screenshot and runnable source.
