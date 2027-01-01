@@ -1,0 +1,23 @@
+{
+  "title": "Drape Vector Atelier",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/drape-vector-atelier/media/rebuilt-site-preview-b624a3e0714b71.jpg",
+      "bytes": 105087,
+      "sha256": "b624a3e0714b715193974cc33a7fe4dac46d325ed0d8616e400f6f3458d3c19f",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/drape-vector-atelier/media/source-fbd814ac7bd2fe.zip",
+      "bytes": 5074,
+      "sha256": "fbd814ac7bd2fed4059af5fe770b2a412f9a138a86f357a77b695f98ff4cd61b",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/drape-vector-atelier/notices.txt",
+  "media_status": "Original SVG mannequin, three garment profiles, textile palettes, shoulder breadth and locally saved studies. Actual public screenshot and runnable source; no source media or audio."
+}

@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.58 - 2 January 2027
+
+- Added Drape Vector Atelier: independently rebuilt digital garment fitting lab, actual screenshot and runnable source.
+- The library contains 74 packs and 474 linked files.
+
 ## 0.5.57 - 2 January 2027
 
 - Added Verdant Metrics Studio: independently rebuilt botanical data studio, actual screenshot and runnable source.

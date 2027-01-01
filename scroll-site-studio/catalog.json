@@ -2769,6 +2769,45 @@
       "asset_base_url": "https://lapis-slate-xvar.here.now/library/verdant-metrics-studio/media/",
       "license_notice": "licenses/verdant-metrics-studio.txt",
       "media_status": "Original procedural SVG garden, three sample ranges, linked goal controls and browser-local saved brief. Actual public screenshot and runnable source; no source media or audio."
+    },
+    {
+      "id": "drape-vector-atelier",
+      "title": "Drape Vector Atelier",
+      "description": "An original digital fashion lab with a vector mannequin, adjustable garment silhouettes and textile palettes, and browser-local design studies.",
+      "index": "references/packs/drape-vector-atelier.md",
+      "use_modes": [
+        "verbatim",
+        "adapted",
+        "hybrid"
+      ],
+      "distribution": "independently rewritten working prompt and independent live example with component notices",
+      "sources": [
+        {
+          "type": "working-prompt",
+          "url": "https://lapis-slate-xvar.here.now/library/drape-vector-atelier/prompt.md"
+        },
+        {
+          "type": "media-manifest",
+          "url": "https://lapis-slate-xvar.here.now/library/drape-vector-atelier/assets.json"
+        },
+        {
+          "type": "live-example",
+          "url": "https://drape-vector-atelier.neuronsarealsocool.chatgpt.site"
+        },
+        {
+          "type": "source-reference",
+          "url": "https://scrollhaus.ai/sites/nullform/index.html"
+        }
+      ],
+      "media_publication_approval": "required in chat for new/selected media; explicit approval persists for unchanged assets",
+      "platform_default": "existing or user-selected stack; otherwise a suitable responsive frontend",
+      "wordpress": "optional",
+      "provider": "Replicate for new generated media",
+      "media_count": 2,
+      "asset_manifest": "assets/manifests/drape-vector-atelier.json",
+      "asset_base_url": "https://lapis-slate-xvar.here.now/library/drape-vector-atelier/media/",
+      "license_notice": "licenses/drape-vector-atelier.txt",
+      "media_status": "Original SVG mannequin, three garment profiles, textile palettes, shoulder breadth and locally saved studies. Actual public screenshot and runnable source; no source media or audio."
     }
   ]
 }
