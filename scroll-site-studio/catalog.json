@@ -2808,6 +2808,45 @@
       "asset_base_url": "https://lapis-slate-xvar.here.now/library/drape-vector-atelier/media/",
       "license_notice": "licenses/drape-vector-atelier.txt",
       "media_status": "Original SVG mannequin, three garment profiles, textile palettes, shoulder breadth and locally saved studies. Actual public screenshot and runnable source; no source media or audio."
+    },
+    {
+      "id": "rippleprint-studio",
+      "title": "Rippleprint Studio",
+      "description": "An original graphic-print atelier with three procedural canvas artworks, decaying pointer ripples, adjustable intensity and locally saved edition studies.",
+      "index": "references/packs/rippleprint-studio.md",
+      "use_modes": [
+        "verbatim",
+        "adapted",
+        "hybrid"
+      ],
+      "distribution": "independently rewritten working prompt and independent live example with component notices",
+      "sources": [
+        {
+          "type": "working-prompt",
+          "url": "https://lapis-slate-xvar.here.now/library/rippleprint-studio/prompt.md"
+        },
+        {
+          "type": "media-manifest",
+          "url": "https://lapis-slate-xvar.here.now/library/rippleprint-studio/assets.json"
+        },
+        {
+          "type": "live-example",
+          "url": "https://rippleprint-studio.neuronsarealsocool.chatgpt.site"
+        },
+        {
+          "type": "source-reference",
+          "url": "https://motionsites.ai/design/liquid-ripple-agency"
+        }
+      ],
+      "media_publication_approval": "required in chat for new/selected media; explicit approval persists for unchanged assets",
+      "platform_default": "existing or user-selected stack; otherwise a suitable responsive frontend",
+      "wordpress": "optional",
+      "provider": "Replicate for new generated media",
+      "media_count": 2,
+      "asset_manifest": "assets/manifests/rippleprint-studio.json",
+      "asset_base_url": "https://lapis-slate-xvar.here.now/library/rippleprint-studio/media/",
+      "license_notice": "licenses/rippleprint-studio.txt",
+      "media_status": "Three original Canvas 2D print editions with manual and pointer-triggered liquid ripples, intensity, pause and local saved study. Actual public screenshot and runnable source; no source media or audio."
     }
   ]
 }

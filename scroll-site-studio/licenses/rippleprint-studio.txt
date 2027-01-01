@@ -1,0 +1,1 @@
+Rippleprint Studio uses independently authored procedural graphic artwork, HTML, CSS and JavaScript. Design reference: https://motionsites.ai/design/liquid-ripple-agency (free). Original live preview https://motionsites.ai/preview/liquid-ripple-agency. Original source and prompt privately preserved; no source media, code, fonts or branding redistributed.

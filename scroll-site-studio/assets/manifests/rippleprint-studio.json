@@ -1,0 +1,23 @@
+{
+  "title": "Rippleprint Studio",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/rippleprint-studio/media/rebuilt-site-preview-d257d10d329c8d.jpg",
+      "bytes": 124707,
+      "sha256": "d257d10d329c8d035e1001c58eaa6e146062b2f1b0c95a39912ef27fd017d423",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/rippleprint-studio/media/source-efc40e610286b9.zip",
+      "bytes": 4866,
+      "sha256": "efc40e610286b97f6b84158f33cc4ba016382016a6ab72cbe5520f798aec24ba",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/rippleprint-studio/notices.txt",
+  "media_status": "Three original Canvas 2D print editions with manual and pointer-triggered liquid ripples, intensity, pause and local saved study. Actual public screenshot and runnable source; no source media or audio."
+}
