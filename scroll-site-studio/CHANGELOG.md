@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.63 - 2 January 2027
+
+- Added Longlight Shot Lab: independently rebuilt single-take camera workshop, actual screenshot and runnable source.
+- The library contains 79 packs and 484 linked files.
+
 ## 0.5.62 - 2 January 2027
 
 - Added Copperbeam Computer Club: independently rebuilt retro computing workshop, actual screenshot and runnable source.

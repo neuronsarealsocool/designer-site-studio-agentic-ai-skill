@@ -1,0 +1,23 @@
+{
+  "title": "Longlight Shot Lab",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/longlight-shot-lab/media/rebuilt-site-preview-a11b1c3ba9cef6.jpg",
+      "bytes": 122301,
+      "sha256": "a11b1c3ba9cef616b9fb520c65d2a1f3e69f632039dfc43b35285e648748baa0",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/longlight-shot-lab/media/source-607ca14a43a173.zip",
+      "bytes": 6181,
+      "sha256": "607ca14a43a1731f0be1d7081df1fcfaf7b50deae355b408e549fb12b04c6d8f",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/longlight-shot-lab/notices.txt",
+  "media_status": "Original procedural canvas landscapes with continuous camera studies, timeline, playback, pause and locally saved frames. Actual public screenshot and runnable source; no source media or audio."
+}

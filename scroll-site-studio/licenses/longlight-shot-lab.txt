@@ -1,0 +1,1 @@
+Longlight Shot Lab is an independently authored, fictional visual workshop. All visuals and code are original canvas/CSS/browser-native work. No source media, audio, or original template code is redistributed. Concept reference: https://scrollhaus.ai/sites/mirage/index.html. All state is browser-local.
