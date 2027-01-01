@@ -1,0 +1,23 @@
+{
+  "title": "Resin & Relic",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/resin-and-relic/media/rebuilt-site-preview-940c0826b52c9a.jpg",
+      "bytes": 101240,
+      "sha256": "940c0826b52c9a83fb2bfe3da2c122c9ff102b2f1c9316ba482a09f7f1be4210",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/resin-and-relic/media/source-0deafe0c65cc20.zip",
+      "bytes": 6049,
+      "sha256": "0deafe0c65cc204930952b322afe3d83c39bf70b24da14f1dd6cf9023d36d24c",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/resin-and-relic/notices.txt",
+  "media_status": "Original canvas resin specimen, reversible scroll rotation, three selectable specimens and browser-local saved studies. Actual public screenshot and runnable source; no source media or audio."
+}

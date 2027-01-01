@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.56 - 2 January 2027
+
+- Added Resin & Relic: independently rebuilt resin specimen exhibition, actual screenshot and runnable source.
+- The library contains 72 packs and 470 linked files.
+
 ## 0.5.55 - 2 January 2027
 
 - Added Snowline Portfolio: independently rebuilt alpine design portfolio, actual screenshot and runnable source.
