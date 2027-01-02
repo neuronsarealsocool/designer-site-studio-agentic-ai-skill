@@ -3003,6 +3003,45 @@
       "asset_base_url": "https://lapis-slate-xvar.here.now/library/longlight-shot-lab/media/",
       "license_notice": "licenses/longlight-shot-lab.txt",
       "media_status": "Original procedural canvas landscapes with continuous camera studies, timeline, playback, pause and locally saved frames. Actual public screenshot and runnable source; no source media or audio."
+    },
+    {
+      "id": "pantry-frame-studio",
+      "title": "Pantry Frame Studio",
+      "description": "An original fictional food editorial portfolio with six illustrated magnetic recipe prints, a tactile story reader and locally saved stories.",
+      "index": "references/packs/pantry-frame-studio.md",
+      "use_modes": [
+        "verbatim",
+        "adapted",
+        "hybrid"
+      ],
+      "distribution": "independently rewritten working prompt and independent live example with component notices",
+      "sources": [
+        {
+          "type": "working-prompt",
+          "url": "https://lapis-slate-xvar.here.now/library/pantry-frame-studio/prompt.md"
+        },
+        {
+          "type": "media-manifest",
+          "url": "https://lapis-slate-xvar.here.now/library/pantry-frame-studio/assets.json"
+        },
+        {
+          "type": "live-example",
+          "url": "https://pantry-frame-studio.neuronsarealsocool.chatgpt.site"
+        },
+        {
+          "type": "source-reference",
+          "url": "https://motionsites.ai/design/photo-slot-portfolio"
+        }
+      ],
+      "media_publication_approval": "required in chat for new/selected media; explicit approval persists for unchanged assets",
+      "platform_default": "existing or user-selected stack; otherwise a suitable responsive frontend",
+      "wordpress": "optional",
+      "provider": "Replicate for new generated media",
+      "media_count": 2,
+      "asset_manifest": "assets/manifests/pantry-frame-studio.json",
+      "asset_base_url": "https://lapis-slate-xvar.here.now/library/pantry-frame-studio/media/",
+      "license_notice": "licenses/pantry-frame-studio.txt",
+      "media_status": "Original vector food illustrations with magnetic print selection, drag-to-reader, six story panels and locally saved stories. Actual public screenshot and runnable source; no source media or audio."
     }
   ]
 }

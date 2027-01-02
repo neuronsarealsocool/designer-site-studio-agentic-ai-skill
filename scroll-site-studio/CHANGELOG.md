@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.64 - 3 January 2027
+
+- Added Pantry Frame Studio: independently rebuilt magnetic food editorial portfolio, actual screenshot and runnable source.
+- The library contains 80 packs and 486 linked files.
+
 ## 0.5.63 - 2 January 2027
 
 - Added Longlight Shot Lab: independently rebuilt single-take camera workshop, actual screenshot and runnable source.

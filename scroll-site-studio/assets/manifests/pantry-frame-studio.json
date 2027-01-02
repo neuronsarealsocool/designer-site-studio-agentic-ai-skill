@@ -1,0 +1,23 @@
+{
+  "title": "Pantry Frame Studio",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/pantry-frame-studio/media/rebuilt-site-preview-b469bf1e2316c3.jpg",
+      "bytes": 152851,
+      "sha256": "b469bf1e2316c33699d5da52e27f6cf0d38132ee882bfb290d3c9dd4891d93e1",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/pantry-frame-studio/media/source-7821ea38c6ec19.zip",
+      "bytes": 6732,
+      "sha256": "7821ea38c6ec19325e89c5775c74ca28ce8b2a58a3d982848f9ca5212d6bf654",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/pantry-frame-studio/notices.txt",
+  "media_status": "Original vector food illustrations with magnetic print selection, drag-to-reader, six story panels and locally saved stories. Actual public screenshot and runnable source; no source media or audio."
+}
