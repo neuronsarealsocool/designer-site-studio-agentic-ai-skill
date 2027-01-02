@@ -1,0 +1,23 @@
+{
+  "title": "Chamelle Tea Garden",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/chamelle-tea-garden/media/rebuilt-site-preview-071a36379677a8.jpg",
+      "bytes": 107905,
+      "sha256": "071a36379677a8b284873d521d25a85836319726aff2baaa53ec0c56deb26d29",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/chamelle-tea-garden/media/source-d6628e0a379388.zip",
+      "bytes": 6754,
+      "sha256": "d6628e0a379388d4328a6ebc2719da71f6f14498e7fe77381191cc9529b7bf58",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/chamelle-tea-garden/notices.txt",
+  "media_status": "Original vector illustration, four selectable fictional teas, colour-changing chameleon and browser-local tasting journal. Actual public screenshot and runnable source; no source media or audio."
+}

@@ -3081,6 +3081,45 @@
       "asset_base_url": "https://lapis-slate-xvar.here.now/library/orchard-signal-desk/media/",
       "license_notice": "licenses/orchard-signal-desk.txt",
       "media_status": "Original CSS gradient hero with deterministic sample-question logic, two fictional deal periods and computed stage metrics. Actual public screenshot and runnable source; no source media or audio."
+    },
+    {
+      "id": "chamelle-tea-garden",
+      "title": "Chamelle Tea Garden",
+      "description": "An original illustrated fictional iced tea tasting garden with a color-changing chameleon, four selectable infusions and locally saved favourites.",
+      "index": "references/packs/chamelle-tea-garden.md",
+      "use_modes": [
+        "verbatim",
+        "adapted",
+        "hybrid"
+      ],
+      "distribution": "independently rewritten working prompt and independent live example with component notices",
+      "sources": [
+        {
+          "type": "working-prompt",
+          "url": "https://lapis-slate-xvar.here.now/library/chamelle-tea-garden/prompt.md"
+        },
+        {
+          "type": "media-manifest",
+          "url": "https://lapis-slate-xvar.here.now/library/chamelle-tea-garden/assets.json"
+        },
+        {
+          "type": "live-example",
+          "url": "https://chamelle-tea-garden.neuronsarealsocool.chatgpt.site"
+        },
+        {
+          "type": "source-reference",
+          "url": "https://motionsites.ai/design/chameleon-tea-switcher"
+        }
+      ],
+      "media_publication_approval": "required in chat for new/selected media; explicit approval persists for unchanged assets",
+      "platform_default": "existing or user-selected stack; otherwise a suitable responsive frontend",
+      "wordpress": "optional",
+      "provider": "Replicate for new generated media",
+      "media_count": 2,
+      "asset_manifest": "assets/manifests/chamelle-tea-garden.json",
+      "asset_base_url": "https://lapis-slate-xvar.here.now/library/chamelle-tea-garden/media/",
+      "license_notice": "licenses/chamelle-tea-garden.txt",
+      "media_status": "Original vector illustration, four selectable fictional teas, colour-changing chameleon and browser-local tasting journal. Actual public screenshot and runnable source; no source media or audio."
     }
   ]
 }

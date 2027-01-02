@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.66 - 3 January 2027
+
+- Added Chamelle Tea Garden: independently rebuilt illustrated tea tasting garden, actual screenshot and runnable source.
+- The library contains 82 packs and 490 linked files.
+
 ## 0.5.65 - 3 January 2027
 
 - Added Orchard Signal Desk: independently rebuilt illustrative sample revenue console, actual screenshot and runnable source.
