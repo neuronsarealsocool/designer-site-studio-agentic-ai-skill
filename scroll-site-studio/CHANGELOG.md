@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.65 - 3 January 2027
+
+- Added Orchard Signal Desk: independently rebuilt illustrative sample revenue console, actual screenshot and runnable source.
+- The library contains 81 packs and 488 linked files.
+
 ## 0.5.64 - 3 January 2027
 
 - Added Pantry Frame Studio: independently rebuilt magnetic food editorial portfolio, actual screenshot and runnable source.

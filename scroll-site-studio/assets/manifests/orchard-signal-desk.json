@@ -1,0 +1,23 @@
+{
+  "title": "Orchard Signal Desk",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/orchard-signal-desk/media/rebuilt-site-preview-5824cc2929907c.jpg",
+      "bytes": 109208,
+      "sha256": "5824cc2929907cf90cb18df6bd7d4544237a0f1656acc33606f38872b509523e",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/orchard-signal-desk/media/source-7eb375d824bd53.zip",
+      "bytes": 5612,
+      "sha256": "7eb375d824bd5323432e95c7e63ab87ee606608d2ffd264c117abd792720492f",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/orchard-signal-desk/notices.txt",
+  "media_status": "Original CSS gradient hero with deterministic sample-question logic, two fictional deal periods and computed stage metrics. Actual public screenshot and runnable source; no source media or audio."
+}
