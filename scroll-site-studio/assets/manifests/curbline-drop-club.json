@@ -1,0 +1,23 @@
+{
+  "title": "Curbline Drop Club",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/curbline-drop-club/media/rebuilt-site-preview-c1f9db05eae8cb.jpg",
+      "bytes": 127043,
+      "sha256": "c1f9db05eae8cbabf24a339a5c4ae99bd7977ef41d67610f3008863950f1b12f",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/curbline-drop-club/media/source-6c2d2d017c2f30.zip",
+      "bytes": 8031,
+      "sha256": "6c2d2d017c2f30e268eb0165d3e5fef20bebfc8ea4ae50b08f1f20594e0fedee",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/curbline-drop-club/notices.txt",
+  "media_status": "Original vector skatewear illustrations, split typography, draggable product lineup, fit selection and browser-local lookbook. Actual public screenshot and runnable source; no source media or audio."
+}

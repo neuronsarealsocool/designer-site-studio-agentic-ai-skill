@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.67 - 3 January 2027
+
+- Added Curbline Drop Club: independently rebuilt interactive skatewear lookbook, actual screenshot and runnable source.
+- The library contains 83 packs and 492 linked files.
+
 ## 0.5.66 - 3 January 2027
 
 - Added Chamelle Tea Garden: independently rebuilt illustrated tea tasting garden, actual screenshot and runnable source.
