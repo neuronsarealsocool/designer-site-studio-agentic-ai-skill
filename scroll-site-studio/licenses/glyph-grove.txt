@@ -1,0 +1,1 @@
+Glyph Grove is an independent original implementation inspired by the publicly listed MotionSites Pixelhop / Glyph Animals design (https://motionsites.ai/design/glyph-animals). All visual glyphs, code and copy created independently for this project. No source fonts, source code, images, audio or video included. Browser-local demonstration only.

@@ -1,0 +1,23 @@
+{
+  "title": "Glyph Grove",
+  "assets": [
+    {
+      "id": "rebuilt-site-preview",
+      "role": "rebuilt public Site thumbnail",
+      "url": "https://lapis-slate-xvar.here.now/library/glyph-grove/media/rebuilt-site-preview-ab7bade4bf5e18.jpg",
+      "bytes": 110886,
+      "sha256": "ab7bade4bf5e18227fc6a0a42d0b1eaf0d7403c2488b569fab668e77ff5d889e",
+      "type": "image/jpeg"
+    },
+    {
+      "id": "source",
+      "role": "independently rebuilt runnable Site source",
+      "url": "https://lapis-slate-xvar.here.now/library/glyph-grove/media/source-019bc9003d2f36.zip",
+      "bytes": 5114,
+      "sha256": "019bc9003d2f36db044b191e348241edc0eda5c24ed9d327f793dad10ca4f486",
+      "type": "application/zip"
+    }
+  ],
+  "license_url": "https://lapis-slate-xvar.here.now/library/glyph-grove/notices.txt",
+  "media_status": "Original procedural typographic wildlife, seven species, population and motion sliders, scatter, pause and local journal. Actual public screenshot and runnable source; no source media or audio."
+}

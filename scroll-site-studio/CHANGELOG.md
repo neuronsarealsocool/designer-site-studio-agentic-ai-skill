@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.68 - 3 January 2027
+
+- Added Glyph Grove: independently rebuilt typographic wildlife sanctuary, actual screenshot and runnable source.
+- The library contains 84 packs and 494 linked files.
+
 ## 0.5.67 - 3 January 2027
 
 - Added Curbline Drop Club: independently rebuilt interactive skatewear lookbook, actual screenshot and runnable source.
